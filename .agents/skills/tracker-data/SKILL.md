@@ -77,8 +77,8 @@ line, start with "Until <date>" or "Ended <date>" so the badge can show the date
 
 A server with no card yet: `{ server, status: no-launcher|not-public|unreachable|pending, reason }`.
 
-Screenshots go in `public/assets/launchers/<server>.webp` (about 1280px wide, taken before
-login, account names redacted) and are referenced as `assets/launchers/<server>.webp`.
+Screenshots go in `public/assets/launchers/<server>.webp` (about 1280px wide, before or after
+login, account and character names blurred) and are referenced as `assets/launchers/<server>.webp`.
 
 ## Adding a server
 
