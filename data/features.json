@@ -593,7 +593,7 @@
         {
           "id": "mac-linux",
           "name": "Mac / Linux",
-          "desc": "Native or supported play on macOS or Linux."
+          "desc": "Tick: a native macOS or Linux build, or official support. Half: no official support, but a guide exists (on the official wiki or from the community), usually Wine, Proton or Lutris. Cross: a source says it does not run."
         },
         {
           "id": "own-install",

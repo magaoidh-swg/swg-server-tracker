@@ -45,7 +45,9 @@
       "links": {
         "site": "https://www.swgemu.com/",
         "source": "https://github.com/swgemu/Core3",
-        "news": "https://massivelyop.com/2026/12/09/swgemu-finalizer-ends-development-for-financial-reasons-but-passes-the-pre-cu-torch-to-swg-new-foundations/"
+        "news": "https://massivelyop.com/2026/12/09/swgemu-finalizer-ends-development-for-financial-reasons-but-passes-the-pre-cu-torch-to-swg-new-foundations/",
+        "forums": "https://www.swgemu.com/forums/",
+        "donate": "https://www.swgemu.com/donate/"
       },
       "claims": [
         {
@@ -105,6 +107,16 @@
         "ships-ninja": {
           "v": "no",
           "note": "The Launchpad patches your own original SOE install."
+        },
+        "mac-linux": {
+          "v": "partial",
+          "note": "Launchpad has an Ubuntu x86_64 build; community Lutris script (Wine) installs SWG then the Launchpad. No official player guide found",
+          "src": "https://lutris.net/games/install/908/view"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Donations accepted via swgemu.com/donate",
+          "src": "https://github.com/swgemu/Core3/blob/unstable/README.md"
         }
       },
       "funding": {
@@ -142,7 +154,10 @@
       "links": {
         "site": "https://www.swgnfs.com/",
         "about": "https://swgnfs.com/about",
-        "youtube": "https://www.youtube.com/@SWGNFS"
+        "youtube": "https://www.youtube.com/@SWGNFS",
+        "updates": "https://swgnfs.com/updates",
+        "facebook": "https://www.facebook.com/swgnfs",
+        "host": "https://www.swgrealms.com/"
       },
       "claims": [
         {
@@ -177,8 +192,8 @@
         },
         "new-planets": {
           "v": "custom",
-          "note": "Nova Orion Station tutorial and central hub",
-          "src": "https://swgnfs.com/updates"
+          "note": "Nova Orion Station hub; all Kashyyyk zones plus Kashyyyk Space, Kessel and Deep Space",
+          "src": "https://swgnfs.com/updates/jump-to-lightspeed"
         },
         "quests": {
           "v": "custom",
@@ -222,7 +237,7 @@
         },
         "qol": {
           "v": "custom",
-          "note": "Lost & Found item recovery, indoor NPC pathing, weather shelters",
+          "note": "Lost & Found item recovery, indoor NPC pathing, weather shelters. Ground groups can merge via leader-to-leader invite; space groups keep passenger validation",
           "src": "https://swgnfs.com/updates"
         },
         "qol-buffs": {
@@ -271,7 +286,12 @@
       "summary": "Pre-CU with added items, quests and features on top of SWGEmu. States AGPL compliance and publishes running costs. Homepage news is mostly from 2023.",
       "links": {
         "site": "https://swgreckoning.com/",
-        "source": "https://bitbucket.org/reck-dev-team/reckoning-core3"
+        "source": "https://bitbucket.org/reck-dev-team/reckoning-core3",
+        "forums": "https://swgreckoning.com/forums/",
+        "updates": "https://swgreckoning.com/swg-community-updates-events/",
+        "faq": "https://swgreckoning.com/faq/",
+        "connect": "https://swgreckoning.com/connect/",
+        "donate": "https://swgreckoning.com/donate/"
       },
       "claims": [
         {
@@ -329,8 +349,8 @@
         },
         "monetisation": {
           "v": "custom",
-          "note": "Donations cover server costs; no rewards stated",
-          "src": "https://swgreckoning.com/donate/"
+          "note": "Donations; Reckoning Credits drop from mobs at events (in-game)",
+          "src": "https://swgreckoning.com/swg-community-updates-events/"
         },
         "own-install": {
           "v": "stock",
@@ -349,7 +369,7 @@
         },
         "qol-char-slots": {
           "v": "custom",
-          "note": "8 character slots per account, up to 2 online at once",
+          "note": "8 slots, 2 online at once; household exception on request",
           "src": "https://swgreckoning.com/faq/"
         },
         "qol-buffs": {
@@ -366,6 +386,11 @@
           "v": "custom",
           "note": "Vendor expired-item relist; pay maintenance from vendor control device",
           "src": "https://swgreckoning.com/discover/"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Players use an original SOE client (An Empire Divided, Total Experience or Complete Online Adventures).",
+          "src": "https://swgreckoning.com/faq/"
         }
       },
       "inspected": {
@@ -423,7 +448,9 @@
       "links": {
         "site": "https://swggenesis.com/",
         "source": "https://github.com/SWGGenesis/ServerRepo",
-        "discord": "https://discord.gg/X3FyPUaKmE"
+        "discord": "https://discord.gg/X3FyPUaKmE",
+        "register": "http://register.swggenesis.com",
+        "launcherSource": "https://github.com/SWGGenesis/swgLauncher"
       },
       "claims": [
         {
@@ -528,7 +555,9 @@
         "site": "https://vlusbountyhunters.github.io/",
         "site2": "https://shadowofmandalore.com/",
         "source": "https://github.com/VluDagoth/SWG-Shadow-of-Mandalore",
-        "discord": "https://discord.com/invite/QHnMDWVKwp"
+        "discord": "https://discord.com/invite/QHnMDWVKwp",
+        "patchNotes": "https://vlusbountyhunters.github.io/updates.html",
+        "donate": "https://shadowofmandalore.com/donate.php"
       },
       "claims": [
         {
@@ -578,8 +607,8 @@
         },
         "events": {
           "v": "custom",
-          "note": "Life Day, Bestine election, weekly Alderaan dispatch",
-          "src": "https://vlusbountyhunters.github.io/updates.html"
+          "note": "Add Galactic Cold Cases (13 Dec 2026): five mysteries across five worlds",
+          "src": "https://vlusbountyhunters.github.io/"
         },
         "professions": {
           "v": "custom",
@@ -706,7 +735,9 @@
       "summary": "Modern Pre-CU with a custom third faction and custom content.",
       "links": {
         "site": "https://swguprising.com/",
-        "discord": "https://discord.gg/MP4BMmtmtV"
+        "discord": "https://discord.gg/MP4BMmtmtV",
+        "patchNotes": "https://swguprising.com/#patch-notes",
+        "skillPlanner": "https://swguprising.com/#skill-planner"
       },
       "claims": [
         {
@@ -916,7 +947,10 @@
       "summary": "Built on SWGEmu: custom PvE, Jedi progression, full Jump to Lightspeed and QoL. Building Geonosis.",
       "links": {
         "site": "https://outerrim.gg/portal/",
-        "discord": "https://discord.gg/naQPHuKVa8"
+        "discord": "https://discord.gg/naQPHuKVa8",
+        "patchNotes": "https://outerrim.gg/portal/patch-notes",
+        "roadmap": "https://outerrim.gg/portal/roadmap",
+        "forums": "https://outerrim.gg/portal/forums"
       },
       "highlights": [
         "Full Jump to Lightspeed with Rebel, Imperial and Freelance pilot paths, Kessel and Deep Space",
@@ -973,8 +1007,8 @@
           "src": "https://outerrim.gg/portal/patch-notes"
         },
         "frs": {
-          "v": "custom",
-          "note": "FRS activated Aug 2026; roadmap says switched off for rework",
+          "v": "no",
+          "note": "Activated Aug 2026, now switched off until it is rebuilt (roadmap).",
           "src": "https://outerrim.gg/portal/roadmap"
         },
         "gcw-pvp": {
@@ -1019,18 +1053,18 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "64-bit client for testers",
-          "src": "https://outerrim.gg/portal/"
+          "note": "64-bit client open to every player as open beta since 2026-11-09 (not just testers); Windows and Linux; controllers supported 2026-11-24",
+          "src": "https://outerrim.gg/portal/patch-notes"
         },
         "renderer": {
           "v": "custom",
-          "note": "D3D12 and Vulkan renderers, DLSS (tester client)",
-          "src": "https://outerrim.gg/portal/"
+          "note": "Patch notes mention DirectX 12 (2026-11-15 crash fix); Linux build requires a Vulkan driver. DLSS not stated publicly (only from client inspection).",
+          "src": "https://outerrim.gg/portal/download"
         },
         "mac-linux": {
           "v": "custom",
-          "note": "Native Linux client in open beta",
-          "src": "https://outerrim.gg/portal/patch-notes"
+          "note": "Native Linux AppImage (no Wine/Proton), x86-64, glibc 2.31+, Vulkan driver; download page says 'In testing', patch notes say open beta since 2026-11-09. No macOS or Steam Deck mentioned.",
+          "src": "https://outerrim.gg/portal/download"
         },
         "own-install": {
           "v": "no",
@@ -1138,7 +1172,11 @@
       "summary": "'Classic+' SWGEmu: faster progression (10x XP), custom Jedi content, QoL.",
       "links": {
         "site": "http://bellumgero.net/",
-        "discord": "https://discord.gg/jSsR2hQZGw"
+        "discord": "https://discord.gg/jSsR2hQZGw",
+        "wiki": "https://wiki.bellumgero.net/",
+        "patchNotes": "https://www.bellumgero.net/patch-notes.html",
+        "events": "https://www.bellumgero.net/events.html",
+        "donate": "https://www.bellumgero.net/donations.html"
       },
       "highlights": [
         "10x XP across all professions",
@@ -1186,7 +1224,7 @@
         },
         "jedi": {
           "v": "custom",
-          "note": "Custom unlock replaces Village; Path of Awakening, Holocrons of Destiny",
+          "note": "Custom unlock replaces Village; Path of Awakening, Holocrons of Destiny. Jedi Seclusion system (2026-08-21), Force powers rework with Force Renewal and Force Deflection (2026-11-10)",
           "src": "https://www.bellumgero.net/index.html#features"
         },
         "frs": {
@@ -1276,8 +1314,8 @@
         },
         "qol-char-slots": {
           "v": "custom",
-          "note": "Up to 10 characters per account, several online at once",
-          "src": "https://www.bellumgero.net/index.html"
+          "note": "Patch notes 2026-07-28: simultaneous online characters per account raised from 4 to 5. Total slot count not found in patch notes.",
+          "src": "https://www.bellumgero.net/patch-notes.html"
         },
         "qol-buffs": {
           "v": "custom",
@@ -1337,7 +1375,11 @@
       "source": "closed",
       "summary": "Heavily customised SWGEmu server set after the Original Trilogy. Continues the Starsider/Sunrunner lineage; Exar Kun instance added Oct 2026.",
       "links": {
-        "site": "https://www.empireinflames.net/"
+        "site": "https://www.empireinflames.net/",
+        "guides": "https://www.empireinflames.net/?page_id=1830",
+        "faq": "https://www.empireinflames.net/?p=1467",
+        "forums": "https://empireinflames.net/community",
+        "startPlaying": "https://www.empireinflames.net/?page_id=318"
       },
       "highlights": [
         "Post-Endor setting with Imperial and New Republic factions",
@@ -1374,9 +1416,9 @@
           "src": "https://www.empireinflames.net/?p=714"
         },
         "jedi": {
-          "v": "planned",
-          "note": "Planned for the Schisms of the Force patch",
-          "src": "https://www.empireinflames.net/?p=714"
+          "v": "custom",
+          "note": "Jedi profession live since Schisms of the Force on 2021-05-04; first Master Jedi 2021-06-03; alignment-based, not like live game",
+          "src": "https://www.empireinflames.com/?p=1597"
         },
         "gcw-pvp": {
           "v": "custom",
@@ -1395,13 +1437,13 @@
         },
         "housing": {
           "v": "custom",
-          "note": "Extra housing options; houses only inside city limits",
-          "src": "https://www.empireinflames.net/?p=714"
+          "note": "Storage standardised at 150 items per lot, more with extra lots; improved lost-item search at housing terminal (player-compiled list)",
+          "src": "https://sites.google.com/view/solcomining/eif-changes"
         },
         "creatures": {
           "v": "custom",
-          "note": "V-4XD airspeeder event reward",
-          "src": "https://www.empireinflames.net/?p=1343"
+          "note": "Creature Handler revamp and multi-passenger vehicles, vehicle races",
+          "src": "https://www.empireinflames.net/?page_id=1830"
         },
         "monetisation": {
           "v": "custom",
@@ -1409,8 +1451,8 @@
           "src": "https://www.empireinflames.com/"
         },
         "own-install": {
-          "v": "stock",
-          "note": "Launcher patches an existing base SWG plus SWGEmu install",
+          "v": "custom",
+          "note": "Must install base SWG and SWGEmu first, then point launcher to it in Settings",
           "src": "https://www.empireinflames.net/?page_id=318"
         },
         "client-64": {
@@ -1470,7 +1512,9 @@
       "source": "closed",
       "summary": "Classic Pre-CU built on SWGEmu Core3 with many new systems on top. Its 64-bit client matches swg-ninja's design but the source isn't named.",
       "links": {
-        "site": "https://jkursg.com/swgslauncher/"
+        "site": "https://jkursg.com/swgslauncher/",
+        "vote": "https://nostalgic.gg/vote/2268",
+        "livemap": "https://jkursg.com/swgslauncher/livemap/"
       },
       "highlights": [
         "Parallel worlds: Normal, Wilds I to X (harder, up to x11 rewards) and Homestead",
@@ -1533,7 +1577,7 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "Opt-in 64-bit Vulkan client; default is 32-bit",
+          "note": "Experimental 64-bit Vulkan client, opt-in in Settings > Performance; falls back to Direct3D 9; ~40 MB download",
           "src": "https://jkursg.com/swgslauncher/"
         },
         "renderer": {
@@ -1543,7 +1587,7 @@
         },
         "own-install": {
           "v": "no",
-          "note": "Launcher can download SWGEmu client; site says you must own SWG",
+          "note": "Launcher copies an existing SWGEmu client or downloads it (~3 GB); legitimate SWG copy required",
           "src": "https://jkursg.com/swgslauncher/"
         },
         "qol-travel": {
@@ -1605,7 +1649,9 @@
       "summary": "Pre-Publish 9 Pre-CU (the earliest era). The site says it is still researching and rebuilding; the r/swg wiki lists it as live.",
       "links": {
         "site": "https://www.swglostera.com/",
-        "discord": "https://discord.gg/2F5tuKgKgE"
+        "discord": "https://discord.gg/2F5tuKgKgE",
+        "faq": "https://www.swglostera.com/faq.php",
+        "jediBuilder": "https://www.swglostera.com/builder.php"
       },
       "highlights": [
         "Pre-Publish 9 emulation on Core3",
@@ -1672,6 +1718,11 @@
           "v": "custom",
           "note": "All starports connected; regular ticket flies directly to any planet",
           "src": "https://www.swglostera.com/faq.php"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Two slots at start; third force-sensitive slot unlocked through play; one character logged in at a time",
+          "src": "https://www.swglostera.com/faq.php"
         }
       },
       "claims": [
@@ -1713,7 +1764,10 @@
       "links": {
         "site": "https://swgawakening.com/portal",
         "discord": "https://discord.gg/QxQSXwY",
-        "source": "https://github.com/SWG-Awakening/Awakening-Core3"
+        "source": "https://github.com/SWG-Awakening/Awakening-Core3",
+        "patchNotes": "https://swgawakening.com/viewforum.php?f=31",
+        "forums": "https://swgawakening.com/index.php",
+        "donate": "https://swgawakening.com/donate"
       },
       "highlights": [
         "Unique Jedi unlock system; Force affinity set at character creation",
@@ -1736,8 +1790,8 @@
         },
         "events": {
           "v": "custom",
-          "note": "Scheduled staff events; 12th anniversary event week",
-          "src": "https://swgawakening.com/portal"
+          "note": "12th anniversary week: 3x XP and +20% yellow/exceptional/legendary drops (Nov 2026)",
+          "src": "https://swgawakening.com/viewtopic.php?t=11367"
         },
         "professions": {
           "v": "custom",
@@ -1781,8 +1835,8 @@
         },
         "monetisation": {
           "v": "custom",
-          "note": "Optional donations, no subscriptions or pay-to-win",
-          "src": "https://swgawakening.com/faq"
+          "note": "Free to play, optional donations; public monthly budget reports (Oct 2026 ended at $36.31)",
+          "src": "https://swgawakening.com/portal"
         },
         "own-install": {
           "v": "no",
@@ -1863,7 +1917,12 @@
       "launched": "2017",
       "summary": "Pre-CU 14.1 on SWGEmu with custom content; space combat planned.",
       "links": {
-        "site": "https://www.swginfinity.com/"
+        "site": "https://www.swginfinity.com/",
+        "discord": "https://discord.gg/swginfinity",
+        "patchNotes": "https://www.swginfinity.com/patchupdates",
+        "roadmap": "https://www.swginfinity.com/about-infinity/roadmap",
+        "faq": "https://www.swginfinity.com/faq",
+        "launcher": "https://www.swginfinity.com/new-launcher"
       },
       "highlights": [
         "Jump to Lightspeed being added: pilots and ship crafting live, space combat zones ~75%",
@@ -2035,7 +2094,9 @@
       "links": {
         "site": "https://stardust-swg.com/",
         "source": "https://github.com/levarrishawk/Stardust-3",
-        "discord": "https://discord.gg/wCcBs2PWRA"
+        "discord": "https://discord.gg/wCcBs2PWRA",
+        "updates": "http://www.stardust-swg.com/updates",
+        "install": "http://www.stardust-swg.com/play"
       },
       "highlights": [
         "Set in 14 BBY, the Dark Times, with the Empire in control",
@@ -2111,7 +2172,10 @@
       "source": "closed",
       "summary": "Pre-CU with custom planets and assets. Credits the Sunrunner 2 and Tarkin's Revenge teams; waiting on SWGEmu JTL.",
       "links": {
-        "site": "https://swgsunfire.com/"
+        "site": "https://swgsunfire.com/",
+        "discord": "https://discord.gg/invite/Gt7ynGtuCR",
+        "patchNotes": "https://swgsunfire.com/patch-notes",
+        "features": "https://swgsunfire.com/features"
       },
       "highlights": [
         "Eleven added planets incl. Taanab, Hoth, Nal Hutta, Dagobah, Mon Calamari, Mandalore",
@@ -2204,8 +2268,8 @@
         },
         "qol-travel": {
           "v": "custom",
-          "note": "Shuttleport wait time lowered to match starport wait time",
-          "src": "https://swgsunfire.com/patch-notes?page=5"
+          "note": "Shuttleport wait lowered to match starport; also 5,000-credit ship quick travel between planets/starports",
+          "src": "https://swgsunfire.com/features"
         },
         "qol-area-loot": {
           "v": "custom",
@@ -2231,6 +2295,31 @@
           "v": "custom",
           "note": "180-day vendor listings; mail when an offer is made",
           "src": "https://swgsunfire.com/features"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Three characters per account, two online at once",
+          "src": "https://swgsunfire.com/features"
+        },
+        "qol-item-recovery": {
+          "v": "partial",
+          "note": "Disabled vehicles restored at any garage for 100,000 credits",
+          "src": "https://swgsunfire.com/features"
+        },
+        "player-cities": {
+          "v": "custom",
+          "note": "Citizen requirements per rank 4/8/12/16/20; specialization costs halved; craftable roads",
+          "src": "https://swgsunfire.com/features"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "Mission terminals list targets, SEA stat names in item names, themeparks work with journal",
+          "src": "https://swgsunfire.com/features"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Player-shaped events; boss kills earn Sunfire points for Heroic keys",
+          "src": "https://swgsunfire.com/"
         }
       },
       "inspected": {
@@ -2266,7 +2355,10 @@
       "links": {
         "site": "https://swgnb.com/",
         "github": "https://github.com/SWGNB",
-        "discord": "https://discord.gg/VfsU5rYXaB"
+        "discord": "https://discord.gg/VfsU5rYXaB",
+        "launcher": "https://swgnb.com/download/launcher",
+        "holocron": "https://scrape.icu/holocron/",
+        "devTools": "https://swgnb.com/dev-tools/"
       },
       "claims": [
         {
@@ -2389,7 +2481,10 @@
         "site": "https://swg-rebellion.com/",
         "forum": "https://swg-rebellion.com/forum/",
         "source": "https://github.com/swganh/mmoserver",
-        "reddit": "https://www.reddit.com/r/swg/comments/1ykterr/reviving_swganh_a_precu_server_built_with_ai_help/"
+        "reddit": "https://www.reddit.com/r/swg/comments/1ykterr/reviving_swganh_a_precu_server_built_with_ai_help/",
+        "roadmap": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md",
+        "docs": "https://github.com/swganh/mmoserver/tree/master/docs",
+        "wiki": "https://github.com/swganh/mmoserver/wiki"
       },
       "claims": [
         {
@@ -2475,6 +2570,11 @@
           "v": "stock",
           "note": "Own game client needed; project does not distribute it",
           "src": "https://swg-rebellion.com/"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Distributes no client: \"you need your own copy\" of the original game.",
+          "src": "https://swg-rebellion.com/"
         }
       },
       "funding": {
@@ -2505,7 +2605,10 @@
         "status": "https://cuemu.com/status",
         "gitlab": "https://gitlab.com/CUEmu",
         "discord": "https://discord.com/invite/RJ6eEsW",
-        "listing": "https://mmofolklorist.com/2022/07/the-complete-list-of-star-wars-galaxies-rogue-servers-2022/"
+        "listing": "https://mmofolklorist.com/2022/07/the-complete-list-of-star-wars-galaxies-rogue-servers-2022/",
+        "bugs": "https://cuemu.com/bugs",
+        "forums": "https://cuemu.com/forums",
+        "guidelines": "https://cuemu.com/guidelines"
       },
       "claims": [
         {
@@ -2604,6 +2707,11 @@
         "ships-ninja": {
           "v": "na",
           "note": "A CU server: swg-ninja speaks the Pre-CU 14.1 protocol only."
+        },
+        "corvette": {
+          "v": "stock",
+          "note": "Corvette listed on the status page",
+          "src": "https://cuemu.com/status"
         }
       },
       "inspected": {
@@ -2642,7 +2750,9 @@
       "links": {
         "site": "https://projectswg.com/",
         "source": "https://github.com/ProjectSWGCore/Holocore",
-        "discord": "https://discord.gg/BWhBx4F"
+        "discord": "https://discord.gg/BWhBx4F",
+        "patchNotes": "https://projectswg.com/updates/",
+        "features": "https://projectswg.com/features/"
       },
       "claims": [
         {
@@ -2683,8 +2793,8 @@
           "src": "https://github.com/ProjectSWGCore/Holocore"
         },
         "combat": {
-          "v": "stock",
-          "note": "Basic combat working",
+          "v": "partial",
+          "note": "Features page: basic combat working; not full CU combat",
           "src": "https://projectswg.com/features/"
         },
         "crafting": {
@@ -2751,7 +2861,13 @@
         "about": "https://swgr.org/about/",
         "wiki": "https://swgr.org/wiki/",
         "discord": "https://swgr.org/discord",
-        "github": "https://github.com/RestoSWG"
+        "github": "https://github.com/RestoSWG",
+        "linuxGuide": "https://swgr.org/wiki/linux_install/",
+        "steamDeckGuide": "https://swgr.org/wiki/steam_deck/",
+        "nonWindowsGuide": "https://swgr.org/wiki/non_windows_install/",
+        "patchNotes": "https://swgr.org/news?prefix=4",
+        "roadmap": "https://swgr.org/roadmap/",
+        "play": "https://swgr.org/play/"
       },
       "claims": [
         {
@@ -2821,8 +2937,8 @@
         },
         "frs": {
           "v": "planned",
-          "note": "Phase V 'The Order', a new take on FRS, not in game yet",
-          "src": "https://swgr.org/wiki/jedi_theory/"
+          "note": "Roadmap: 'Force Ranking Systems' and 'Player Inquisitors and the Order' in Design and Development",
+          "src": "https://swgr.org/roadmap/"
         },
         "gcw-pvp": {
           "v": "custom",
@@ -2861,13 +2977,13 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "64-bit client; 32-bit client deprecated",
+          "note": "System requirements list 64-bit; 32-bit client deprecated",
           "src": "https://swgr.org/wiki/tech-issues-faq/"
         },
         "renderer": {
           "v": "custom",
-          "note": "Experimental DX12 renderer with DLSS/FSR/XeSS, volumetrics",
-          "src": "https://mixed-news.com/en/star-wars-galaxies-restoration-directx-12-a-new-dawn/"
+          "note": "DX12 client is labelled EXPERIMENTAL; needs DX12 Ultimate GPU and AVX2 CPU; D3D9c minimum",
+          "src": "https://swgr.org/wiki/tech-issues-faq/"
         },
         "ui-scale": {
           "v": "custom",
@@ -2875,9 +2991,9 @@
           "src": "https://swgr.org/wiki/tech-issues-faq/"
         },
         "mac-linux": {
-          "v": "no",
-          "note": "Windows 10+ only officially; Linux/Steam Deck via community guide",
-          "src": "https://swgr.org/play/"
+          "v": "partial",
+          "note": "Officially Windows 10+ only, but the official wiki has Linux, Steam Deck and other non-Windows install guides.",
+          "src": "https://swgr.org/wiki/linux_install/"
         },
         "own-install": {
           "v": "no",
@@ -2890,7 +3006,7 @@
         },
         "qol-travel": {
           "v": "custom",
-          "note": "Instant Travel Vehicle cooldown cut from 1 hour to 30 minutes",
+          "note": "ITV cooldown 1h to 30m (Apr 2022); costs 10,000 credits and a Heavy Full Cell Mark-V (Dec 2021)",
           "src": "https://swgr.org/wiki/patch_notes"
         },
         "qol-inventory": {
@@ -2905,12 +3021,12 @@
         },
         "qol-buffs": {
           "v": "custom",
-          "note": "Buff effects persist after death; no re-buffing after cloning",
+          "note": "Buff effects persist after death; no re-buffing after cloning. Inspiration buffs persist through logout/crash (Apr 2022); doctor buff duration droid module",
           "src": "https://swgr.org/wiki/patch_notes"
         },
         "qol-vendors": {
           "v": "custom",
-          "note": "Bazaar UI window adjusted to be more user-friendly",
+          "note": "Bazaar UI window adjusted to be more user-friendly. Vendor barking and map registry repaired (Jun 2021) as well as bazaar UI",
           "src": "https://swgr.org/wiki/patch_notes_3/"
         },
         "qol-ui": {
@@ -2986,7 +3102,9 @@
       "links": {
         "site": "https://swgbeyond.com/",
         "wiki": "https://wiki.swgbeyond.com/",
-        "discord": "https://discord.gg/ycuQZqA"
+        "discord": "https://discord.gg/ycuQZqA",
+        "linuxGuide": "https://swgbeyond.com/threads/guide-to-getting-beyond-to-work-on-linux.1408",
+        "gettingStarted": "https://wiki.swgbeyond.com/index.php/Getting_Started"
       },
       "claims": [
         {
@@ -3045,9 +3163,9 @@
           "src": "https://wiki.swgbeyond.com/index.php/Vanguard"
         },
         "jedi": {
-          "v": "planned",
-          "note": "Old Ways of the Force: shrine, holocrons, hidden temple; Phase 1 announced",
-          "src": "https://swgbeyond.com/threads/the-old-ways-of-the-force.1625/"
+          "v": "partial",
+          "note": "Old Ways of the Force Phase 1 (Jedi Shrine progression) went live Jul 2026",
+          "src": "https://swgbeyond.com/"
         },
         "gcw-pvp": {
           "v": "custom",
@@ -3071,7 +3189,7 @@
         },
         "qol": {
           "v": "custom",
-          "note": "Group finder, readycheck, box of achievements, recruit-a-friend",
+          "note": "Group finder, readycheck, box of achievements, recruit-a-friend. Recruit-a-Friend via /recruitFriend (May 2026); weekly GCW and fishing leaderboards (Nov 2026)",
           "src": "https://wiki.swgbeyond.com/index.php/Quality_of_Life_Updates"
         },
         "monetisation": {
@@ -3108,8 +3226,43 @@
         },
         "qol-ui": {
           "v": "custom",
-          "note": "UI scaling option, inventory search bar, multi-select drag and drop",
+          "note": "UI scaling option, inventory search bar, multi-select drag and drop. FPS cap raised from 60 to 144 (wiki edit 11 Jun 2022)",
           "src": "https://swgbeyond.com/threads/new-client-ui-scaling.1644/"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "G9 Rigger ITV listed under QoL; daily missions listed in Exclusive Content",
+          "src": "https://wiki.swgbeyond.com/index.php/Quality_of_Life_Updates"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "G9 Rigger ITV (instant travel vehicle) quest and Magwit's Transmitter listed as QoL",
+          "src": "https://wiki.swgbeyond.com/index.php/Quality_of_Life_Updates"
+        },
+        "heroics": {
+          "v": "custom",
+          "note": "Legendary Heroics, Spooky Exar Kun and Tusken King (Oct 2026); Legendary Death Watch Bunker coming soon",
+          "src": "https://wiki.swgbeyond.com/index.php/Exclusive_Content"
+        },
+        "syren": {
+          "v": "stock",
+          "note": "The wiki has a Secrets of the Syren page",
+          "src": "https://wiki.swgbeyond.com/index.php/Main_Page"
+        },
+        "beast-master": {
+          "v": "custom",
+          "note": "Wiki page Beast Master plus Familiars",
+          "src": "https://wiki.swgbeyond.com/index.php/Main_Page"
+        },
+        "nge-battlefields": {
+          "v": "custom",
+          "note": "Battlefields listed on QoL and PvP content pages; Hoth Ball is new",
+          "src": "https://wiki.swgbeyond.com/index.php/Quality_of_Life_Updates"
+        },
+        "mac-linux": {
+          "v": "partial",
+          "note": "No official support; a community forum guide (Jan 2025) runs the launcher and game through Lutris/Wine.",
+          "src": "https://swgbeyond.com/threads/guide-to-getting-beyond-to-work-on-linux.1408"
         }
       },
       "inspected": {
@@ -3181,7 +3334,9 @@
         "site": "https://swgevolve.com/",
         "wiki": "https://swgevolve.com/wiki",
         "github": "https://github.com/SWGEvolve",
-        "discord": "https://discord.gg/P2XmhjS7ZM"
+        "discord": "https://discord.gg/P2XmhjS7ZM",
+        "patchNotes": "https://swgevolve.com/forums/category/25/patch-notes",
+        "forums": "https://swgevolve.com/forums/"
       },
       "claims": [
         {
@@ -3285,13 +3440,13 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "64-bit SWG 2.0 \"2.0b\" client",
-          "src": "https://swgevolve.com/play/"
+          "note": "64-bit client and server; server migrated to 64-bit in Chapter 6.1 (Jul 2026); client article Aug 23 2026",
+          "src": "https://swgevolve.com/forums/topic/1393/chapter-6.1-07-04-2026"
         },
         "renderer": {
           "v": "custom",
-          "note": "Vulkan renderer (gl_vk_r)",
-          "src": "https://swgevolve.com/play/"
+          "note": "Vulkan rendering claimed on the home page; the /play/ page does not mention Vulkan. Chapter 6.1 notes mention an upcoming '64-bit DirectX 11 client', so the renderer line may be mixed. Change src to the home page.",
+          "src": "https://swgevolve.com/"
         },
         "mac-linux": {
           "v": "custom",
@@ -3356,6 +3511,16 @@
           "v": "custom",
           "note": "Third toolbar row, cooldown timers, health/action bar text, lockable toolbar; waypoint limit 1000",
           "src": "https://swgevolve.com/wiki/qol-ui/"
+        },
+        "collections": {
+          "v": "custom",
+          "note": "Wiki has a Collections page and a 'Collections QOL: Collections tracking and rewards' section",
+          "src": "https://swgevolve.com/wiki/qolfeatures/"
+        },
+        "heroics": {
+          "v": "custom",
+          "note": "Heroic Undead Bunker, hardmode instances and a Heroic & Quest QOL section; Exar Kun and Tusken events run",
+          "src": "https://swgevolve.com/wiki/qolfeatures/"
         }
       },
       "inspected": {
@@ -3412,7 +3577,9 @@
         "site": "https://swglegends.com/",
         "wiki": "https://swglegends.com/wiki",
         "github": "https://github.com/SWGLegends",
-        "discord": "https://discord.gg/swg-legends"
+        "discord": "https://discord.gg/swg-legends",
+        "patchNotes": "https://swglegends.com/news",
+        "roadmap": "https://swglegends.com/roadmap"
       },
       "claims": [
         {
@@ -3497,7 +3664,7 @@
         },
         "qol": {
           "v": "custom",
-          "note": "Expertise build slots, galactic blacklist, in-game browser (2026)",
+          "note": "Expertise build slots, galactic blacklist, in-game browser (2026). Galactic Vacant Building Demolishing Movement (Oct 2026), Decoration Mode (May 2026), 240 FPS cap and background frame limits (Dec 2026), client mods update (Jan 2025)",
           "src": "https://swglegends.com/roadmap"
         },
         "monetisation": {
@@ -3516,9 +3683,9 @@
           "src": "https://swglegends.com/news/development-update-december-2026-life-day"
         },
         "mac-linux": {
-          "v": "no",
-          "note": "Linux not officially supported; community Wine/Lutris guide",
-          "src": "https://swglegends.com/wiki/index.php?title=Linux_Installation_%26_Setup_Guide"
+          "v": "partial",
+          "note": "Windows-only client; official play page says Linux and macOS run it via Wine, CrossOver or Parallels (zip download). Wiki has Linux guide (Wine, Lutris, Proton, Steam Deck tip). Not officially supported.",
+          "src": "https://swglegends.com/play"
         },
         "own-install": {
           "v": "no",
@@ -3539,6 +3706,31 @@
           "v": "custom",
           "note": "Ship Choose UI gained Travel, Manage, Invite buttons; NEW tags on options",
           "src": "https://swglegends.com/news/development-update-december-2026-life-day"
+        },
+        "heroics": {
+          "v": "custom",
+          "note": "Heroics present (Exar Kun, Tusken King, Axkva Min, IG-88, Grand Admiral Sait, Kizash, Sinya, Old Man, Mellichae) with changed loot; Jul 2025 loot overhaul gives instance Loot Box and Token",
+          "src": "https://swglegends.com/wiki/index.php?title=Development_Update,_2025-07"
+        },
+        "storyteller": {
+          "v": "custom",
+          "note": "Storyteller Expansion shipped May 2026; Dec 2026 update added six Storyteller NPCs and 23 props",
+          "src": "https://swglegends.com/roadmap"
+        },
+        "restuss": {
+          "v": "stock",
+          "note": "Annual 'Battle of Restuss' event runs (2016 onward, Aug 2026); zone itself not described",
+          "src": "https://swglegends.com/wiki/index.php?title=SWG_Legends_Timeline"
+        },
+        "expertise": {
+          "v": "custom",
+          "note": "Expertise kept, with Expertise Build Slots (save, load, swap full builds), June 2026",
+          "src": "https://swglegends.com/roadmap"
+        },
+        "nge-professions": {
+          "v": "stock",
+          "note": "Home page lists 9 professions and space combat",
+          "src": "https://swglegends.com/"
         }
       },
       "inspected": {
@@ -3606,7 +3798,9 @@
       "links": {
         "site": "https://swgsecura.bmcstudios.org/",
         "wiki": "https://swgsecura-wiki.bmcstudios.org/",
-        "discord": "https://discord.com/invite/VmdjBWQTNE"
+        "discord": "https://discord.com/invite/VmdjBWQTNE",
+        "patchNotes": "https://swgsecura-wiki.bmcstudios.org/books/server-updates",
+        "roadmap": "https://swgsecura-wiki.bmcstudios.org/shelves/roadmap"
       },
       "claims": [
         {
@@ -3700,18 +3894,18 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "64-bit NGE-code client",
-          "src": "https://swgsecura.bmcstudios.org/"
+          "note": "64-bit client live since v1.12.0 on both galaxies; 32-bit Windows no longer runs it. New built-in audio replaces Miles; voice chat, in-game browser, video capture removed",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/game-client/page/64-bit-game-client"
         },
         "renderer": {
           "v": "custom",
-          "note": "D3D12 with DLSS, XeSS and FSR frame generation",
-          "src": "https://swgsecura.bmcstudios.org/"
+          "note": "DirectX 12 default since v1.12.0, DX9 fallback; upscalers DLSS/DLAA, XeSS, FSR 3.1 added in v2.2.0 (described as upscalers, not frame generation); optional ray-traced ambient occlusion from 2026-12-03; render scale 50-200%",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/v220-live-update"
         },
         "ui-scale": {
           "v": "custom",
-          "note": "Native 4K and 1080p UI",
-          "src": "https://swgsecura.bmcstudios.org/"
+          "note": "4K-capable UI enabled by a launcher toggle; render scale slider keeps UI sharp. No percentage UI scale slider documented.",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/ui-ux"
         },
         "own-install": {
           "v": "no",
@@ -3728,8 +3922,8 @@
         },
         "qol-travel": {
           "v": "custom",
-          "note": "Instant travel inside cities on both galaxies",
-          "src": "https://swgsecura-wiki.bmcstudios.org/books/secura-origins/page/secura-origins"
+          "note": "Also Movement Speed Revamp live since v2.1.0 (detail not read)",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/player-updates"
         },
         "qol-inventory": {
           "v": "custom",
@@ -3748,13 +3942,18 @@
         },
         "qol-ui": {
           "v": "custom",
-          "note": "Two optional vertical toolbars and a message-of-the-day window (/motd)",
+          "note": "Two optional vertical toolbars and a message-of-the-day window (/motd). Default keymap update, custom keybinding persistence, droid battery indicators",
           "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/v260-live-update"
         },
         "qol-afk": {
           "v": "custom",
           "note": "Connected players are no longer disconnected for being idle",
           "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/idle-players-are-no-longer-disconnected"
+        },
+        "tcg": {
+          "v": "no",
+          "note": "64-bit client removed trading-card-game hooks",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/game-client/page/64-bit-game-client"
         }
       },
       "inspected": {
@@ -3842,7 +4041,8 @@
         "via": null,
         "note": "EURid, the .eu registry, does not publish registration dates.",
         "checked": "2026-12-15"
-      }
+      },
+      "launched": "2024"
     },
     {
       "id": "remastered",
@@ -3857,7 +4057,10 @@
       "summary": "Built on SWG-Source, moving to a 64-bit core. NGE with a custom ruleset.",
       "links": {
         "site": "https://swgremastered.com/",
-        "github": "https://github.com/swgremastered"
+        "github": "https://github.com/swgremastered",
+        "roadmap": "https://swgremastered.com/roadmap/",
+        "news": "https://swgremastered.com/news/",
+        "download": "https://swgremastered.com/download/"
       },
       "highlights": [
         "NGE base with combat and movement reworked to feel like classic play",
@@ -3868,13 +4071,13 @@
       "features": {
         "jtl": {
           "v": "planned",
-          "note": "Roadmap lists space flight 'down the line'; FAQ lists it as current",
-          "src": "https://swgremastered.com/roadmap/"
+          "note": "About FAQ: 'Space flight comes later'; roadmap down the line. Professions page claims JTL runs as full parallel system (contradiction)",
+          "src": "https://swgremastered.com/about/"
         },
         "professions": {
-          "v": "planned",
-          "note": "NGE combat professions now; skill-based professions on the roadmap",
-          "src": "https://swgremastered.com/roadmap/"
+          "v": "custom",
+          "note": "Site lists Marksman, Medic, Dancer, Smuggler, Weaponsmith, Politician; 'No classes, no fixed roles'; professions page says pick a primary combat profession. Skill-based professions still on roadmap",
+          "src": "https://swgremastered.com/"
         },
         "combat": {
           "v": "custom",
@@ -3893,7 +4096,7 @@
         },
         "housing": {
           "v": "planned",
-          "note": "Player housing and cities on the roadmap",
+          "note": "Home page lists 'build a city anywhere on the surface' as feature; roadmap: player housing planned, player cities down the line",
           "src": "https://swgremastered.com/roadmap/"
         },
         "monetisation": {
@@ -3902,14 +4105,14 @@
           "src": "https://swgremastered.com/about/"
         },
         "client-64": {
-          "v": "custom",
-          "note": "64-bit client",
-          "src": "https://swgremastered.com/"
+          "v": "partial",
+          "note": "Site: 'moving to a 64-bit core'; FAQ says 64-bit move 'not fully complete yet'. Windows 64-bit required",
+          "src": "https://swgremastered.com/about/"
         },
         "mac-linux": {
           "v": "planned",
-          "note": "Native macOS launcher planned; Mac via CrossOver meanwhile",
-          "src": "https://swgremastered.com/roadmap/"
+          "note": "Mac launcher installs files only; game does not run on macOS yet. Linux not mentioned. No CrossOver guidance (site mentions 'Crosswire')",
+          "src": "https://swgremastered.com/download/"
         },
         "own-install": {
           "v": "no",
@@ -3959,7 +4162,9 @@
       "links": {
         "github": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit",
         "launcher": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher",
-        "assets": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        "assets": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets",
+        "patchNotes": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets",
+        "releases": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher/releases"
       },
       "highlights": [
         "Hoth with Echo Base, player cities, heroic and expedition quests",
@@ -4021,8 +4226,8 @@
           "src": "https://github.com/edgewoodnm/SWG-2.0-64-bit-Source"
         },
         "client-64": {
-          "v": "planned",
-          "note": "Installed client is 32-bit; a 64-bit DX12 beta is offered separately",
+          "v": "custom",
+          "note": "Experimental 64-bit DirectX 12 client offered as a separate beta; the classic 32-bit client is the default.",
           "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
         },
         "renderer": {
@@ -4033,6 +4238,21 @@
         "own-install": {
           "v": "no",
           "note": "Launcher downloads the full game (6 GB)",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "echo-base": {
+          "v": "custom",
+          "note": "Hoth Echo Base / Imperial Stronghold, frozen heroic chamber in Assets changelog",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "player-cities": {
+          "v": "custom",
+          "note": "Hoth player cities",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "qol-ui": {
+          "v": "partial",
+          "note": "Runtime 0.1.1 added borderless fullscreen and Windows-key desktop switching (x64 client)",
           "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
         }
       },

@@ -22,18 +22,18 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **32 skill-box professions** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (◐) | (◐) | · | · | · | · | ⭐ | · | · | · |
 | **Creature Handler pets** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | · | · | · | · | · | · | · | · |
-| **Player cities** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Player cities** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | ⭐ | (✅) | (✅) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | ⭐ |
 | **Mounts and vehicles** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (◐) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Theme parks** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Original dungeons** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Death Watch Bunker** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Corellian Corvette** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Corellian Corvette** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | ✅ | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Jedi village unlock** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | · | · | · | · | · | · | · | · |
-| **Force Ranking (FRS)** | ⭐ | (✅) | ✅ | ⭐ | (✅) | ⭐ | ⭐ | ⭐ | (✅) | (✅) | ❌ | (✅) | (✅) | (✅) | (✅) | (✅) | ✅ | (❌) | (❌) | 🕒 | · | ✅ | · | · | · | · | · |
+| **Force Ranking (FRS)** | ⭐ | (✅) | ✅ | ⭐ | (✅) | ⭐ | ❌ | ⭐ | (✅) | (✅) | ❌ | (✅) | (✅) | (✅) | (✅) | (✅) | ✅ | (❌) | (❌) | 🕒 | · | ✅ | · | · | · | · | · |
 | **Pre-CU GCW** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (◐) | (◐) | · | · | · | · | · | · | · | · |
 | **Space (JTL)** | 🕒 | ⭐ | (◐) | (◐) | (◐) | ⭐ | ⭐ | ✅ | (◐) | (◐) | ❌ | ❌ | 🕒 | 🕒 | 🕒 | 🕒 | ✅ | 🕒 | 🕒 | ✅ | ✅ | ✅ | ⭐ | ⭐ | (✅) | 🕒 | (✅) |
 | **Veteran rewards** |  |  |  |  |  |  |  |  |  |  | · |  |  |  |  |  |  | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Secrets of the Syren** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Secrets of the Syren** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | (✅) | ✅ | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 
 ## Official content: CU (Apr–Nov 2005)
 
@@ -47,21 +47,21 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **9 professions, levels 1–90** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Expertise** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | ❌ | (✅) | (✅) | (✅) |
-| **Restuss PvP zone** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **9 professions, levels 1–90** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | ✅ | (✅) | (✅) | (✅) | (✅) |
+| **Expertise** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | ⭐ | ❌ | (✅) | (✅) | (✅) |
+| **Restuss PvP zone** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | ✅ | (✅) | (✅) | (✅) | (✅) |
 | **NGE GCW** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Chapter storylines** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Beast Master** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Storyteller and Chronicles** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Collections** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Heroics** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Echo Base (Hoth)** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Beast Master** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | ⭐ | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Storyteller and Chronicles** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | ⭐ | (✅) | (✅) | (✅) | (✅) |
+| **Collections** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | ⭐ | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Heroics** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | ⭐ | ⭐ | ⭐ | (✅) | (✅) | (✅) | (✅) |
+| **Echo Base (Hoth)** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | ⭐ |
 | **Late NGE zones** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Battlefields** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Battlefields** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | ⭐ | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Space GCW** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Atmospheric flight** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |  | ⭐ |  |  | ⭐ | ⭐ |  | ⭐ |
-| **TCG reward items** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (❌) | (❌) | (❌) | (❌) | (❌) | (❌) | (❌) | (❌) |
+| **TCG reward items** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (❌) | (❌) | (❌) | (❌) | ❌ | (❌) | (❌) | (❌) |
 
 ## Additional content (made by the server)
 
@@ -70,15 +70,15 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 | **New planets / zones** |  | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | 🕒 | ✅ | ✅ |  | ❌ |  | 🕒 |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 | **New dungeons / bosses** |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | 🕒 | 🕒 | ✅ | 🕒 |  | 🕒 |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | **New quests / story** |  | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | 🕒 |  |  |  | ✅ |  | ✅ | ✅ |  | 🕒 |  |  | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
-| **Live events** |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| **Live events** |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 
 ## Changes to core systems
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Professions** |  |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | 🕒 | 🕒 | ⭐ |  | ✅ | ✅ |  | ⭐ | ⭐ | ⭐ |  | ⭐ |  | 🕒 | ⭐ |
-| **Combat** |  | ⭐ |  |  | ⭐ | ⭐ | ⭐ | ⭐ |  |  |  | ⭐ |  | 🕒 | ⭐ |  | ✅ | ✅ | ✅ | ⭐ |  | ⭐ |  | ⭐ |  | ⭐ |  |
-| **Jedi unlock** | ✅ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | 🕒 | ⭐ | ⭐ | ⭐ | ✅ | 🕒 | ⭐ | 🕒 | ✅ | 🕒 |  | ⭐ | 🕒 | ⭐ |  | ⭐ |  | ⭐ |  |
+| **Professions** |  |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | 🕒 | 🕒 | ⭐ |  | ✅ | ✅ |  | ⭐ | ⭐ | ⭐ |  | ⭐ |  | ⭐ | ⭐ |
+| **Combat** |  | ⭐ |  |  | ⭐ | ⭐ | ⭐ | ⭐ |  |  |  | ⭐ |  | 🕒 | ⭐ |  | ✅ | ✅ | ◐ | ⭐ |  | ⭐ |  | ⭐ |  | ⭐ |  |
+| **Jedi unlock** | ✅ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ✅ | 🕒 | ⭐ | 🕒 | ✅ | 🕒 |  | ⭐ | ◐ | ⭐ |  | ⭐ |  | ⭐ |  |
 | **GCW / PvP** | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ✅ | 🕒 | ⭐ |  | ✅ | 🕒 |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  |  |
 | **Playable species** |  | ⭐ |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ |  |  |  |  |  | ⭐ |  |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  |
 | **Crafting / resources** |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | 🕒 |  | ⭐ |  | ✅ | ✅ | ❌ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ✅ |  |
@@ -89,21 +89,21 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Faster travel** |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| **Faster travel** |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
 | **Bigger groups** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |
 | **Area loot** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |
 | **Area harvest** |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **Bigger inventory** |  |  | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
 | **Easier banking** |  |  | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |
 | **Group finder** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ |  |  |  |  |  |
-| **More characters** |  |  | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |  | ✅ |  | ✅ |  | ✅ |  |  |  |
+| **More characters** |  |  | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  | ✅ |  |  |  |
 | **Easier buffs** |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  | ✅ |  |  |  |
-| **Better missions** |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |
+| **Better missions** |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | **Vendor improvements** |  | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |  |  |  |  |
-| **Interface improvements** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| **Interface improvements** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ◐ |
 | **No idle kick** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ❌ |  |  |  | ✅ |  |  |  |
 | **Discord chat relay** |  |  |  |  |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
-| **Item recovery** |  | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Item recovery** |  | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  | ◐ |  |  |  |  |  |  |  |  |  |  |  |  |
 | **Other QoL changes** |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 
 ## Rules and quality of life
@@ -111,15 +111,15 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **XP rate** |  |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ |  | ✅ | ⭐ | ⭐ |  |  |  |  |  |  | ✅ |  |  |  |  | ⭐ |  |  | ⭐ |
-| **Donations / shop** |  |  | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  | ⭐ | ⭐ |  | ⭐ | ⭐ |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ❌ | ❌ |  |
+| **Donations / shop** | ⭐ |  | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  | ⭐ | ⭐ |  | ⭐ | ⭐ |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ❌ | ❌ |  |
 
 ## Client and tech
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Ships the swg-ninja client** | ❌ | ❌ |  | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |  | ❌ |  |  |  | ❌ | · |  | · | · | · | · | · | · | · | · | · |
-| **64-bit client** |  |  |  | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ❌ | ❌ |  |  | ✅ | ❌ |  |  | ✅ | ❌ | ✅ | ✅ | ✅ |  | ✅ | 🕒 |
+| **Ships the swg-ninja client** | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |  | ❌ |  |  |  | ❌ | · | ❌ | · | · | · | · | · | · | · | · | · |
+| **64-bit client** |  |  |  | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ❌ | ❌ |  |  | ✅ | ❌ |  |  | ✅ | ❌ | ✅ | ✅ | ✅ |  | ◐ | ✅ |
 | **Modern renderer** |  |  |  |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |  |  | ✅ | ❌ |  |  | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | **UI scaling** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  |  |
-| **Mac / Linux** |  |  |  |  |  |  | ✅ |  |  |  |  |  | ❌ |  |  |  |  |  |  | ❌ |  | ✅ | ❌ |  |  | 🕒 |  |
+| **Mac / Linux** | ◐ |  |  |  |  |  | ✅ |  |  |  |  |  | ❌ |  |  |  |  |  |  | ◐ | ◐ | ✅ | ◐ |  |  | 🕒 |  |
 | **Needs own SWG install** | ✅ |  | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ |  | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ❌ | ❌ | ❌ | ❌ | ❌ |  | ❌ | ❌ |

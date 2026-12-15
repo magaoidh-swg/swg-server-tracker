@@ -58,6 +58,14 @@
     return el('td', { class: 'dom', title }, d.registered);
   }
 
+  // "linuxGuide" -> "Linux guide", "faq" -> "FAQ"
+  const linkWords = { faq: 'FAQ', patchNotes: 'Patch notes', site2: 'Second site', gitlab: 'GitLab', github: 'GitHub', youtube: 'YouTube', devTools: 'Developer tools' };
+  function linkLabel(k) {
+    if (linkWords[k]) return linkWords[k];
+    const w = k.replace(/([a-z])([A-Z])/g, '$1 $2').toLowerCase();
+    return w.charAt(0).toUpperCase() + w.slice(1);
+  }
+
   function detail(s) {
     const td = el('td', { colspan: '10' });
     td.append(el('p', {}, s.summary));
@@ -81,7 +89,7 @@
     if (s.launched) td.append(el('p', {}, el('strong', {}, 'Launched: '), s.launched));
     const links = el('ul', { class: 'links' });
     for (const [k, url] of Object.entries(s.links || {}))
-      links.append(el('li', {}, el('a', { href: url, rel: 'noopener' }, k)));
+      links.append(el('li', {}, el('a', { href: url, rel: 'noopener' }, linkLabel(k))));
     td.append(links);
     if (s.claims && s.claims.length) {
       td.append(el('p', {}, el('strong', {}, 'Claims checked')));
