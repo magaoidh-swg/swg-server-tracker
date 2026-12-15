@@ -19,6 +19,7 @@
   };
 
   document.getElementById('updated').textContent = data.updated;
+  for (const n of document.querySelectorAll('.n-servers')) n.textContent = data.servers.length;
 
   for (const key of ['backend', 'era', 'status', 'source']) {
     const sel = document.getElementById('f-' + key);
@@ -260,6 +261,42 @@
     const all = lj.launchers || [];
     const items = all.filter(l => !l.status);
     const missing = all.filter(l => l.status);
+    // Side-by-side table: one row per captured launcher, grouped by technology.
+    (function renderLauncherTable() {
+      const tb = document.querySelector('#ltable tbody');
+      const fam = ['Qt (C++)', 'Tauri', '.NET', 'Java', 'Kotlin (JVM)', 'Electron'];
+      const rank = l => { const i = fam.indexOf(l.family); return i < 0 ? fam.length : i; };
+      const rows = [...items].sort((a, b) => rank(a) - rank(b) || (byId[a.server] || a.server).localeCompare(byId[b.server] || b.server));
+      const yn = (v, why) => {
+        const td = el('td', { class: 'c' });
+        if (v === true) td.append(el('span', { class: 'yn yes', title: why || 'Yes' }, '✓'), el('span', { class: 'sr' }, 'Yes'));
+        else if (v === false) td.append(el('span', { class: 'yn no', title: why || 'No' }, '✕'), el('span', { class: 'sr' }, 'No'));
+        else td.append(el('span', { class: 'yn unk', title: why || 'Not checked' }, ''), el('span', { class: 'sr' }, 'Unknown'));
+        return td;
+      };
+      for (const l of rows) {
+        const f = l.facts || {};
+        const deps = l.dependencies || [];
+        const plat = el('td', { class: 'plat' });
+        for (const [k, n] of [['windows', 'W'], ['macos', 'M'], ['linux', 'L']]) {
+          const has = (f.platforms || []).includes(k);
+          plat.append(el('span', { class: 'pf' + (has ? ' on' : ''), title: (has ? '' : 'No ') + { windows: 'Windows', macos: 'macOS', linux: 'Linux' }[k] }, n));
+        }
+        if (!f.platforms) plat.replaceChildren();
+        tb.append(el('tr', {},
+          el('th', { scope: 'row' }, byId[l.server] || l.server),
+          el('td', {}, l.name, l.version ? el('span', { class: 'sub' }, 'v' + l.version) : null),
+          el('td', {}, l.family || ''),
+          el('td', {}, f.runtime || l.tech || '', f.runtimeReleased ? el('span', { class: 'sub' }, 'released ' + f.runtimeReleased) : null),
+          yn(f.runtimeSupported, f.runtimeSupportNote),
+          yn(l.selfContained, deps.length ? 'Needs ' + deps.join(', ') : null),
+          yn(f.native, f.nativeNote),
+          yn(f.arch ? f.arch === 'x64' || f.arch === 'arm64' : null, f.arch || null),
+          yn(f.signed, f.signer || null),
+          yn(f.autoUpdate, f.autoUpdateHow || null),
+          plat));
+      }
+    })();
     const gal = document.getElementById('launchers');
     const dlg = document.getElementById('l-dialog');
     if (!items.length) {

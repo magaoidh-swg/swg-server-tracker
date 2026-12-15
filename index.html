@@ -5,12 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SWG Server Tracker</title>
 <meta name="description" content="A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.">
-<link rel="stylesheet" href="assets/style.css?v=22">
+<link rel="stylesheet" href="assets/style.css?v=25">
 </head>
 <body>
 <header class="wrap">
+  <img class="hero-meme" src="assets/fun-begins.jpg" width="720" height="534" alt="Anakin Skywalker grinning in his starfighter cockpit, captioned: This is where the fun begins.">
   <h1>SWG Server Tracker</h1>
-  <p class="lede">Star Wars Galaxies has more private servers than anyone can keep up with. This page lists them side by side: what each one runs on, which client it uses, how open its code is, and where to find it.</p>
+  <p class="lede">So you'd like to play Star Wars Galaxies again. Easy. Pick an era: Pre-CU, CU or NGE. Pick one of <span class="n-servers">27</span> servers. Check its client speaks that era's protocol, because none of them speak both. Install its launcher (each one has its own), join its Discord, read its wiki, and hope it's still running next year. Then do it all again, because your friends picked a different server.</p>
+  <p class="lede">Nobody planned it this way. Every team started with good intentions, its own code, its own launcher and its own donation page, and twenty years on there are dozens of them. This page is the map we wished we'd had: every server side by side, what it runs on, which client it uses, how open its code is, what it costs, and where to find it.</p>
   <p class="meta">Last checked <span id="updated"></span> · <a href="https://github.com/magaoidh-swg/swg-server-tracker">Source on GitHub</a></p>
   <p class="report">Spotted something wrong, or a server we've missed? <a href="https://github.com/magaoidh-swg/swg-server-tracker/issues/new/choose">Open an issue</a> with links or screenshots as evidence.</p>
 </header>
@@ -18,6 +20,10 @@
 <main class="wrap">
   <section aria-labelledby="servers-h">
     <h2 id="servers-h">Servers</h2>
+    <figure class="meme">
+      <img src="assets/came-across-my-desk.jpg" width="600" height="541" loading="lazy" alt="Jordan Belfort on the phone in The Wolf of Wall Street, captioned: something just came across my desk, John.">
+      <figcaption>Another new server, announced on r/swg.</figcaption>
+    </figure>
     <div class="filters" role="group" aria-label="Filters">
       <input id="q" type="search" placeholder="Search servers" aria-label="Search servers">
       <select id="f-backend" aria-label="Backend"><option value="">Any backend</option></select>
@@ -39,6 +45,10 @@
 
   <section aria-labelledby="money-h">
     <h2 id="money-h">Running costs and donations</h2>
+    <figure class="meme">
+      <img src="assets/buy-more.jpg" width="720" height="301" loading="lazy" alt="Jordan Belfort on the phone in The Wolf of Wall Street, captioned: The only problem you're gonna have is that you didn't buy more.">
+      <figcaption>Every donation page, give or take.</figcaption>
+    </figure>
     <p>What each server says it costs to run, the donation goal it shows, and how much it has raised so far. A <strong>?</strong> means the server doesn't publish that figure. Each number links to where it was shown, and the date it was checked.</p>
     <p class="count" id="m-total"></p>
     <div class="proj" id="proj" aria-label="Annual cost projection"></div>
@@ -76,6 +86,37 @@
     <h2 id="launchers-h">Launcher madness</h2>
     <p>Almost every server ships its own launcher, built on whatever its team liked: Electron, Tauri, Java, .NET, Kotlin or native code. Here they are side by side, as they look before you log in. A launcher that runs on its own is marked <em>self-contained</em>; one that makes you install something first, such as Java or a .NET runtime, says what it needs.</p>
     <p class="count" id="l-count"></p>
+    <h3 id="lt-h">Side by side</h3>
+    <p>One row per launcher, from the copy we installed. Each column is a yes/no fact we checked on the installed files or the server's download page; a blank means we couldn't tell.</p>
+    <div class="table-scroll">
+      <table id="ltable" class="ltable" aria-labelledby="lt-h">
+        <thead>
+          <tr>
+            <th scope="col">Server</th>
+            <th scope="col">Launcher</th>
+            <th scope="col">Built with</th>
+            <th scope="col">Runtime</th>
+            <th scope="col" class="c" title="The runtime version still receives security fixes">Runtime patched</th>
+            <th scope="col" class="c" title="Runs without installing anything first">Self-contained</th>
+            <th scope="col" class="c" title="No bundled browser engine and no virtual machine">Native</th>
+            <th scope="col" class="c" title="The launcher program is 64-bit">64-bit</th>
+            <th scope="col" class="c" title="The program carries a valid code-signing signature">Signed</th>
+            <th scope="col" class="c" title="Updates itself">Auto-updates</th>
+            <th scope="col" title="Systems the server offers a launcher for">Platforms</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <dl class="lt-def" id="lt-def">
+      <dt>Runtime patched</dt><dd>The runtime version the launcher ships or needs (Electron, .NET, Java, Qt, Tauri) still gets security fixes from its makers. A launcher on an unpatched runtime keeps every vulnerability found in it since. This is the main measure of risk here.</dd>
+      <dt>Self-contained</dt><dd>Runs straight after install. Parts every Windows 11 PC already has, such as WebView2, don't count against it; anything you must install yourself, such as Java, does.</dd>
+      <dt>Native</dt><dd>No bundled browser engine and no virtual machine. Qt (C++) and Tauri (Rust using Windows' own WebView2) count; Electron bundles a full Chromium browser, and .NET, Java and Kotlin run on a virtual machine.</dd>
+      <dt>64-bit</dt><dd>The launcher program itself, not the game.</dd>
+      <dt>Signed</dt><dd>The program has a valid code-signing signature, so Windows can show who published it. Unsigned programs trigger SmartScreen warnings.</dd>
+      <dt>Platforms</dt><dd>W = Windows, M = macOS, L = Linux: the builds the server offers for download.</dd>
+    </dl>
+    <h3>Screenshots</h3>
     <div id="launchers" class="gallery"></div>
     <dialog id="l-dialog" class="l-dialog"><form method="dialog"><button class="l-close" aria-label="Close">✕</button></form><img id="l-big" alt=""><p id="l-cap"></p></dialog>
   </section>
@@ -106,11 +147,12 @@
 
 <footer class="wrap">
   <p><strong>Corrections and additions:</strong> please <a href="https://github.com/magaoidh-swg/swg-server-tracker/issues/new/choose">open an issue</a>. Evidence such as links and screenshots helps us check it quickly. <a href="https://github.com/magaoidh-swg/swg-server-tracker/issues">See open issues</a>.</p>
+  <p>The film stills are satire and belong to their owners; the data next to them is checked and sourced.</p>
   <p>Community-maintained and unofficial. Star Wars Galaxies is a trademark of its owners; no server here is affiliated with them. Facts come from each project's own pages and public repos; open an issue if something is wrong.</p>
 </footer>
 
 <script src="assets/money.js?v=20"></script>
 <script src="assets/matrix.js?v=1"></script>
-<script src="assets/app.js?v=23"></script>
+<script src="assets/app.js?v=25"></script>
 </body>
 </html>
