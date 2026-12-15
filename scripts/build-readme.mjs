@@ -4,17 +4,17 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const data = JSON.parse(readFileSync('data/servers.json', 'utf8'));
 const label = {
-  backend: { core3: 'Core3', mmoserver: 'MMOServer (ANH)', 'nge-source': 'NGE source', holocore: 'Holocore', unknown: 'Unknown' },
+  backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (SWG:ANH)', 'nge-source': 'NGE source (SWG-Source)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
   era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
   status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
   source: { public: '🟢 Public', partial: '🟡 Partial', closed: '🔴 Closed' }
 };
 const cell = s => String(s ?? '').replace(/\|/g, '\\|');
 const groups = [
-  ['core3', 'SWGEmu Core3 based'],
-  ['mmoserver', 'SWG:ANH MMOServer based'],
+  ['core3', 'Core3 (SWGEmu team)'],
+  ['mmoserver', 'MMOServer (SWG:ANH team)'],
+  ['holocore', 'Holocore (ProjectSWG team)'],
   ['unknown', 'Backend not stated'],
-  ['holocore', 'Holocore (ProjectSWG)'],
   ['nge-source', 'NGE source based (SWG-Source and the leaked NGE code)']
 ];
 

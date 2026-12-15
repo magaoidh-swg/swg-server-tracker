@@ -2,10 +2,10 @@
   "updated": "2026-12-15",
   "legend": {
     "backend": {
-      "core3": "SWGEmu Core3 (C++ engine3 + Lua). Clean-room emulator, AGPL-3.0.",
-      "mmoserver": "SWG:ANH MMOServer (C++ and Lua). Clean-room Pre-CU emulator from 2009, GPL-3.0.",
+      "core3": "Core3: the SWGEmu team's clean-room Pre-CU emulator (C++ engine3 + Lua), AGPL-3.0.",
+      "mmoserver": "MMOServer: the SWG:ANH team's clean-room Pre-CU emulator (C++ and Lua, from 2009), GPL-3.0.",
       "nge-source": "Built from SOE's leaked NGE server source, usually via the SWG-Source project.",
-      "holocore": "ProjectSWG Holocore (Kotlin/Java on the JVM). Clean-room emulator, AGPL-3.0.",
+      "holocore": "Holocore: the ProjectSWG team's clean-room CU emulator (Kotlin/Java on the JVM), AGPL-3.0.",
       "unknown": "Not stated by the project."
     },
     "era": {

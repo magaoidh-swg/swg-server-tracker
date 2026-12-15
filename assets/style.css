@@ -184,3 +184,6 @@ table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 @media (max-width: 560px) {
   .matrix col.c-feat { width: 108px; }
 }
+
+.matrix .gstart { border-left: 2px solid var(--border); }
+.m-key { font-size: 0.85rem; color: var(--muted); }

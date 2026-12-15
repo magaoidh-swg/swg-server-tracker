@@ -3,7 +3,7 @@
     ['data/servers.json', 'data/features.json'].map(async u => (await fetch(u)).json()));
   const L = data.legend;
   const label = {
-    backend: { core3: 'Core3', mmoserver: 'MMOServer (ANH)', 'nge-source': 'NGE source', holocore: 'Holocore', unknown: 'Unknown' },
+    backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (SWG:ANH)', 'nge-source': 'NGE source (SWG-Source)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
     era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
     status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
     source: { public: 'Public', partial: 'Partial', closed: 'Closed' }
@@ -118,24 +118,29 @@
   const info = document.getElementById('m-info');
 
   // Features down the side (grouped), servers across the top (grouped by backend family).
-  // Column groups across the top. Small families share one group so headers don't stretch columns.
+  // One column group per server architecture. Narrow groups use their short label; the full
+  // name is in the tooltip and the key below the matrix.
   const colGroups = [
-    { name: 'Core3', has: ['core3'] },
-    { name: 'Other / unknown', has: ['mmoserver', 'holocore', 'unknown'] },
-    { name: 'NGE source', has: ['nge-source'] }
+    { id: 'core3', full: 'Core3 · SWGEmu team', short: 'Core3' },
+    { id: 'mmoserver', full: 'MMOServer · SWG:ANH team', short: 'ANH' },
+    { id: 'holocore', full: 'Holocore · ProjectSWG team', short: 'PSWG' },
+    { id: 'unknown', full: 'Backend unknown', short: '?' },
+    { id: 'nge-source', full: 'NGE source · SWG-Source', short: 'NGE' }
   ];
   function renderMatrix(list) {
     const groups = feat.groups.filter(g => !groupSel.value || g.id === groupSel.value);
-    const cols = colGroups.flatMap(g => list.filter(s => g.has.includes(s.backend)));
+    const cols = colGroups.flatMap(g => list.filter(s => s.backend === g.id));
+    const firsts = new Set(colGroups.map(g => cols.find(s => s.backend === g.id)).filter(Boolean));
+    const gs = s => firsts.has(s) ? ' gstart' : '';
     const table = document.getElementById('matrix');
     const head1 = el('tr', {}, el('th', { class: 'stick', rowspan: '2', scope: 'col' }, 'Feature'));
     const head2 = el('tr');
     for (const g of colGroups) {
-      const n = cols.filter(s => g.has.includes(s.backend)).length;
-      if (n) head1.append(el('th', { colspan: String(n), class: 'grp', scope: 'colgroup', title: g.name }, g.name));
+      const n = cols.filter(s => s.backend === g.id).length;
+      if (n) head1.append(el('th', { colspan: String(n), class: 'grp gstart', scope: 'colgroup', title: g.full }, n >= 4 ? g.full : g.short));
     }
     for (const s of cols)
-      head2.append(el('th', { class: 'feat', scope: 'col', title: s.name + ' · ' + label.backend[s.backend] + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
+      head2.append(el('th', { class: 'feat' + gs(s), scope: 'col', title: s.name + ' · ' + label.backend[s.backend] + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
         el('span', {}, s.name)));
     const body = el('tbody');
     for (const g of groups) {
@@ -145,7 +150,7 @@
         const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row', title: f.desc }, f.name));
         for (const s of cols) {
           const c = (s.features || {})[f.id] || { v: 'unknown' };
-          const td = el('td', { class: 'cell', title: s.name + ' · ' + vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v }, mark[c.v]));
+          const td = el('td', { class: 'cell' + gs(s), title: s.name + ' · ' + vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v }, mark[c.v]));
           if (c.v !== 'unknown') {
             td.tabIndex = 0;
             const show = () => {

@@ -31,20 +31,31 @@ on r/swg (December 2026). It argues for building in the open, building modules i
 forks, and working toward one modern client. The
 [r/swg wiki](https://www.reddit.com/r/swg/wiki/index/) keeps another list of servers.
 
-## The two families
+## Server architectures
 
-The game's network protocol splits the scene in two, and a client only works with one side:
+Three teams wrote clean-room emulators, rebuilding the server from scratch without SOE's code:
 
-| | Core3 family | NGE-source family |
+| Architecture | Team | Era | Language | Licence |
+|---|---|---|---|---|
+| [Core3](https://github.com/swgemu/Core3) | SWGEmu | Pre-CU (Publish 14.1) | C++ (engine3) and Lua | AGPL-3.0 |
+| [MMOServer](https://github.com/swganh/mmoserver) | SWG:ANH | Pre-CU (Publish 14.1) | C++ and Lua | GPL-3.0 |
+| [Holocore](https://github.com/ProjectSWGCore/Holocore) | ProjectSWG | CU (Publish 23/24) | Kotlin and Java | AGPL-3.0 |
+
+Core3 and MMOServer were the two original Pre-CU emulators. Core3 became the base for most
+Pre-CU servers. MMOServer went quiet around 2015 and was revived in 2025 as
+[SWG Rebellion](https://swg-rebellion.com/). Holocore is the CU emulator behind ProjectSWG.
+[CUEmu](https://cuemu.com/) also targets CU but doesn't say what it runs on.
+
+The fourth family is not an emulator. [SWG-Source](https://github.com/SWG-Source) is built from
+SOE's leaked NGE server code, and most NGE servers come from it.
+
+The network protocol splits these in two, and a client only works with one side:
+
+| | Pre-CU / CU emulators | NGE-source servers |
 |---|---|---|
-| Server | [SWGEmu Core3](https://github.com/swgemu/Core3) (C++ and Lua), a clean-room emulator, AGPL-3.0 | [SWG-Source](https://github.com/SWG-Source), built from SOE's leaked NGE server code |
-| Era it starts from | Pre-CU (Publish 14.1) | NGE (the final live game) |
+| Era it starts from | Pre-CU or CU | NGE (the final live game) |
 | Client | Official 14.1 client, or the rebuilt [swg-ninja client](https://gitlab.com/swgninja/swg-ninja-client) | SWG-Source client, or a server's own 64-bit build |
 | Typical custom work | JTL, new planets, Jedi changes, QoL | CU or Pre-CU style combat and skills on NGE content, 64-bit clients |
-
-[SWG:ANH's MMOServer](https://github.com/swganh/mmoserver), a second clean-room Pre-CU emulator from 2009,
-was revived in 2025 as [SWG Rebellion](https://swg-rebellion.com/). Two CU-era projects sit apart: [CUEmu](https://cuemu.com/) (backend not stated) and
-[ProjectSWG](https://projectswg.com/) (its own Kotlin/Java emulator, Holocore).
 
 ## Servers and clients
 
@@ -54,7 +65,7 @@ verified.
 
 <!-- tables:start -->
 
-### SWGEmu Core3 based
+### Core3 (SWGEmu team)
 
 | Server | Era | Client | Status | Source | Links |
 |---|---|---|---|---|---|
@@ -74,11 +85,17 @@ verified.
 | **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | 🟢 Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/wCcBs2PWRA) |
 | **SWG Sunfire** | Pre-CU | Pre-CU client | Beta | 🔴 Closed | [site](https://swgsunfire.com/) |
 
-### SWG:ANH MMOServer based
+### MMOServer (SWG:ANH team)
 
 | Server | Era | Client | Status | Source | Links |
 |---|---|---|---|---|---|
 | **SWG Rebellion (SWG:ANH revival)** | Pre-CU | Your own Publish 14.1 Pre-CU client install | In development | 🟢 Public | [site](https://swg-rebellion.com/) · [forum](https://swg-rebellion.com/forum/) · [source](https://github.com/swganh/mmoserver) · [reddit](https://www.reddit.com/r/swg/comments/1ykterr/reviving_swganh_a_precu_server_built_with_ai_help/) |
+
+### Holocore (ProjectSWG team)
+
+| Server | Era | Client | Status | Source | Links |
+|---|---|---|---|---|---|
+| **ProjectSWG (Holocore)** | CU | Not stated (CU-era client + PSWG launcher) | Offline | 🟢 Public | [site](https://projectswg.com/) · [source](https://github.com/ProjectSWGCore/Holocore) · [discord](https://discord.gg/BWhBx4F) |
 
 ### Backend not stated
 
@@ -86,12 +103,6 @@ verified.
 |---|---|---|---|---|---|
 | **SWG New Beginnings (SWGNB)** | Pre-CU | 'Modernized client' + SWGNB installer | In development | 🟡 Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
 | **CUEmu** | CU | CU-era client + CUEmu launcher | Beta | 🔴 Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) |
-
-### Holocore (ProjectSWG)
-
-| Server | Era | Client | Status | Source | Links |
-|---|---|---|---|---|---|
-| **ProjectSWG (Holocore)** | CU | Not stated (CU-era client + PSWG launcher) | Offline | 🟢 Public | [site](https://projectswg.com/) · [source](https://github.com/ProjectSWGCore/Holocore) · [discord](https://discord.gg/BWhBx4F) |
 
 ### NGE source based (SWG-Source and the leaked NGE code)
 
