@@ -1569,10 +1569,11 @@
       "name": "SWG New Beginnings (SWGNB)",
       "backend": "core3",
       "era": "pre-cu",
+      "eraNote": "Pre-CU on an NGE-codebase client",
       "status": "dev",
-      "client": "Own 64-bit client (SWGNB64.exe, \"SwgClient_r 2.0b\", likely the SWG 2.0 / SWG-Source code line) set up for the Pre-CU 14.1 protocol; native DX12, DLSS/XeSS",
+      "client": "NGE-codebase 64-bit client (SWG 2.0 / Stella Bellum client-tools-64 line, like Evolve) running the Pre-CU 14.1 protocol, with the Pre-CU skill tree and combat queue UI added back; native DX12, DLSS/XeSS",
       "source": "partial",
-      "summary": "Pre-CU content with custom additions (Hoth, Gungan zone, familiars, podracer and other vehicles, structure management UI). Its 64-bit DX12 client speaks the Pre-CU 14.1 protocol but appears to come from the SWG 2.0 / SWG-Source (NGE) client code line; verification in progress. The server backend is not stated.",
+      "summary": "Pre-CU gameplay with custom additions (Hoth, Gungan zone, familiars, podracer and other vehicles, structure management UI). Its client is built from the NGE client code (the same SWG 2.0 64-bit line as SWG Evolve), set up to speak the Pre-CU 14.1 protocol and load Pre-CU data, with Pre-CU UI such as the skill tree put back. The server backend is not stated.",
       "links": {
         "site": "https://swgnb.com/",
         "github": "https://github.com/SWGNB",
@@ -1581,8 +1582,8 @@
       "claims": [
         {
           "claim": "SWG-Source NGE client with Pre-CU content",
-          "verdict": "unverified",
-          "note": "Content and protocol are Pre-CU (network version 20050408-18:00). The exe identifies as \"SwgClient_r 2.0b\", the SWG 2.0 line built on SWG-Source client code, so an NGE-codebase client running Pre-CU is plausible. Being verified."
+          "verdict": "confirmed",
+          "note": "The client is NGE code (SWG 2.0 line from SWG-Source client-tools) running Pre-CU: it contains the NGE-only interface classes, the 14.1 network version, and re-added Pre-CU skill and combat-queue windows."
         },
         {
           "claim": "Can't find GitHub",
@@ -1592,7 +1593,7 @@
         {
           "claim": "Backend",
           "verdict": "unverified",
-          "note": "Pre-CU protocol and port 44453 fit Core3, but an SWG-Source server can be set up the same way. Not stated by the team."
+          "note": "Listed under Core3 as the most likely Pre-CU emulator (14.1 protocol, Lua hiring, port 44453). Not stated by the team; an SWG-Source server reconfigured for Pre-CU is also possible."
         }
       ],
       "highlights": [
@@ -1657,14 +1658,14 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
+        "method": "Ran the official launcher installer (2.8.23, no account) and compared the shipped client exe with the original Pre-CU 14.1, SWG-Source NGE and SWG Evolve clients. Nothing was run or extracted beyond the installer.",
         "findings": [
-          "Client SWGNB64.exe: x64, version info \"SwgClient_r\" 2.0b, built Nov 2026",
-          "Network version 20050408-18:00 (Pre-CU Publish 14.1); no NGE string",
-          "Archives: retail Pre-CU data/patch up to patch_14, RotW sku1 only, plus ~40 custom beginnings_*/nb_* archives (~16 GB total)",
-          "Native DX12 renderer (SWGNB.RendererDX12.dll) behind the legacy gl05-07 slots; NVIDIA DLSS/Reflex and Intel XeSS",
-          "Version info \"SwgClient_r 2.0b\" matches the SWG 2.0 64-bit (Malakai) line, which is built on SWG-Source client code; codebase check in progress",
-          "Live login server on port 44453; separate Test Center"
+          "SWGNB64.exe: x64, version \"SwgClient_r 2.0b\", \"Compiled for Stella Bellum Testing\", the same provenance as SWG Evolve's 64-bit client",
+          "Contains the NGE-only interface code (expertise, roadmap, collections, GCW, TCG, voice chat), none of which exists in the original 14.1 client",
+          "Also contains Pre-CU windows the NGE client dropped: the skill tree (SwgCuiSkills2) and combat queue",
+          "Network version 20050408-18:00 (Pre-CU Publish 14.1); launcher galaxies typed \"PreCU\"",
+          "Pre-CU archive set plus ~40 New Beginnings archives (~16 GB); native DX12 renderer with DLSS and XeSS",
+          "Launcher: Inno Setup installer, launcher then downloads the client from its own manifest; shipped exe matches the official manifest hash"
         ]
       }
     },
@@ -2381,7 +2382,7 @@
         "method": "Installed with the official launcher (no account) and inspected the client files read-only.",
         "findings": [
           "Client: 64-bit, network version 20100225-17:43 (SWG-Source NGE)",
-          "Lineage: SWG 2.0 64-bit (Malakai) \"2.0b\" build",
+          "Lineage: SWG 2.0 64-bit \"2.0b\" build, \"Compiled for Stella Bellum Testing\" (client-tools-64)",
           "Renderers: gl11_r and gl_vk_r (Vulkan); D3D12 references",
           "Custom .evo archives; full game is about 3.6 GB",
           "Launcher: Tauri 0.7.2 with a Rust patcher; downloads the full game"
