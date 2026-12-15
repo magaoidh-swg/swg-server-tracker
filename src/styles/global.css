@@ -171,3 +171,8 @@
 .prose-tracker p { margin-block: .6em; line-height: 1.65; }
 .prose-tracker a, a.tlink { color: var(--st-beta); text-underline-offset: 3px; }
 .prose-tracker a:hover, a.tlink:hover { text-decoration: underline; }
+
+/* Page container: full width with responsive gutters, capped on very wide screens. */
+.wrap { width: 100%; max-width: 120rem; margin-inline: auto; padding-inline: 1rem; }
+@media (min-width: 640px) { .wrap { padding-inline: 1.5rem; } }
+@media (min-width: 1024px) { .wrap { padding-inline: 2rem; } }

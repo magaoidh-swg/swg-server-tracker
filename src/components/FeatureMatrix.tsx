@@ -73,7 +73,7 @@ export default function FeatureMatrix({ servers, feat, base }: { servers: Server
                     className="sticky left-0 z-10 border-b border-r bg-card px-3 py-1.5 text-left font-normal group-hover/row:bg-muted">{f.name}</th>
                   {cols.map(s => {
                     const c = displayCell(g, resolveCell(s, f, feat));
-                    const cls = cn('h-8 w-9 border-b text-center group-hover/row:bg-muted/60', firstIds.has(s.id) && 'border-l');
+                    const cls = cn('relative h-8 w-9 border-b text-center group-hover/row:bg-muted/60', firstIds.has(s.id) && 'border-l');
                     if (c.v === 'unknown') return <td key={s.id} className={cls}><span className="sr-only">Unknown</span></td>;
                     return (
                       <td key={s.id} className={cls}>

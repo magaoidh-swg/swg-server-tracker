@@ -52,7 +52,32 @@ export default function ServerTable({ servers, base }: { servers: Server[]; base
     <div className="space-y-3">
       <FilterBar state={state} />
       <p className="text-sm text-muted-foreground" aria-live="polite">{shown.length} of {servers.length} servers</p>
-      <div className="overflow-hidden rounded-lg border bg-card">
+      {/* Phones and small tablets: one card per server instead of a wide table. */}
+      <ul className="grid gap-3 sm:grid-cols-2 md:hidden">
+        {shown.map(s => {
+          const cost = (s.funding || {}).cost;
+          return (
+            <li key={s.id} className="rounded-lg border bg-card p-4">
+              <div className="flex items-start justify-between gap-3">
+                <a href={base + 'servers/' + s.id + '/'} className="font-medium hover:underline underline-offset-4">{s.name}</a>
+                <StatusBadge status={s.status} />
+              </div>
+              <p className="mt-1 text-sm">{s.tagline}</p>
+              <dl className="mt-3 grid grid-cols-[5.5rem_1fr] gap-x-2 gap-y-1 text-sm">
+                <dt className="text-muted-foreground">Backend</dt><dd>{label.backend[s.backend]} · {label.era[s.era]}</dd>
+                <dt className="text-muted-foreground">Client</dt><dd>{s.clientShort}</dd>
+                <dt className="text-muted-foreground">Source</dt><dd><SourceBadge source={s.source} /></dd>
+                {cost && <><dt className="text-muted-foreground">Cost</dt><dd className="tabular-nums">{fmtMoney(cost)}</dd></>}
+                {s.domain?.registered && <><dt className="text-muted-foreground">Domain reg.</dt><dd className="tabular-nums">{s.domain.registered}</dd></>}
+              </dl>
+              <div className="mt-3 flex flex-wrap gap-3">
+                {quickLinks(s).map(([n, u]) => <a key={n} href={u} rel="noopener" className="tlink text-sm">{n}</a>)}
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="hidden overflow-hidden rounded-lg border bg-card md:block">
         <Table className="min-w-[1050px]">
           <TableHeader className="bg-muted/50">
             <TableRow>
