@@ -34,7 +34,8 @@
         ],
         "platformsUrl": "http://launchpad2.net/",
         "diskMB": 63,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 2013 (Qt 5.1; all of Qt 5 ended May 2025)"
       }
     },
     {
@@ -68,7 +69,8 @@
         ],
         "platformsUrl": "https://github.com/CUEmu-SWG/CUEmu_Launcher/releases",
         "diskMB": 368,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Until Jan 2027 (Electron 43)"
       }
     },
     {
@@ -106,7 +108,8 @@
         ],
         "platformsUrl": "https://swglegends.com/play",
         "diskMB": 188,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Build from Jan 2018, never updated (Java 8 Premier Support ended Mar 2022)"
       }
     },
     {
@@ -139,7 +142,8 @@
         ],
         "platformsUrl": "https://swgr.org/play/",
         "diskMB": 314,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Until Mar 2027 (Electron 44)"
       }
     },
     {
@@ -176,7 +180,8 @@
         ],
         "platformsUrl": "https://www.swgevolve.com/play/",
         "diskMB": 14,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Tauri 2 is maintained; no end date published"
       }
     },
     {
@@ -209,7 +214,8 @@
         ],
         "platformsUrl": "https://swguprising.com/",
         "diskMB": 386,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Until Jan 2027 (Electron 43)"
       }
     },
     {
@@ -242,7 +248,8 @@
         ],
         "platformsUrl": "https://outerrim.gg/",
         "diskMB": 375,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Until Mar 2027 (Electron 44)"
       }
     },
     {
@@ -275,7 +282,8 @@
         ],
         "platformsUrl": "https://bellumgero.net/",
         "diskMB": 360,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended Oct 2026 (Electron 42)"
       }
     },
     {
@@ -308,7 +316,8 @@
         ],
         "platformsUrl": "https://github.com/SWG-Awakening/SWG-Awakening-Launcher/releases",
         "diskMB": 288,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended Jul 2026 (Electron 40)"
       }
     },
     {
@@ -341,7 +350,8 @@
         ],
         "platformsUrl": "https://swggenesis.com/play/",
         "diskMB": 159,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 2019 (Electron 2)"
       }
     },
     {
@@ -374,7 +384,8 @@
         ],
         "platformsUrl": "https://www.empireinflames.net/?page_id=318",
         "diskMB": 141,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 2018 (Electron 1.6)"
       }
     },
     {
@@ -409,7 +420,8 @@
         ],
         "platformsUrl": "https://swgsecura.bmcstudios.org/",
         "diskMB": 63,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Until Sep 2029 (Java 17 LTS, extended support)"
       }
     },
     {
@@ -445,7 +457,8 @@
         ],
         "platformsUrl": "https://swgremastered.com/download/",
         "diskMB": 14,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Tauri 2 is maintained; no end date published"
       }
     },
     {
@@ -478,7 +491,8 @@
         ],
         "platformsUrl": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher/releases",
         "diskMB": 160,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 10 Nov 2026 (.NET 8)"
       }
     },
     {
@@ -511,7 +525,8 @@
         ],
         "platformsUrl": "https://shadowofmandalore.com/download.php",
         "diskMB": 196,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 10 Nov 2026 (.NET 8)"
       }
     },
     {
@@ -544,7 +559,8 @@
         ],
         "platformsUrl": "https://smxrpg.hopto.org/swgslauncher/",
         "diskMB": 80,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 10 Nov 2026 (.NET 8)"
       }
     },
     {
@@ -579,7 +595,8 @@
         ],
         "platformsUrl": "https://swginfinity.com/new-launcher",
         "diskMB": 37,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Tauri 2 is maintained; no end date published"
       }
     },
     {
@@ -612,7 +629,8 @@
         ],
         "platformsUrl": "https://swgnb.com/download/launcher",
         "diskMB": 124,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 10 Nov 2026 (.NET 8)"
       }
     },
     {
@@ -665,7 +683,8 @@
         ],
         "platformsUrl": "https://github.com/TylerSchum/swg-beyond-launcher-release/releases",
         "diskMB": 235,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended 2019 (Electron 4)"
       }
     },
     {
@@ -715,7 +734,8 @@
         ],
         "platformsUrl": "https://github.com/ProjectSWGCore/launcher/releases",
         "diskMB": 132,
-        "checked": "2026-12-15"
+        "checked": "2026-12-15",
+        "support": "Ended Sep 2023 (Java 18, not a long-term release)"
       }
     }
   ]

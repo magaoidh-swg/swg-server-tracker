@@ -64,13 +64,13 @@ for (const c of data.clients) {
   const yn = v => (v === true ? '✅' : v === false ? '❌' : '');
   const rows = lj.launchers.filter(l => l.facts);
   out += '\n### Launchers\n\nChecked on the installed launcher (' + (rows[0]?.facts.checked || '') + '). ' +
-    '**Patched**: the runtime version still gets security fixes. **Native**: no bundled browser engine or virtual machine. ' +
+    '**Runtime support**: whether the makers of the runtime still release security fixes for that version, and when that ends or ended. **Native**: no bundled browser engine or virtual machine. ' +
     '**64-bit** is the launcher, not the game. Platforms: W Windows, M macOS, L Linux.\n\n' +
-    '| Server | Launcher | Runtime | Patched | Self-contained | Native | 64-bit | Signed | Auto-updates | Platforms |\n|---|---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|\n';
+    '| Server | Launcher | Runtime | Runtime support | Self-contained | Native | 64-bit | Signed | Auto-updates | Platforms |\n|---|---|---|---|:-:|:-:|:-:|:-:|:-:|---|\n';
   for (const l of rows.sort((a, b) => byId[a.server].localeCompare(byId[b.server]))) {
     const f = l.facts;
     const plat = [['windows', 'W'], ['macos', 'M'], ['linux', 'L']].filter(([k]) => f.platforms.includes(k)).map(([, n]) => n).join(' ');
-    out += `| ${cell(byId[l.server])} | ${cell(l.name)} ${cell(l.version)} | ${cell(f.runtime)} | ${yn(f.runtimeSupported)} | ${yn(l.selfContained)}${l.dependencies.length ? ' (needs ' + cell(l.dependencies.join(', ')) + ')' : ''} | ${yn(f.native)} | ${yn(f.arch ? f.arch !== 'x86' : null)} | ${yn(f.signed)} | ${yn(f.autoUpdate)} | ${plat} |\n`;
+    out += `| ${cell(byId[l.server])} | ${cell(l.name)} ${cell(l.version)} | ${cell(f.runtime)} | ${f.runtimeSupported == null ? '' : (f.runtimeSupported ? '✅ In support' : '❌ Out of support')}${f.support ? ': ' + cell(f.support) : ''} | ${yn(l.selfContained)}${l.dependencies.length ? ' (needs ' + cell(l.dependencies.join(', ')) + ')' : ''} | ${yn(f.native)} | ${yn(f.arch ? f.arch !== 'x86' : null)} | ${yn(f.signed)} | ${yn(f.autoUpdate)} | ${plat} |\n`;
   }
 }
 

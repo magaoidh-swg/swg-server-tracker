@@ -170,30 +170,30 @@ Totals add only US-dollar amounts given per month or per year.
 
 ### Launchers
 
-Checked on the installed launcher (2026-12-15). **Patched**: the runtime version still gets security fixes. **Native**: no bundled browser engine or virtual machine. **64-bit** is the launcher, not the game. Platforms: W Windows, M macOS, L Linux.
+Checked on the installed launcher (2026-12-15). **Runtime support**: whether the makers of the runtime still release security fixes for that version, and when that ends or ended. **Native**: no bundled browser engine or virtual machine. **64-bit** is the launcher, not the game. Platforms: W Windows, M macOS, L Linux.
 
-| Server | Launcher | Runtime | Patched | Self-contained | Native | 64-bit | Signed | Auto-updates | Platforms |
-|---|---|---|:-:|:-:|:-:|:-:|:-:|:-:|---|
-| Bellum Gero | Bellum Gero Launcher 1.0.7 | Electron 42.4.0 | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| CUEmu | CUEmu Launcher 1.0.16 | Electron 43.3.0 | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | W L |
-| Empire in Flames | EiF Launcher 0.1.0 | Electron 1.6.17 | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | W |
-| Outer Rim | Outer Rim Launcher 1.0.57 | Electron 44.5.1 | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| ProjectSWG (Holocore) | ProjectSWG Launcher 2.1.2 | Java 18 (Azul Zulu 18.0.2, bundled) | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | W M L |
-| Shadow of Mandalore | SWG SOM Launcher 2026.12.14.2 | .NET 8.0.31 (bundled) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| SWG Awakening | SWG Awakening Launcher 2.0.0 | Electron 40.10.6 | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | W |
-| SWG Beyond | SWG Beyond 0.4.32 | Electron 4.1.3 | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| SWG Evolve | SWG Evolve Launcher 0.7.2 | Tauri 2.11.5 + WebView2 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | W M L |
-| SWG Genesis | Genesis Launcher 1.1.0 | Electron 2.0.18 | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | W |
-| SWG Infinity | Infinity Launcher 0.2.101 | Tauri 2.10.3 + WebView2 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | W |
-| SWG Legends | SWG Legends Launcher 3.1 | Java 8u161 (bundled) | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | W |
-| SWG New Beginnings (SWGNB) | SWG New Beginnings Launcher 2.8.23 | .NET 8.0.29 (bundled) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| SWG Old Flurry | OldFlurryLauncher 2.1.2 | .NET 8.0.31 (bundled) | ❌ | ✅ | ❌ | ✅ | ❌ |  | W |
-| SWG Remastered | SWG Remastered Launcher 1.3.22 | Tauri 2.11.3 + WebView2 | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | W M |
-| SWG Restoration III | SWG Restoration Launcher 4.1.2 | Electron 44.9.3 | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | W |
-| SWG Secura (BMC Studios) | Secura SWGNGE Launcher 4.4.0 | Java 17 (you install it) | ✅ | ❌ (needs Java 17) | ❌ | ❌ | ❌ | ✅ | W |
-| SWG Uprising | Uprising Launcher 0.7.46 | Electron 43.1.0 | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| SWG: Rebirth | SWGLauncher 0.3.2 | .NET 8.0.32 (bundled) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | W |
-| SWGEmu (Finalizer) | SWGEmu Launchpad 0.23 | Qt 5.1.1 (with Qt WebKit) | ❌ | ❌ (needs Visual C++ 2010 runtime) | ❌ | ❌ | ❌ | ✅ | W L |
+| Server | Launcher | Runtime | Runtime support | Self-contained | Native | 64-bit | Signed | Auto-updates | Platforms |
+|---|---|---|---|:-:|:-:|:-:|:-:|:-:|---|
+| Bellum Gero | Bellum Gero Launcher 1.0.7 | Electron 42.4.0 | ❌ Out of support: Ended Oct 2026 (Electron 42) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| CUEmu | CUEmu Launcher 1.0.16 | Electron 43.3.0 | ✅ In support: Until Jan 2027 (Electron 43) | ✅ | ❌ | ✅ | ❌ | ✅ | W L |
+| Empire in Flames | EiF Launcher 0.1.0 | Electron 1.6.17 | ❌ Out of support: Ended 2018 (Electron 1.6) | ✅ | ❌ | ❌ | ❌ | ❌ | W |
+| Outer Rim | Outer Rim Launcher 1.0.57 | Electron 44.5.1 | ✅ In support: Until Mar 2027 (Electron 44) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| ProjectSWG (Holocore) | ProjectSWG Launcher 2.1.2 | Java 18 (Azul Zulu 18.0.2, bundled) | ❌ Out of support: Ended Sep 2023 (Java 18, not a long-term release) | ✅ | ❌ | ✅ | ❌ | ❌ | W M L |
+| Shadow of Mandalore | SWG SOM Launcher 2026.12.14.2 | .NET 8.0.31 (bundled) | ❌ Out of support: Ended 10 Nov 2026 (.NET 8) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| SWG Awakening | SWG Awakening Launcher 2.0.0 | Electron 40.10.6 | ❌ Out of support: Ended Jul 2026 (Electron 40) | ✅ | ❌ | ❌ | ❌ | ✅ | W |
+| SWG Beyond | SWG Beyond 0.4.32 | Electron 4.1.3 | ❌ Out of support: Ended 2019 (Electron 4) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| SWG Evolve | SWG Evolve Launcher 0.7.2 | Tauri 2.11.5 + WebView2 | ✅ In support: Tauri 2 is maintained; no end date published | ✅ | ✅ | ✅ | ✅ | ✅ | W M L |
+| SWG Genesis | Genesis Launcher 1.1.0 | Electron 2.0.18 | ❌ Out of support: Ended 2019 (Electron 2) | ✅ | ❌ | ❌ | ❌ | ❌ | W |
+| SWG Infinity | Infinity Launcher 0.2.101 | Tauri 2.10.3 + WebView2 | ✅ In support: Tauri 2 is maintained; no end date published | ✅ | ✅ | ✅ | ✅ | ✅ | W |
+| SWG Legends | SWG Legends Launcher 3.1 | Java 8u161 (bundled) | ❌ Out of support: Build from Jan 2018, never updated (Java 8 Premier Support ended Mar 2022) | ✅ | ❌ | ❌ | ❌ | ✅ | W |
+| SWG New Beginnings (SWGNB) | SWG New Beginnings Launcher 2.8.23 | .NET 8.0.29 (bundled) | ❌ Out of support: Ended 10 Nov 2026 (.NET 8) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| SWG Old Flurry | OldFlurryLauncher 2.1.2 | .NET 8.0.31 (bundled) | ❌ Out of support: Ended 10 Nov 2026 (.NET 8) | ✅ | ❌ | ✅ | ❌ |  | W |
+| SWG Remastered | SWG Remastered Launcher 1.3.22 | Tauri 2.11.3 + WebView2 | ✅ In support: Tauri 2 is maintained; no end date published | ✅ | ✅ | ✅ | ❌ | ✅ | W M |
+| SWG Restoration III | SWG Restoration Launcher 4.1.2 | Electron 44.9.3 | ✅ In support: Until Mar 2027 (Electron 44) | ✅ | ❌ | ✅ | ✅ | ✅ | W |
+| SWG Secura (BMC Studios) | Secura SWGNGE Launcher 4.4.0 | Java 17 (you install it) | ✅ In support: Until Sep 2029 (Java 17 LTS, extended support) | ❌ (needs Java 17) | ❌ | ❌ | ❌ | ✅ | W |
+| SWG Uprising | Uprising Launcher 0.7.46 | Electron 43.1.0 | ✅ In support: Until Jan 2027 (Electron 43) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| SWG: Rebirth | SWGLauncher 0.3.2 | .NET 8.0.32 (bundled) | ❌ Out of support: Ended 10 Nov 2026 (.NET 8) | ✅ | ❌ | ✅ | ❌ | ✅ | W |
+| SWGEmu (Finalizer) | SWGEmu Launchpad 0.23 | Qt 5.1.1 (with Qt WebKit) | ❌ Out of support: Ended 2013 (Qt 5.1; all of Qt 5 ended May 2025) | ❌ (needs Visual C++ 2010 runtime) | ❌ | ❌ | ❌ | ✅ | W L |
 
 _Generated from `data/servers.json` (checked 2026-12-15)._
 <!-- tables:end -->

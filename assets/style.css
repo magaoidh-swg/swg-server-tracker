@@ -276,3 +276,6 @@ main section { display: flow-root; }
 .ltable tbody th { text-transform: none; letter-spacing: 0; color: var(--text); font-size: 0.92rem; }
 .ltable thead th.c { white-space: normal; min-width: 64px; max-width: 84px; line-height: 1.2; }
 .ltable th, .ltable td { padding: 8px 9px; }
+.ltable td.sup { min-width: 150px; max-width: 210px; }
+.tag.sup-in { color: var(--confirmed); border: 1px solid var(--confirmed); background: transparent; }
+.tag.sup-out { color: var(--closing); border: 1px solid var(--closing); background: transparent; }

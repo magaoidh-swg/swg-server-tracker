@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SWG Server Tracker</title>
 <meta name="description" content="A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.">
-<link rel="stylesheet" href="assets/style.css?v=25">
+<link rel="stylesheet" href="assets/style.css?v=26">
 </head>
 <body>
 <header class="wrap">
@@ -96,7 +96,7 @@
             <th scope="col">Launcher</th>
             <th scope="col">Built with</th>
             <th scope="col">Runtime</th>
-            <th scope="col" class="c" title="The runtime version still receives security fixes">Runtime patched</th>
+            <th scope="col" title="Whether the runtime version is still supported by its makers">Runtime support</th>
             <th scope="col" class="c" title="Runs without installing anything first">Self-contained</th>
             <th scope="col" class="c" title="No bundled browser engine and no virtual machine">Native</th>
             <th scope="col" class="c" title="The launcher program is 64-bit">64-bit</th>
@@ -109,7 +109,7 @@
       </table>
     </div>
     <dl class="lt-def" id="lt-def">
-      <dt>Runtime patched</dt><dd>The runtime version the launcher ships or needs (Electron, .NET, Java, Qt, Tauri) still gets security fixes from its makers. A launcher on an unpatched runtime keeps every vulnerability found in it since. This is the main measure of risk here.</dd>
+      <dt>Runtime support</dt><dd><strong>In support</strong>: the makers of the runtime the launcher ships or needs (Electron, .NET, Java, Qt, Tauri) still release security fixes for that version, with the date support ends. <strong>Out of support</strong>: they no longer do, with the date it ended. An out-of-support runtime keeps every vulnerability found in it after that date, so this is the main measure of risk here. It follows each maker's published policy, e.g. Electron supports only its latest three major versions and .NET 8 ended on 10 November 2026.</dd>
       <dt>Self-contained</dt><dd>Runs straight after install. Parts every Windows 11 PC already has, such as WebView2, don't count against it; anything you must install yourself, such as Java, does.</dd>
       <dt>Native</dt><dd>No bundled browser engine and no virtual machine. Qt (C++) and Tauri (Rust using Windows' own WebView2) count; Electron bundles a full Chromium browser, and .NET, Java and Kotlin run on a virtual machine.</dd>
       <dt>64-bit</dt><dd>The launcher program itself, not the game.</dd>
@@ -153,6 +153,6 @@
 
 <script src="assets/money.js?v=20"></script>
 <script src="assets/matrix.js?v=1"></script>
-<script src="assets/app.js?v=25"></script>
+<script src="assets/app.js?v=26"></script>
 </body>
 </html>
