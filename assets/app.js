@@ -118,8 +118,8 @@
   }
 
   // Feature matrix: one row per server (same filters as the table), one column per feature.
-  const mark = { stock: '✓', custom: '★', partial: '◐', no: '✕', planned: '…', na: '·', unknown: '' };
-  const vLabel = { stock: 'Stock', custom: 'Custom', partial: 'Partial', no: 'Missing', planned: 'Planned', na: 'Not this era', unknown: 'Unknown' };
+  const mark = { stock: '✓', custom: '★', partial: '◐', no: '✕', planned: '…', na: '·', unknown: '', yes: '✓', nope: '✕' };
+  const vLabel = { stock: 'Stock', custom: 'Custom', partial: 'Partial', no: 'Missing', planned: 'Planned', na: 'Not this era', unknown: 'Unknown', yes: 'Yes', nope: 'No' };
   const groupSel = document.getElementById('m-group');
   for (const g of feat.groups) groupSel.append(el('option', { value: g.id }, g.name));
   groupSel.addEventListener('change', () => render());
@@ -127,6 +127,9 @@
   for (const [v, text] of Object.entries(feat.values))
     mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-' + v }, mark[v] || ' '), ' ' + vLabel[v], el('span', { class: 'sr' }, ': ' + text)));
   mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-stock base' }, mark.stock), " Faded: assumed from the server's base code"));
+  const yesnoNames = feat.groups.filter(g => g.yesno).map(g => g.name.replace(/ \(.*\)$/, ''));
+  if (yesnoNames.length) mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-yes' }, mark.yes), el('span', { class: 'mk mk-nope' }, mark.nope),
+    ' In ' + yesnoNames.join(' and ') + ' rows: simply yes or no'));
   const info = document.getElementById('m-info');
 
   // Features down the side (grouped), servers across the top (grouped by backend family).
@@ -162,7 +165,9 @@
       for (const f of g.features) {
         const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row', title: f.desc + (f.introduced ? ' (' + f.introduced + ')' : '') }, f.name));
         for (const s of cols) {
-          const c = resolveCell(s, f, feat);
+          const c0 = resolveCell(s, f, feat);
+          // Yes/no rows: whatever the server has is its own work, so show a plain tick or cross.
+          const c = g.yesno ? { ...c0, v: c0.v === 'stock' || c0.v === 'custom' ? 'yes' : c0.v === 'no' ? 'nope' : c0.v } : c0;
           const td = el('td', { class: 'cell' + gs(s), title: s.name + ' · ' + vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v + (c.base ? ' base' : '') }, mark[c.v]));
           if (c.v !== 'unknown') {
             td.tabIndex = 0;

@@ -412,7 +412,8 @@
           "name": "Live events",
           "desc": "Staff-run or scripted world events."
         }
-      ]
+      ],
+      "yesno": true
     },
     {
       "id": "systems",
@@ -508,9 +509,10 @@
         {
           "id": "own-install",
           "name": "Needs own SWG install",
-          "desc": "stock = you must bring a retail install; no = launcher downloads everything."
+          "desc": "You must bring your own retail SWG install (yes), or the launcher downloads everything (no)."
         }
-      ]
+      ],
+      "yesno": true
     }
   ],
   "baselines": {

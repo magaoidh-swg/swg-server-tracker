@@ -279,3 +279,6 @@ main section { display: flow-root; }
 .ltable td.sup { min-width: 150px; max-width: 210px; }
 .tag.sup-in { color: var(--confirmed); border: 1px solid var(--confirmed); background: transparent; }
 .tag.sup-out { color: var(--closing); border: 1px solid var(--closing); background: transparent; }
+.mk-yes { color: var(--confirmed); border: 1px solid var(--confirmed); }
+.mk-nope { color: var(--closing); }
+.mk-item .mk-yes + .mk-nope { margin-left: 2px; }
