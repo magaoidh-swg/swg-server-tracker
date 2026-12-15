@@ -141,6 +141,24 @@ Jedi, GCW, species, crafting, XP rate, client tech and more. Each cell is **stoc
 is in [MATRIX.md](MATRIX.md). Feature definitions live in
 [`data/features.json`](data/features.json).
 
+## How we check
+
+- **Public sources first.** Every fact links to where it comes from: the server's own site, wiki,
+  patch notes or repo, or press coverage. Claims we couldn't confirm are marked *unverified*.
+- **Client inspections.** For 17 servers we also looked at the client itself (December 2026).
+  Each launcher came from the server's official site, and we never created an account or logged in.
+  Where a launcher allowed it, we installed the game. Otherwise we read the launcher and its public
+  patch file list. For each client we recorded:
+  - whether it is 32- or 64-bit,
+  - the network version string inside the exe, which shows whether it is a Pre-CU, CU or NGE client,
+  - its archive layout and renderer DLLs,
+  - its launcher technology,
+  - whether the launcher downloads the whole game.
+
+  Nothing was decrypted or extracted, and no credentials were recorded. The findings are in each
+  server's detail row on the website, under "Client files inspected".
+- **Neutral wording.** We describe what a project is and does, not how good it is.
+
 ## Our own work
 
 [magaoidh-swg](https://github.com/magaoidh-swg) is not a public server. We self-host for a small
