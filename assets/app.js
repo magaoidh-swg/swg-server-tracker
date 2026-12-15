@@ -211,7 +211,7 @@
       const techs = new Set(items.map(l => l.family || l.tech).filter(Boolean));
       const needy = items.filter(l => (l.dependencies || []).length).length;
       document.getElementById('l-count').textContent = items.length + ' launchers, ' + techs.size + ' different technologies. ' +
-        needy + ' of them need something installed first.';
+        (needy === 1 ? 'Only 1 needs' : needy + ' need') + ' something installed first.';
       for (const l of items) {
         const name = byId[l.server] || l.server;
         const cap = name + ' · ' + l.name + (l.version ? ' ' + l.version : '') + (l.tech ? ' · ' + l.tech : '');
