@@ -75,7 +75,8 @@ tbody tr.row:hover, tbody tr.row:focus-visible { background: var(--row-hover); o
 tbody tr.row td:first-child { font-weight: 600; }
 tr.detail td { background: var(--bg); padding: 14px 16px 18px; }
 tr.detail[hidden] { display: none; }
-td.client { color: var(--muted); min-width: 220px; }
+td.client { color: var(--muted); min-width: 140px; }
+td.tagline { min-width: 220px; }
 
 .tag { display: inline-block; font-size: 0.8rem; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
 .st-live { color: var(--live); }
@@ -156,7 +157,8 @@ main section > p, main section > ul { max-width: 90ch; }
   h2 { margin-top: 36px; }
   table { font-size: 0.86rem; }
   th, td { padding: 7px 8px; }
-  td.client { min-width: 160px; }
+  td.client { min-width: 120px; }
+  td.tagline { min-width: 180px; }
   .matrix th.stick, .matrix tbody th.stick { min-width: 120px; font-size: 0.8rem; }
   .matrix th.feat { height: 140px; font-size: 0.78rem; }
   .matrix td.cell { min-width: 26px; padding: 4px; }

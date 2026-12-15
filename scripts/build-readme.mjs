@@ -6,7 +6,7 @@ const { fmtMoney, perMonthUSD, projection } = createRequire(import.meta.url)('..
 
 const data = JSON.parse(readFileSync('data/servers.json', 'utf8'));
 const label = {
-  backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (ANH)', 'nge-source': 'SWG-Source (SOE)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
+  backend: { core3: 'Core3', mmoserver: 'MMOServer', 'nge-source': 'SOE', holocore: 'Holocore', unknown: 'Unknown' },
   era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
   status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
   source: { public: '🟢 Public', partial: '🟡 Partial', closed: '🔴 Closed' }
@@ -24,10 +24,10 @@ let out = '';
 for (const [backend, title] of groups) {
   const rows = data.servers.filter(s => s.backend === backend);
   if (!rows.length) continue;
-  out += `\n### ${title}\n\n| Server | Era | Client | Status | Source | Links |\n|---|---|---|---|---|---|\n`;
+  out += `\n### ${title}\n\n| Server | Era | Client | Summary | Status | Source | Links |\n|---|---|---|---|---|---|---|\n`;
   for (const s of rows) {
     const links = Object.entries(s.links || {}).map(([k, u]) => `[${k}](${u})`).join(' · ');
-    out += `| **${cell(s.name)}** | ${label.era[s.era]}${s.eraNote ? ': ' + cell(s.eraNote) : ''} | ${cell(s.client)} | ${label.status[s.status]} | ${label.source[s.source]} | ${links} |\n`;
+    out += `| **${cell(s.name)}** | ${label.era[s.era]} | ${cell(s.clientShort)} | ${cell(s.tagline)} | ${label.status[s.status]} | ${label.source[s.source]} | ${links} |\n`;
   }
 }
 {
@@ -42,7 +42,8 @@ for (const [backend, title] of groups) {
   }
   const u = n => '$' + Math.round(n).toLocaleString('en-US') + ' / month';
   out += `| **Total (USD per month)** | **${u(tot.c)}** | **${u(tot.g)}** | **${u(tot.r)}** |\n\n` +
-    'Totals add only US-dollar amounts given per month or per year.\n';  const p = projection(data.servers);
+    'Totals add only US-dollar amounts given per month or per year.\n';
+  const p = projection(data.servers);
   const y = n => '$' + Math.round(n).toLocaleString('en-US');
   out += '\n**Annual projection** (from published figures):\n\n' +
     '- Published running costs: **' + y(p.costYear) + ' a year** (' + p.costServers + ' servers)\n' +
@@ -76,7 +77,7 @@ let m = `# Feature matrix\n\nWhat each server has changed or added compared to t
 m += Object.entries(feat.values).map(([v, t]) => `${mk[v] || '(blank)'} **${v}**: ${t}`).join('  \n') + '\n';
 const fams = ['core3', 'mmoserver', 'holocore', 'nge-source', 'unknown'];
 const order = fams.flatMap(f => data.servers.filter(s => s.backend === f));
-m += '\nServers are grouped by backend: ' + fams.map(f => label.backend[f]).join(', ') + '.\n';
+m += '\nServers are grouped by backend: ' + fams.filter(f => data.servers.some(s => s.backend === f)).map(f => label.backend[f]).join(', ') + '.\n';
 for (const g of feat.groups) {
   m += `\n## ${g.name}\n\n| Feature | ${order.map(s => cell(s.name)).join(' | ')} |\n|---|${order.map(() => ':-:').join('|')}|\n`;
   for (const f of g.features) m += `| **${cell(f.name)}** | ${order.map(s => mk[(s.features || {})[f.id]?.v] || '').join(' | ')} |\n`;

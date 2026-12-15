@@ -3,7 +3,7 @@
     ['data/servers.json', 'data/features.json'].map(async u => (await fetch(u, { cache: 'no-cache' })).json()));
   const L = data.legend;
   const label = {
-    backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (ANH)', 'nge-source': 'SWG-Source (SOE)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
+    backend: { core3: 'Core3', mmoserver: 'MMOServer', 'nge-source': 'SOE', holocore: 'Holocore', unknown: 'Unknown' },
     era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
     status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
     source: { public: 'Public', partial: 'Partial', closed: 'Closed' }
@@ -51,8 +51,9 @@
   }
 
   function detail(s) {
-    const td = el('td', { colspan: '8' });
+    const td = el('td', { colspan: '9' });
     td.append(el('p', {}, s.summary));
+    td.append(el('p', {}, el('strong', {}, 'Client: '), s.client));
     if (s.highlights && s.highlights.length) {
       const hl = el('ul', { class: 'highlights' });
       for (const h of s.highlights) hl.append(el('li', {}, h));
@@ -89,14 +90,15 @@
     const shown = [];
     for (const s of servers) {
       if (Object.entries(f).some(([k, v]) => v && s[k] !== v)) continue;
-      if (q && !(s.name + ' ' + s.summary + ' ' + s.client).toLowerCase().includes(q)) continue;
+      if (q && !(s.name + ' ' + s.tagline + ' ' + s.summary + ' ' + s.client).toLowerCase().includes(q)) continue;
       n++;
       shown.push(s);
       const row = el('tr', { class: 'row', tabindex: '0', 'aria-expanded': 'false' },
         el('td', {}, s.name),
         el('td', {}, label.backend[s.backend]),
-        el('td', {}, label.era[s.era], s.eraNote ? el('span', { class: 'sub' }, s.eraNote) : null),
-        el('td', { class: 'client' }, s.client),
+        el('td', {}, label.era[s.era]),
+        el('td', { class: 'client' }, s.clientShort),
+        el('td', { class: 'tagline' }, s.tagline),
         el('td', {}, el('span', { class: 'tag st-' + s.status }, label.status[s.status])),
         el('td', {}, el('span', { class: 'tag src-' + s.source }, label.source[s.source])),
         el('td', { class: 'cost' + ((s.funding || {}).cost ? '' : ' unknown') }, fmtMoney((s.funding || {}).cost)),
@@ -149,7 +151,7 @@
         el('span', { class: 'g-arch' }, g.arch), el('span', { class: 'g-team' }, '(' + g.team + ')')));
     }
     for (const s of cols)
-      head2.append(el('th', { class: 'feat' + gs(s), scope: 'col', title: s.name + ' · ' + label.backend[s.backend] + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
+      head2.append(el('th', { class: 'feat' + gs(s), scope: 'col', title: s.name + ' · ' + label.backend[s.backend] + ' · ' + label.era[s.era] + ' · ' + s.tagline },
         el('span', {}, s.name)));
     const body = el('tbody');
     for (const g of groups) {

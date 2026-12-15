@@ -10,7 +10,7 @@ The [website](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) shows
 🕒 **planned**: Announced or in development, not live yet.  
 (blank) **unknown**: Not stated anywhere we could find.
 
-Servers are grouped by backend: Core3 (SWGEmu), MMOServer (ANH), Holocore (ProjectSWG), SWG-Source (SOE), Unknown.
+Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 
 ## World and content
 
