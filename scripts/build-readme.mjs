@@ -1,10 +1,8 @@
 // Regenerates the server and client tables in README.md from data/servers.json.
-// Usage: node scripts/build-readme.mjs [--check]
+// Usage: bun scripts/build-readme.mjs [--check]
 import { readFileSync, writeFileSync } from 'node:fs';
-import { createRequire } from 'node:module';
-const req = createRequire(import.meta.url);
-const { fmtMoney, perMonthUSD, projection } = req('../assets/money.js');
-const { resolveCell } = req('../assets/matrix.js');
+import { fmtMoney, perMonthUSD, projection } from '../src/lib/money.js';
+import { resolveCell } from '../src/lib/matrix.js';
 
 const data = JSON.parse(readFileSync('data/servers.json', 'utf8'));
 const label = {
@@ -79,7 +77,7 @@ const start = '<!-- tables:start -->', end = '<!-- tables:end -->';
 const next = readme.replace(new RegExp(`${start}[\\s\\S]*${end}`), `${start}\n${out}\n_Generated from \`data/servers.json\` (checked ${data.updated})._\n${end}`);
 
 if (process.argv.includes('--check')) {
-  if (next !== readme) { console.error('README.md is out of date. Run: node scripts/build-readme.mjs'); process.exit(1); }
+  if (next !== readme) { console.error('README.md is out of date. Run: bun scripts/build-readme.mjs'); process.exit(1); }
   console.log('README.md is up to date.');
 } else {
   writeFileSync('README.md', next);
@@ -100,5 +98,5 @@ for (const g of feat.groups) {
 }
 const prevM = (() => { try { return readFileSync('MATRIX.md', 'utf8'); } catch { return ''; } })();
 if (process.argv.includes('--check')) {
-  if (prevM !== m) { console.error('MATRIX.md is out of date. Run: node scripts/build-readme.mjs'); process.exit(1); }
+  if (prevM !== m) { console.error('MATRIX.md is out of date. Run: bun scripts/build-readme.mjs'); process.exit(1); }
 } else writeFileSync('MATRIX.md', m);

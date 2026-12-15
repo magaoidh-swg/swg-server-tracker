@@ -1,0 +1,42 @@
+---
+import Base from '@/layouts/Base.astro';
+import LauncherGallery, { LauncherTable } from '@/components/Launchers';
+import { launchers, serverName, servers, url } from '@/lib/site';
+
+const captured = launchers.filter(l => !l.status);
+const missing = launchers.filter(l => l.status);
+const techs = new Set(captured.map(l => l.family || l.tech).filter(Boolean)).size;
+const needy = captured.filter(l => (l.dependencies || []).length).length;
+const defs = [
+  ['Runtime support', 'In support: the makers of the runtime the launcher ships or needs (Electron, .NET, Java, Qt, Tauri) still release security fixes for that version. Out of support: they no longer do. An out-of-support runtime keeps every vulnerability found in it after that date, so this is the main measure of risk here. It follows each maker\'s published policy, e.g. Electron supports only its latest three major versions and .NET 8 ended on 10 November 2026.'],
+  ['Self-contained', 'Runs straight after install. Parts every Windows 11 PC already has, such as WebView2, don\'t count against it; anything you must install yourself, such as Java, does.'],
+  ['Native', 'No bundled browser engine and no virtual machine. Qt (C++) and Tauri (Rust using Windows\' own WebView2) count; Electron bundles a full Chromium browser, and .NET, Java and Kotlin run on a virtual machine.'],
+  ['64-bit', 'The launcher program itself, not the game.'],
+  ['Signed', 'The program has a valid code-signing signature, so Windows can show who published it. Unsigned programs trigger SmartScreen warnings.'],
+  ['Platforms', 'W = Windows, M = macOS, L = Linux: the builds the server offers for download.']
+];
+---
+<Base title="Launchers">
+  <div class="max-w-3xl space-y-3">
+    <h1 class="text-3xl font-semibold tracking-tight">Launcher madness</h1>
+    <p class="leading-relaxed text-muted-foreground">Almost every server ships its own launcher, built on whatever its team liked: Electron, Tauri, Java, .NET, Kotlin or native code. Here they are side by side, as they look before you log in.</p>
+    <p class="text-sm text-muted-foreground">{servers.length} servers, {captured.length} launchers captured, built with {techs} different technologies. {needy === 1 ? 'Only 1 needs' : needy + ' need'} something installed first. {missing.length} servers have no card yet; they are listed at the end with the reason.</p>
+  </div>
+
+  <section class="mt-8 space-y-3" aria-labelledby="lt-h">
+    <h2 id="lt-h" class="text-xl font-semibold tracking-tight">Side by side</h2>
+    <p class="text-sm text-muted-foreground">One row per launcher, from the copy we installed. Each column is a yes/no fact we checked on the installed files or the server's download page; a dash means we couldn't tell. Hover a mark for the detail.</p>
+    <LauncherTable client:visible launchers={launchers} names={serverName} />
+    <details class="group rounded-lg border bg-card px-4 py-3 text-sm">
+      <summary class="cursor-pointer font-medium">What the columns mean</summary>
+      <dl class="mt-3 grid gap-x-6 gap-y-2 sm:grid-cols-[10rem_1fr]">
+        {defs.map(([t, d]) => <><dt class="font-medium">{t}</dt><dd class="text-muted-foreground">{d}</dd></>)}
+      </dl>
+    </details>
+  </section>
+
+  <section class="mt-12 space-y-4" aria-labelledby="shots-h">
+    <h2 id="shots-h" class="text-xl font-semibold tracking-tight">Screenshots</h2>
+    <LauncherGallery client:visible launchers={launchers} names={serverName} base={url('')} />
+  </section>
+</Base>

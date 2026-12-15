@@ -264,11 +264,13 @@ Pull requests are welcome too. All data lives in [`data/servers.json`](data/serv
 [`data/features.json`](data/features.json) and [`data/launchers.json`](data/launchers.json).
 
 1. Edit the data, linking to a public source for anything you add.
-2. Run `node scripts/build-readme.mjs` to refresh the README tables and MATRIX.md.
+2. Run `bun scripts/build-readme.mjs` to refresh the README tables and MATRIX.md.
 3. Open a pull request.
 
-To preview the site locally, serve the folder (`npx serve .` or `python -m http.server`) and
-open it in a browser; opening `index.html` as a file won't load the data.
+The site is built with [Astro](https://astro.build), React and [shadcn/ui](https://ui.shadcn.com), using
+[Bun](https://bun.sh). To preview it locally: `bun install`, then `bun run dev` and open
+http://localhost:4321/swg-server-tracker/. Pages live in `src/pages`, interactive parts in
+`src/components`, and `bun run build` writes the static site to `dist/`.
 
 ## Disclaimer
 

@@ -1,0 +1,15 @@
+---
+import Base from '@/layouts/Base.astro';
+import FeatureMatrix from '@/components/FeatureMatrix';
+import { servers, features, url } from '@/lib/site';
+---
+<Base title="Feature matrix" wide>
+  <div class="max-w-4xl space-y-3">
+    <h1 class="text-3xl font-semibold tracking-tight">Feature matrix</h1>
+    <p class="leading-relaxed text-muted-foreground">What each server has of the official game, and what it has changed or added. The <strong class="text-foreground">Official content</strong> rows list what SOE shipped in each era (Pre-CU, CU and NGE): a server is only expected to have the content of the era it recreates, so later content shows as <em>not this era</em> unless the server added it. The other groups cover content the server made itself and changes to core systems.</p>
+    <p class="leading-relaxed text-muted-foreground">Where a server says nothing, a <strong class="text-foreground">faded</strong> mark shows what its base code has: stock SWGEmu Core3 for Core3 servers, the current MMOServer and Holocore code for those columns, and SOE's final NGE code for SWG-Source servers. These are assumptions, not checks. Select a cell for the detail and its source.</p>
+  </div>
+  <div class="mt-6">
+    <FeatureMatrix client:load servers={servers} feat={features} base={url('')} />
+  </div>
+</Base>

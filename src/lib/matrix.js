@@ -1,6 +1,6 @@
 // Works out what one matrix cell shows. Shared by the site and scripts/build-readme.mjs.
 // Order: what the server itself states, then "not this era", then the default from its base code.
-function resolveCell(server, feature, feat) {
+export function resolveCell(server, feature, feat) {
   const own = (server.features || {})[feature.id];
   if (own) return own;
   const era = server.era, fe = feature.era;
@@ -21,4 +21,12 @@ function resolveCell(server, feature, feat) {
   }
   return { v: 'unknown' };
 }
-if (typeof module !== 'undefined') module.exports = { resolveCell };
+
+// Yes/no groups: whatever the server has is its own work, so show a plain tick or cross.
+export function displayCell(group, c) {
+  if (!group.yesno) return c;
+  return { ...c, v: c.v === 'stock' || c.v === 'custom' ? 'yes' : c.v === 'no' ? 'nope' : c.v };
+}
+
+export const mark = { stock: '✓', custom: '★', partial: '◐', no: '✕', planned: '…', na: '·', unknown: '', yes: '✓', nope: '✕' };
+export const vLabel = { stock: 'Stock', custom: 'Custom', partial: 'Partial', no: 'Missing', planned: 'Planned', na: 'Not this era', unknown: 'Unknown', yes: 'Yes', nope: 'No' };
