@@ -282,3 +282,10 @@ main section { display: flow-root; }
 .mk-yes { color: var(--confirmed); border: 1px solid var(--confirmed); }
 .mk-nope { color: var(--closing); }
 .mk-item .mk-yes + .mk-nope { margin-left: 2px; }
+#servers td.dom { white-space: nowrap; font-variant-numeric: tabular-nums; }
+#servers td.dom.unknown { color: var(--muted); }
+.table-scroll { clear: both; }
+#servers th, #servers td { padding: 8px 9px; }
+#servers td.tagline { min-width: 170px; }
+#servers td.client { min-width: 120px; }
+#servers thead th { white-space: normal; vertical-align: bottom; }

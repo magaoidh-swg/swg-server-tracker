@@ -26,10 +26,10 @@ let out = '';
 for (const [backend, title] of groups) {
   const rows = data.servers.filter(s => s.backend === backend);
   if (!rows.length) continue;
-  out += `\n### ${title}\n\n| Server | Era | Client | Summary | Status | Source | Links |\n|---|---|---|---|---|---|---|\n`;
+  out += `\n### ${title}\n\n| Server | Era | Client | Summary | Status | Domain registered | Source | Links |\n|---|---|---|---|---|---|---|---|\n`;
   for (const s of rows) {
     const links = Object.entries(s.links || {}).map(([k, u]) => `[${k}](${u})`).join(' · ');
-    out += `| **${cell(s.name)}** | ${label.era[s.era]} | ${cell(s.clientShort)} | ${cell(s.tagline)} | ${label.status[s.status]} | ${label.source[s.source]} | ${links} |\n`;
+    out += `| **${cell(s.name)}** | ${label.era[s.era]} | ${cell(s.clientShort)} | ${cell(s.tagline)} | ${label.status[s.status]} | ${s.domain?.registered || '?'} | ${label.source[s.source]} | ${links} |\n`;
   }
 }
 {

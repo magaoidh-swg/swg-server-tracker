@@ -51,9 +51,22 @@
     return td;
   }
 
+  // Domain registration date from RDAP/WHOIS (the current registration, so a lapsed and re-bought domain shows the new date).
+  function domainCell(d) {
+    if (!d || !d.registered) return el('td', { class: 'dom unknown', title: (d && d.note) || 'Not found' }, '?');
+    const title = d.name + ': registered ' + d.registered + (d.expires ? ', expires ' + d.expires : '') + (d.via ? ' (' + d.via + ', checked ' + d.checked + ')' : '');
+    return el('td', { class: 'dom', title }, d.registered);
+  }
+
   function detail(s) {
-    const td = el('td', { colspan: '9' });
+    const td = el('td', { colspan: '10' });
     td.append(el('p', {}, s.summary));
+    if (s.domain && s.domain.name) {
+      const d = s.domain;
+      td.append(el('p', {}, el('strong', {}, 'Domain: '), d.name +
+        (d.registered ? ', registered ' + d.registered : '') + (d.expires ? ', paid up to ' + d.expires : '') +
+        (d.note ? '. ' + d.note : '') + (d.via ? ' (' + d.via + ', checked ' + d.checked + ')' : '')));
+    }
     td.append(el('p', {}, el('strong', {}, 'Client: '), s.client));
     if (s.highlights && s.highlights.length) {
       const hl = el('ul', { class: 'highlights' });
@@ -101,6 +114,7 @@
         el('td', { class: 'client' }, s.clientShort),
         el('td', { class: 'tagline' }, s.tagline),
         el('td', {}, el('span', { class: 'tag st-' + s.status }, label.status[s.status])),
+        domainCell(s.domain),
         el('td', {}, el('span', { class: 'tag src-' + s.source }, label.source[s.source])),
         el('td', { class: 'cost' + ((s.funding || {}).cost ? '' : ' unknown') }, fmtMoney((s.funding || {}).cost)),
         quickLinks(s));

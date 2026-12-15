@@ -11,7 +11,7 @@ The [website](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) shows
 🕒 **planned**: Announced or in development, not live yet.  
 · **na**: Not part of the era this server recreates (or removed by the NGE), so not expected.  
 (blank) **unknown**: Not stated anywhere we could find.  
-In the Additional content (made by the server) and Client and tech groups, ✅ and ❌ simply mean yes and no.  
+In the Additional content (made by the server) and Quality of life and Client and tech groups, ✅ and ❌ simply mean yes and no.  
 (✅) in brackets: the server doesn't say; assumed from its base code (stock Core3, the current MMOServer or Holocore code, or SOE's final NGE code for SWG-Source servers).
 
 Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
@@ -85,12 +85,32 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 | **Housing / cities** |  | ⭐ | ⭐ |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ | ⭐ |  | ⭐ |  | ✅ | ✅ |  | ⭐ |  | ⭐ | ⭐ | ⭐ |  | 🕒 | ⭐ |
 | **Pets / mounts / vehicles** |  | ⭐ | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ | ⭐ |  | ⭐ | ⭐ | ✅ | 🕒 |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  | ⭐ |
 
+## Quality of life
+
+| Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Faster travel** |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| **Bigger groups** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |
+| **Area loot** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Area harvest** |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Bigger inventory** |  |  | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| **Easier banking** |  |  | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |
+| **Group finder** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| **More characters** |  |  | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |  | ✅ |  | ✅ |  | ✅ |  |  |  |
+| **Easier buffs** |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  | ✅ |  |  |  |
+| **Better missions** |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |
+| **Vendor improvements** |  | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |  |  |  |  |
+| **Interface improvements** |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| **No idle kick** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ❌ |  |  |  | ✅ |  |  |  |
+| **Discord chat relay** |  |  |  |  |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
+| **Item recovery** |  | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Other QoL changes** |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+
 ## Rules and quality of life
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | **XP rate** |  |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ |  | ✅ | ⭐ | ⭐ |  |  |  |  |  |  | ✅ |  |  |  |  | ⭐ |  |  | ⭐ |
-| **QoL changes** |  | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ | ⭐ |  |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  | ⭐ |
 | **Donations / shop** |  |  | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  |  | ⭐ | ⭐ |  | ⭐ | ⭐ |  |  | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ❌ | ❌ |  |
 
 ## Client and tech

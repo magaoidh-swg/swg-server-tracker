@@ -113,6 +113,14 @@
           "src": "https://www.swgemu.com/forums/forum.php"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgemu.com",
+        "registered": "2005-03-19",
+        "expires": "2027-03-19",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgemu.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -212,10 +220,33 @@
           "v": "custom",
           "note": "Lost & Found item recovery, indoor NPC pathing, weather shelters",
           "src": "https://swgnfs.com/updates"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Entertainer buff timers extended to match doctor buff durations",
+          "src": "https://swgnfs.com/updates/kashyyyk-buildout-and-balance-pass"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "New skill mods cut bulk relist fees and vendor maintenance costs",
+          "src": "https://swgnfs.com/updates/kashyyyk-buildout-and-balance-pass"
+        },
+        "qol-item-recovery": {
+          "v": "custom",
+          "note": "Lost & Found: destroyed items kept for a time, /destroyeditems recovers them for a fee",
+          "src": "https://swgnfs.com/updates/dynamic-weather-lost-found-and-customization-kits"
         }
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgnfs.com",
+        "registered": "2025-01-04",
+        "expires": "2035-01-04",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgnfs.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -297,6 +328,36 @@
           "v": "stock",
           "note": "Needs An Empire Divided, Total Experience or Complete Online Adventures",
           "src": "https://swgreckoning.com/connect/"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Storage limits increased for all player structures",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Banks are global and accessible from any bank terminal",
+          "src": "https://swgreckoning.com/discover/"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "8 character slots per account, up to 2 online at once",
+          "src": "https://swgreckoning.com/faq/"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Enhancement terminals give basic buffs in lower-level areas",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Combat level and type added to mission names",
+          "src": "https://swgreckoning.com/discover/"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Vendor expired-item relist; pay maintenance from vendor control device",
+          "src": "https://swgreckoning.com/discover/"
         }
       },
       "inspected": {
@@ -330,6 +391,14 @@
           "src": "https://swgreckoning.com/donate/"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgreckoning.com",
+        "registered": "2014-12-20",
+        "expires": "2026-12-20",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgreckoning.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -405,6 +474,11 @@
           "v": "no",
           "note": "32-bit client",
           "src": "https://swggenesis.com/"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Create up to 6 characters, up to 3 online at once",
+          "src": "https://swggenesis.com/play/"
         }
       },
       "inspected": {
@@ -417,6 +491,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swggenesis.com",
+        "registered": "2024-09-27",
+        "expires": "2027-09-27",
+        "src": "https://rdap.verisign.com/com/v1/domain/swggenesis.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -541,6 +623,21 @@
           "v": "stock",
           "note": "Requires ownership of the original game; SOM launcher updates files",
           "src": "https://shadowofmandalore.com/download.php"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Inventories hold 1,000 items; backpacks hold 500 items",
+          "src": "https://vlusbountyhunters.github.io/updates-2026-10-04.html"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Frog/player buffs raise supported stats to 10,000; faction medical terminals sell buff packages",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Naboo terminals add Choose Mission Target for a dedicated contract",
+          "src": "https://vlusbountyhunters.github.io/updates-2026-10-27.html"
         }
       },
       "inspected": {
@@ -569,6 +666,14 @@
           "src": "https://shadowofmandalore.com/donate.php"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "shadowofmandalore.com",
+        "registered": "2026-08-18",
+        "expires": "2027-08-18",
+        "src": "https://rdap.verisign.com/com/v1/domain/shadowofmandalore.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -696,6 +801,56 @@
           "v": "no",
           "note": "Launcher downloads the full game",
           "src": "https://swguprising.com/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Starports and shuttleports connect directly to public destinations across planets",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-group-size": {
+          "v": "custom",
+          "note": "Form groups of up to 60 players",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-area-loot": {
+          "v": "custom",
+          "note": "/loot area loots nearby corpses",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Backpacks hold 100 items; bandoliers 100; 1,000-slot shared account storage",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Banks hold 1,000 items, accessible from any bank terminal in the galaxy",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Doctor buffbots, cantina buff fallback, entertainer buffs up to 3.5 hours",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Six ordinary missions, direction, difficulty and creature filters",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Player vendor search filters; bazaar listings 30 days, vendor listings ~1 year",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "Waypoints from targets, copy UI layouts between characters, resizable food display",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol-discord": {
+          "v": "custom",
+          "note": "Galaxy chat relays both ways with a Discord channel; guild channel links",
+          "src": "https://swguprising.com/#whats-different"
         }
       },
       "inspected": {
@@ -717,6 +872,14 @@
           "src": "https://swguprising.com/#support-us"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swguprising.com",
+        "registered": "2026-07-13",
+        "expires": "2027-07-13",
+        "src": "https://rdap.verisign.com/com/v1/domain/swguprising.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -852,6 +1015,66 @@
           "v": "no",
           "note": "Launcher downloads the full game (7.4 GB)",
           "src": "https://outerrim.gg/portal/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Shuttleports and player cities offer interplanetary travel; fast-travel networks",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-group-size": {
+          "v": "custom",
+          "note": "Maximum group size raised from 20 to 50",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-area-loot": {
+          "v": "custom",
+          "note": "/loot area loots every owned corpse within 75m",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Varrik Drenn on Hoth sells more inventory room",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Bank is account-wide, pooled across all characters",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Character slots raised to 6 per account, 3 online at once",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Player buff droids, Theed buff terminal, longer entertainer buff in NPC cities",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Two mining jobs at once, no accept confirmation, NPC bounty difficulty",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Player vendors get bazaar-style name and price search boxes",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "Raid frames, target-of-target window, DPS meter, indoor /waypoint",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-discord": {
+          "v": "custom",
+          "note": "Guild in-game chat can link both ways to a guild Discord",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol-item-recovery": {
+          "v": "custom",
+          "note": "Items on removed or decayed vendors go to buyer's bank instead of being lost",
+          "src": "https://outerrim.gg/portal/patch-notes"
         }
       },
       "inspected": {
@@ -866,6 +1089,15 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "outerrim.gg",
+        "registered": "2026-06-21",
+        "expires": null,
+        "src": null,
+        "via": "WHOIS (whois.gg)",
+        "note": ".gg has no RDAP; date from the whois.gg record (\"Registered until cancelled\").",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -991,6 +1223,56 @@
           "v": "no",
           "note": "Launcher downloads the full game",
           "src": "http://bellumgero.net/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Universal shuttle travel between planets; Hoth shuttleports support interplanetary travel",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-group-size": {
+          "v": "custom",
+          "note": "Group sizes increased to 50 players",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-area-loot": {
+          "v": "custom",
+          "note": "/arealoot command listed under quality of life",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-area-harvest": {
+          "v": "custom",
+          "note": "/harvestarea command listed under quality of life",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Server-wide Safety Deposit Box system",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Up to 10 characters per account, several online at once",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Enhanced doctor and entertainer buffs; buff bots allowed outdoors and in camps",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Mission terminals with difficulty selection",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Bazaar search system and vendor relist from stockrooms",
+          "src": "https://www.bellumgero.net/index.html"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "/waypoint organize command and new custom UI palettes",
+          "src": "https://www.bellumgero.net/index.html"
         }
       },
       "inspected": {
@@ -1004,6 +1286,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "bellumgero.net",
+        "registered": "2025-11-30",
+        "expires": "2027-11-30",
+        "src": "https://rdap.verisign.com/net/v1/domain/bellumgero.net",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1098,6 +1388,21 @@
           "v": "no",
           "note": "32-bit client",
           "src": "https://www.empireinflames.net/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Distant planets reachable in one trip; player-compiled change list",
+          "src": "https://sites.google.com/view/solcomining/eif-changes"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Characters can take 6 missions at once; player-compiled change list",
+          "src": "https://sites.google.com/view/solcomining/eif-changes"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Bazaar terminals in player cities; vendor listings persist 90 days",
+          "src": "https://sites.google.com/view/solcomining/eif-changes"
         }
       },
       "inspected": {
@@ -1110,6 +1415,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "empireinflames.net",
+        "registered": "2024-04-23",
+        "expires": "2027-04-23",
+        "src": "https://rdap.verisign.com/net/v1/domain/empireinflames.net",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1199,6 +1512,26 @@
           "v": "no",
           "note": "Launcher can download SWGEmu client; site says you must own SWG",
           "src": "https://jkursg.com/swgslauncher/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Shuttles every 1 minute and starports every 30 seconds",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Buff bots and free starter buffs from the Cantina Medic",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Hold 4 missions at once",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "qol-discord": {
+          "v": "custom",
+          "note": "Server-wide General chat channel linked with Discord",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
         }
       },
       "inspected": {
@@ -1212,6 +1545,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "jkursg.com",
+        "registered": "2026-10-25",
+        "expires": "2027-10-25",
+        "src": "https://rdap.verisign.com/com/v1/domain/jkursg.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1289,6 +1630,11 @@
         "syren": {
           "v": "na",
           "note": "Added after Publish 9, the era Lost Era recreates."
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "All starports connected; regular ticket flies directly to any planet",
+          "src": "https://www.swglostera.com/faq.php"
         }
       },
       "claims": [
@@ -1305,6 +1651,14 @@
       ],
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swglostera.com",
+        "registered": "2026-07-13",
+        "expires": "2027-07-13",
+        "src": "https://rdap.verisign.com/com/v1/domain/swglostera.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1402,6 +1756,16 @@
           "v": "no",
           "note": "32-bit client",
           "src": "https://swgawakening.com/portal"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "10 character slots, up to 2 characters online simultaneously",
+          "src": "https://swgawakening.com/faq"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Enhancement Droids in starter zones give minor buffs to new players",
+          "src": "https://swgawakening.com/about"
         }
       },
       "inspected": {
@@ -1435,6 +1799,14 @@
           "src": "https://swgawakening.com/donations-portal.php?donate_link=true"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgawakening.com",
+        "registered": "2014-09-11",
+        "expires": "2027-10-17",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgawakening.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1544,6 +1916,31 @@
           "v": "custom",
           "note": "DXVK (Vulkan)",
           "src": "https://www.swginfinity.com/"
+        },
+        "qol-group-size": {
+          "v": "custom",
+          "note": "Max group size restored to 50 players (2.0.110)",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Bank terminals accessible galaxy-wide (2.0.110)",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Up to 7 characters per account, 3 online at once",
+          "src": "https://www.swginfinity.com/faq"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Buff droids and doctor buffbots referenced in patch notes",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Market listings show vendor zone and coordinates (2.0.125)",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
         }
       },
       "inspected": {
@@ -1573,6 +1970,14 @@
           "src": "https://www.swginfinity.com/api/donations/summary"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swginfinity.com",
+        "registered": "2017-06-25",
+        "expires": "2027-06-25",
+        "src": "https://rdap.verisign.com/com/v1/domain/swginfinity.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1643,6 +2048,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "stardust-swg.com",
+        "registered": "2018-05-29",
+        "expires": "2027-05-29",
+        "src": "https://rdap.verisign.com/com/v1/domain/stardust-swg.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1747,6 +2160,36 @@
           "v": "custom",
           "note": "PayPal donations; rewards not stated",
           "src": "https://swgsunfire.com/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Shuttleport wait time lowered to match starport wait time",
+          "src": "https://swgsunfire.com/patch-notes?page=5"
+        },
+        "qol-area-loot": {
+          "v": "custom",
+          "note": "Area loot command added (Jan 2026), reworked later",
+          "src": "https://swgsunfire.com/patch-notes?page=8"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Safety deposit box opens from any bank terminal",
+          "src": "https://swgsunfire.com/features"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "New player buffs available in every city reachable from tutorial",
+          "src": "https://swgsunfire.com/patch-notes?page=5"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Mission terminals filter by direction and difficulty; show target names",
+          "src": "https://swgsunfire.com/features"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "180-day vendor listings; mail when an offer is made",
+          "src": "https://swgsunfire.com/features"
         }
       },
       "inspected": {
@@ -1758,6 +2201,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgsunfire.com",
+        "registered": "2025-02-17",
+        "expires": "2028-02-17",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgsunfire.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1867,6 +2318,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgnb.com",
+        "registered": "2025-10-17",
+        "expires": "2027-10-17",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgnb.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -1975,6 +2434,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swg-rebellion.com",
+        "registered": "2025-01-27",
+        "expires": "2028-01-27",
+        "src": "https://rdap.verisign.com/com/v1/domain/swg-rebellion.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -2102,6 +2569,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "cuemu.com",
+        "registered": "2014-11-12",
+        "expires": "2027-11-12",
+        "src": "https://rdap.verisign.com/com/v1/domain/cuemu.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -2196,6 +2671,14 @@
           "src": "https://projectswg.com/"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "projectswg.com",
+        "registered": "2011-07-05",
+        "expires": "2027-07-05",
+        "src": "https://rdap.verisign.com/com/v1/domain/projectswg.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -2351,6 +2834,46 @@
         "cu-combat": {
           "v": "custom",
           "note": "CU-like combat rebuilt on the NGE base."
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Instant Travel Vehicle cooldown cut from 1 hour to 30 minutes",
+          "src": "https://swgr.org/wiki/patch_notes"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Player inventory permanently increased from 80 to 100 slots",
+          "src": "https://swgr.org/wiki/patch_notes_3/"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Third character slot unlockable through a quest series",
+          "src": "https://swgr.org/wiki/patch_notes"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Buff effects persist after death; no re-buffing after cloning",
+          "src": "https://swgr.org/wiki/patch_notes"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Bazaar UI window adjusted to be more user-friendly",
+          "src": "https://swgr.org/wiki/patch_notes_3/"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "/beacon sends waypoint to group; /emptyWaypoints clears all",
+          "src": "https://swgr.org/wiki/patch_notes"
+        },
+        "qol-afk": {
+          "v": "no",
+          "note": "Anti-AFK active; idle players disconnected within 15 minutes",
+          "src": "https://swgr.org/wiki/patch_notes"
+        },
+        "qol-discord": {
+          "v": "custom",
+          "note": "In-game Galaxy Chat channel integrated with the Discord server",
+          "src": "https://swgr.org/wiki/patch_notes_3/"
         }
       },
       "inspected": {
@@ -2385,6 +2908,14 @@
           "scope": "2026 annual campaign",
           "src": "https://swgr.org/donate"
         }
+      },
+      "domain": {
+        "name": "swgr.org",
+        "registered": "2021-10-07",
+        "expires": "2027-10-07",
+        "src": "https://rdap.publicinterestregistry.org/rdap/domain/swgr.org",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -2511,6 +3042,21 @@
         "own-install": {
           "v": "no",
           "note": "The launcher downloads the full 6.2 GB game."
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Storage Broker expansions raise inventory to 150, datapad to 300",
+          "src": "https://swgbeyond.com/threads/take-to-the-skies-atmospheric-flight-is-here.1704/"
+        },
+        "qol-group-finder": {
+          "v": "custom",
+          "note": "/groupfinder queue window for group activities",
+          "src": "https://wiki.swgbeyond.com/index.php/Groupfinder"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "UI scaling option, inventory search bar, multi-select drag and drop",
+          "src": "https://swgbeyond.com/threads/new-client-ui-scaling.1644/"
         }
       },
       "inspected": {
@@ -2556,6 +3102,14 @@
           "scope": "all time",
           "src": "https://swgbeyond.com/donate/"
         }
+      },
+      "domain": {
+        "name": "swgbeyond.com",
+        "registered": "2019-02-17",
+        "expires": "2027-02-17",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgbeyond.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -2699,6 +3253,56 @@
         "cu-combat": {
           "v": "custom",
           "note": "CU-style health/action attributes rebuilt on the NGE base."
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Added Return to Mos Eisley and Return to Residence abilities, 1h cooldown",
+          "src": "https://swgevolve.com/wiki/qol-vehicles/"
+        },
+        "qol-group-size": {
+          "v": "custom",
+          "note": "32-man groups have been enabled",
+          "src": "https://swgevolve.com/wiki/qol-ui/"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Player inventory raised to 160 items, backpack to 100, crafted containers 80",
+          "src": "https://swgevolve.com/wiki/qol-inventory/"
+        },
+        "qol-bank": {
+          "v": "custom",
+          "note": "Shared account bank (250 slots) accessible by all characters on the account",
+          "src": "https://swgevolve.com/forums/topic/1393/chapter-6.1-07-04-2026"
+        },
+        "qol-group-finder": {
+          "v": "custom",
+          "note": "New LFG queue system accessible through /instance",
+          "src": "https://swgevolve.com/forums/topic/1393/chapter-6.1-07-04-2026"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Up to 8 character slots per account (1 unlocked with Jedi)",
+          "src": "https://swgevolve.com/wiki/qol-ui/"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Buffs no longer decay on death; base medic buffs last 2 hours",
+          "src": "https://swgevolve.com/wiki/qol-buffs/"
+        },
+        "qol-missions": {
+          "v": "custom",
+          "note": "Mission terminal limit raised to 6 at a time (from 2), higher rewards",
+          "src": "https://swgevolve.com/wiki/qol-ui/"
+        },
+        "qol-vendors": {
+          "v": "custom",
+          "note": "Web marketplace search across all planets, sortable by price, planet, terminal",
+          "src": "https://tools.swgevolve.com/marketplace"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "Third toolbar row, cooldown timers, health/action bar text, lockable toolbar; waypoint limit 1000",
+          "src": "https://swgevolve.com/wiki/qol-ui/"
         }
       },
       "inspected": {
@@ -2729,6 +3333,14 @@
           "src": "https://swgevolve.com/api/donations"
         },
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgevolve.com",
+        "registered": "2023-01-20",
+        "expires": "2027-01-20",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgevolve.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -2859,6 +3471,21 @@
           "v": "no",
           "note": "Launcher downloads the full game",
           "src": "https://swglegends.com/"
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Cloud City subway for fast travel; terminal teleport to Deep Space platform",
+          "src": "https://swglegends.com/roadmap"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Paid upgrades: +1,800 house storage, +20 vehicle and +10 pet datapad slots",
+          "src": "https://swglegends.com/wiki/index.php?title=Character_Customization_Service"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "Ship Choose UI gained Travel, Manage, Invite buttons; NEW tags on options",
+          "src": "https://swglegends.com/news/development-update-december-2026-life-day"
         }
       },
       "inspected": {
@@ -2901,6 +3528,14 @@
           "scope": "2026 to date",
           "src": "https://swglegends.com/"
         }
+      },
+      "domain": {
+        "name": "swglegends.com",
+        "registered": "2016-01-10",
+        "expires": "2027-01-10",
+        "src": "https://rdap.verisign.com/com/v1/domain/swglegends.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -3037,6 +3672,36 @@
         "expertise": {
           "v": "no",
           "note": "Replaced by the Pre-CU skill system."
+        },
+        "qol-travel": {
+          "v": "custom",
+          "note": "Instant travel inside cities on both galaxies",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/secura-origins/page/secura-origins"
+        },
+        "qol-inventory": {
+          "v": "custom",
+          "note": "Inventory raised from 80 to 100, bank from 100 to 200",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/player-updates/page/inventory-bank-capacity"
+        },
+        "qol-char-slots": {
+          "v": "custom",
+          "note": "Horizon allows up to 10 characters per account; Origins one",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "qol-buffs": {
+          "v": "custom",
+          "note": "Medic buff terminals added to faction hospitals and cantinas (not on Origins)",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/v250-live-update-singing-mountain-clan-and-theme-parks"
+        },
+        "qol-ui": {
+          "v": "custom",
+          "note": "Two optional vertical toolbars and a message-of-the-day window (/motd)",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/v260-live-update"
+        },
+        "qol-afk": {
+          "v": "custom",
+          "note": "Connected players are no longer disconnected for being idle",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/idle-players-are-no-longer-disconnected"
         }
       },
       "inspected": {
@@ -3052,6 +3717,15 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "bmcstudios.org",
+        "registered": "2022-05-08",
+        "expires": "2028-05-08",
+        "src": "https://rdap.publicinterestregistry.org/rdap/domain/bmcstudios.org",
+        "via": "RDAP",
+        "note": "Secura is hosted under its studio's domain, so this is when bmcstudios.org was registered.",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -3106,6 +3780,15 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgplus.eu",
+        "registered": null,
+        "expires": null,
+        "src": null,
+        "via": null,
+        "note": "EURid, the .eu registry, does not publish registration dates.",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -3199,6 +3882,14 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": "swgremastered.com",
+        "registered": "2026-05-29",
+        "expires": "2027-05-29",
+        "src": "https://rdap.verisign.com/com/v1/domain/swgremastered.com",
+        "via": "RDAP",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -3304,6 +3995,11 @@
       },
       "funding": {
         "asOf": "2026-12-15"
+      },
+      "domain": {
+        "name": null,
+        "note": "No domain of its own (site hosted on GitHub).",
+        "checked": "2026-12-15"
       }
     }
   ],

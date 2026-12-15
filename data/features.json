@@ -462,6 +462,93 @@
       ]
     },
     {
+      "id": "qol",
+      "name": "Quality of life",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-travel",
+          "name": "Faster travel",
+          "desc": "Direct interplanetary flights, all starports connected, short shuttle waits, more travel points or instant in-city travel. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-size",
+          "name": "Bigger groups",
+          "desc": "Groups larger than the retail limit of 20. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-area-loot",
+          "name": "Area loot",
+          "desc": "Loot several corpses at once (/loot area, auto-loot). Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-area-harvest",
+          "name": "Area harvest",
+          "desc": "Harvest several corpses at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-inventory",
+          "name": "Bigger inventory",
+          "desc": "More inventory, backpack or container space than retail. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bank",
+          "name": "Easier banking",
+          "desc": "Bank access anywhere, or a shared or account-wide bank or deposit box. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-finder",
+          "name": "Group finder",
+          "desc": "A looking-for-group tool or instance queue. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-char-slots",
+          "name": "More characters",
+          "desc": "More character slots per account than retail. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buffs",
+          "name": "Easier buffs",
+          "desc": "Buff terminals or droids, buffs that survive death, zoning or logout, or longer buffs. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions",
+          "name": "Better missions",
+          "desc": "More missions at once, mission filters or terminal improvements. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendors",
+          "name": "Vendor improvements",
+          "desc": "Vendor search or coordinates, longer vendor lifetimes, better bazaar. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui",
+          "name": "Interface improvements",
+          "desc": "Resizable windows, raid frames, waypoint commands, better maps, radar text size and similar. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-afk",
+          "name": "No idle kick",
+          "desc": "The idle (AFK) disconnect is removed or extended. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-discord",
+          "name": "Discord chat relay",
+          "desc": "In-game chat is bridged to Discord. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-item-recovery",
+          "name": "Item recovery",
+          "desc": "Lost & found, or recovery of deleted or decayed items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol",
+          "name": "Other QoL changes",
+          "desc": "Anything else the server lists as quality of life; the note says what."
+        }
+      ]
+    },
+    {
       "id": "rules",
       "name": "Rules and quality of life",
       "features": [
@@ -469,11 +556,6 @@
           "id": "xp-rate",
           "name": "XP rate",
           "desc": "Boosted or standard XP. Note the multiplier if stated."
-        },
-        {
-          "id": "qol",
-          "name": "QoL changes",
-          "desc": "Convenience changes (travel, inventory, UI helpers, etc.)."
         },
         {
           "id": "monetisation",
