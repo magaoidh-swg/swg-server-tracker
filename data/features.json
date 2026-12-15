@@ -186,9 +186,9 @@
           "name": "Secrets of the Syren",
           "era": "pre-cu",
           "introduced": "Publish 14, Mar 2005",
-          "desc": "Story questline (chapter 4 came in the CU era).",
+          "desc": "Story questline for Rebel, Imperial and neutral players. Acts 1 and 2 are in the Publish 14.1 client data (quests c_story1_1 and c_story1_2); acts 3 and 4, with space missions, came later in the CU era, and the whole line stayed in the NGE. Stock Core3 has acts 1 and 2 for all three factions (enabled Oct 2022), which is all of the Pre-CU part.",
           "base": {
-            "core3": "partial",
+            "core3": "stock",
             "nge-source": "stock",
             "mmoserver": "no",
             "holocore": "no"
