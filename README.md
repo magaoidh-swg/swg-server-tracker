@@ -149,6 +149,13 @@ What each server publishes. `?` means it doesn't say.
 
 Totals add only US-dollar amounts given per month or per year.
 
+**Annual projection** (from published figures):
+
+- Published running costs: **$35,358 a year** (5 servers)
+- Published donation goals: **$62,986 a year** (6 servers in US dollars, plus £8,038 from 2 in pounds)
+- Raised in 2026 so far: **$25,893** (the 2 servers that publish a yearly total)
+- Rough scene-wide estimate: **~$94,692 a year** (all 14 live servers: published cost or goal where given, otherwise the median published cost of $321 a month; an estimate, not a measurement)
+
 ### Clients
 
 | Client | Era | Build | Source | Used by |

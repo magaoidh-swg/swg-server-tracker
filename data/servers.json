@@ -2322,7 +2322,13 @@
           "note": "December 2026 progress; separate annual campaign $9,040 in 2026",
           "src": "https://swgr.org/donate"
         },
-        "asOf": "2026-12-15"
+        "asOf": "2026-12-15",
+        "raisedTotal": {
+          "amount": 9040,
+          "currency": "USD",
+          "scope": "2026 annual campaign",
+          "src": "https://swgr.org/donate"
+        }
       }
     },
     {
@@ -2467,7 +2473,13 @@
           "note": "Earnings this month; goal shown as reached; $42,033 all-time",
           "src": "https://swgbeyond.com/donate/"
         },
-        "asOf": "2026-12-15"
+        "asOf": "2026-12-15",
+        "raisedTotal": {
+          "amount": 42033,
+          "currency": "USD",
+          "scope": "all time",
+          "src": "https://swgbeyond.com/donate/"
+        }
       }
     },
     {
@@ -2799,7 +2811,13 @@
           "note": "31 donations, 17 days left; 2026 YTD raised $16,853",
           "src": "https://swglegends.com/"
         },
-        "asOf": "2026-12-15"
+        "asOf": "2026-12-15",
+        "raisedTotal": {
+          "amount": 16853,
+          "currency": "USD",
+          "scope": "2026 to date",
+          "src": "https://swglegends.com/"
+        }
       }
     },
     {

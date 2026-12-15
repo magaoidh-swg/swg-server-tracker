@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SWG Server Tracker</title>
 <meta name="description" content="A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.">
-<link rel="stylesheet" href="assets/style.css?v=19">
+<link rel="stylesheet" href="assets/style.css?v=20">
 </head>
 <body>
 <header class="wrap">
@@ -41,6 +41,12 @@
     <h2 id="money-h">Running costs and donations</h2>
     <p>What each server says it costs to run, the donation goal it shows, and how much it has raised so far. A <strong>?</strong> means the server doesn't publish that figure. Each number links to where it was shown, and the date it was checked.</p>
     <p class="count" id="m-total"></p>
+    <div class="proj" id="proj" aria-label="Annual cost projection"></div>
+    <aside class="opinion">
+      <h3>Why this matters <span class="sub-inline">(the tracker maintainers' view)</span></h3>
+      <p>Every team on this page pays separately for the same things: servers and databases, domains, a launcher (19 different ones, in 6 technologies), client modernisation, and content such as space, new planets or Jedi systems that several teams rebuild in parallel. When a server closes, the content it paid for usually closes with it.</p>
+      <p>The same money, pooled behind shared and open foundations (a maintained server core, one modern client, shared hosting and tooling), would pay fewer duplicate bills and fund work that every community can use, instead of being split across dozens of small, separate budgets. That is the case made in <a href="https://www.reddit.com/r/swg/comments/1yhqrlo/an_open_letter_to_the_swg_community/">An open letter to the SWG community</a>. The figures here are only what servers choose to publish; the real total is higher.</p>
+    </aside>
     <div class="table-scroll">
       <table id="money">
         <thead><tr><th>Server</th><th>Running cost</th><th>Donation goal</th><th>Donated so far</th><th>Progress</th><th>Checked</th></tr></thead>
@@ -102,7 +108,7 @@
   <p>Community-maintained and unofficial. Star Wars Galaxies is a trademark of its owners; no server here is affiliated with them. Facts come from each project's own pages and public repos; open an issue if something is wrong.</p>
 </footer>
 
-<script src="assets/money.js?v=19"></script>
-<script src="assets/app.js?v=19"></script>
+<script src="assets/money.js?v=20"></script>
+<script src="assets/app.js?v=20"></script>
 </body>
 </html>

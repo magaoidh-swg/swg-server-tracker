@@ -223,6 +223,16 @@
       el('td', {}, usd(t.goal), el('span', { class: 'sub' }, t.nGoal + ' servers')),
       el('td', {}, usd(t.raised), el('span', { class: 'sub' }, t.nRaised + ' servers')),
       el('td', {}, ''), el('td', {}, '')));
+    // Annual projection tiles
+    const p = projection(data.servers);
+    const yr = n => '$' + Math.round(n).toLocaleString('en-US');
+    const tile = (label, value, sub, kind) => el('div', { class: 'tile ' + kind },
+      el('span', { class: 'tile-label' }, label), el('span', { class: 'tile-value' }, value), el('span', { class: 'tile-sub' }, sub));
+    document.getElementById('proj').append(
+      tile('Published running costs', yr(p.costYear) + ' / year', p.costServers + ' servers state what they cost; monthly costs × 12', 'hard'),
+      tile('Published donation goals', yr(p.goalYear) + ' / year', p.goalServers + ' servers in US dollars' + (p.goalServersGBP ? ', plus £' + Math.round(p.goalYearGBP).toLocaleString('en-GB') + ' / year from ' + p.goalServersGBP + ' in pounds' : ''), 'hard'),
+      tile('Raised in 2026 so far', yr(p.raised2026), 'only the ' + p.raised2026Servers + ' servers that publish a yearly total', 'hard'),
+      tile('Rough scene-wide estimate', '~' + yr(p.estimateYear) + ' / year', 'All ' + p.live + ' live servers: their published cost or goal where given (' + p.estPublished + '), otherwise the median published cost of ' + yr(p.median) + ' / month. An estimate, not a measurement', 'estimate'));
     document.getElementById('m-total').textContent = t.any + ' of ' + data.servers.length +
       ' servers publish at least one figure. Together the published running costs come to about ' + usd(t.cost) + ' (' + t.nCost + ' servers).';
   })();

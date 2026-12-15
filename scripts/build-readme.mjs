@@ -2,7 +2,7 @@
 // Usage: node scripts/build-readme.mjs [--check]
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-const { fmtMoney, perMonthUSD } = createRequire(import.meta.url)('../assets/money.js');
+const { fmtMoney, perMonthUSD, projection } = createRequire(import.meta.url)('../assets/money.js');
 
 const data = JSON.parse(readFileSync('data/servers.json', 'utf8'));
 const label = {
@@ -42,7 +42,13 @@ for (const [backend, title] of groups) {
   }
   const u = n => '$' + Math.round(n).toLocaleString('en-US') + ' / month';
   out += `| **Total (USD per month)** | **${u(tot.c)}** | **${u(tot.g)}** | **${u(tot.r)}** |\n\n` +
-    'Totals add only US-dollar amounts given per month or per year.\n';
+    'Totals add only US-dollar amounts given per month or per year.\n';  const p = projection(data.servers);
+  const y = n => '$' + Math.round(n).toLocaleString('en-US');
+  out += '\n**Annual projection** (from published figures):\n\n' +
+    '- Published running costs: **' + y(p.costYear) + ' a year** (' + p.costServers + ' servers)\n' +
+    '- Published donation goals: **' + y(p.goalYear) + ' a year** (' + p.goalServers + ' servers in US dollars' + (p.goalServersGBP ? ', plus £' + Math.round(p.goalYearGBP).toLocaleString('en-GB') + ' from ' + p.goalServersGBP + ' in pounds' : '') + ')\n' +
+    '- Raised in 2026 so far: **' + y(p.raised2026) + '** (the ' + p.raised2026Servers + ' servers that publish a yearly total)\n' +
+    '- Rough scene-wide estimate: **~' + y(p.estimateYear) + ' a year** (all ' + p.live + ' live servers: published cost or goal where given, otherwise the median published cost of ' + y(p.median) + ' a month; an estimate, not a measurement)\n';
 }
 out += `\n### Clients\n\n| Client | Era | Build | Source | Used by |\n|---|---|---|---|---|\n`;
 const byId = Object.fromEntries(data.servers.map(s => [s.id, s.name]));
