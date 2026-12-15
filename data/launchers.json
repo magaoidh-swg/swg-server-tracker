@@ -1,5 +1,5 @@
 {
-  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, family (technology family for counting), selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note.",
+  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, family (technology family for counting), selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note. Servers without a captured launcher have status (no-launcher | not-public | unreachable | pending) and reason instead of screenshots.",
   "launchers": [
     {
       "server": "swgemu",
@@ -229,6 +229,55 @@
       "systemComponents": [],
       "image": "assets/launchers/new-beginnings.webp",
       "note": "Inno Setup installer wrapping a self-contained single-file .NET 8 build, so no separate .NET install is needed."
+    },
+    {
+      "server": "swg-rebellion",
+      "status": "no-launcher",
+      "reason": "No launcher: players point their own Publish 14.1 client at the server with login.cfg."
+    },
+    {
+      "server": "new-foundations",
+      "status": "no-launcher",
+      "reason": "No public launcher yet: closed alpha."
+    },
+    {
+      "server": "lost-era",
+      "status": "no-launcher",
+      "reason": "No public launcher yet: in development."
+    },
+    {
+      "server": "stardust",
+      "status": "no-launcher",
+      "reason": "No launcher yet: the site says \"Launcher coming soon\"."
+    },
+    {
+      "server": "beyond",
+      "status": "not-public",
+      "reason": "Has a launcher, but the download is behind a forum login."
+    },
+    {
+      "server": "sunfire",
+      "status": "not-public",
+      "reason": "Beta sign-up only; no public launcher download."
+    },
+    {
+      "server": "reckoning",
+      "status": "unreachable",
+      "reason": "Has a .NET launcher, but its download host (patch.swgreckoning.com) did not resolve on 2026-12-15."
+    },
+    {
+      "server": "swgplus",
+      "status": "unreachable",
+      "reason": "The site refused access from our location, so the launcher could not be downloaded."
+    },
+    {
+      "server": "projectswg",
+      "status": "pending",
+      "reason": "Public launcher on GitHub (ProjectSWGCore/launcher, Kotlin). Screenshot to follow.",
+      "name": "ProjectSWG Launcher",
+      "version": "2.1.2",
+      "tech": "Kotlin",
+      "family": "Kotlin (JVM)"
     }
   ]
 }

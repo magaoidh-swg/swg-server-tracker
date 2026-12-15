@@ -202,7 +202,9 @@
   // Launcher gallery
   try {
     const lj = await (await fetch('data/launchers.json')).json();
-    const items = lj.launchers || [];
+    const all = lj.launchers || [];
+    const items = all.filter(l => !l.status);
+    const missing = all.filter(l => l.status);
     const gal = document.getElementById('launchers');
     const dlg = document.getElementById('l-dialog');
     if (!items.length) {
@@ -210,7 +212,8 @@
     } else {
       const techs = new Set(items.map(l => l.family || l.tech).filter(Boolean));
       const needy = items.filter(l => (l.dependencies || []).length).length;
-      document.getElementById('l-count').textContent = items.length + ' launchers, ' + techs.size + ' different technologies. ' +
+      const nServers = data.servers.length;
+      document.getElementById('l-count').textContent = nServers + ' servers, ' + items.length + ' launchers captured, built with ' + techs.size + ' different technologies. ' +
         (needy === 1 ? 'Only 1 needs' : needy + ' need') + ' something installed first.';
       for (const l of items) {
         const name = byId[l.server] || l.server;
@@ -250,6 +253,15 @@
         card.append(meta);
         gal.append(card);
       }
+      const why = { 'no-launcher': 'No launcher', 'not-public': 'Not publicly downloadable', unreachable: "Couldn't download", pending: 'Screenshot to follow' };
+      for (const l of missing) {
+        const name = byId[l.server] || l.server;
+        const meta = el('figcaption', {}, el('strong', {}, name));
+        if (l.name) meta.append(el('span', { class: 'l-meta' }, l.name + (l.version ? ' ' + l.version : '')));
+        meta.append(el('span', { class: 'l-note' }, l.reason));
+        gal.append(el('figure', { class: 'l-card l-missing' }, el('div', { class: 'l-none' }, why[l.status] || 'Not captured'), meta));
+      }
+      document.getElementById('l-count').textContent += ' ' + missing.length + ' servers have no card yet; they are listed at the end with the reason.';
       dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
     }
   } catch (e) { /* gallery is optional */ }
