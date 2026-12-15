@@ -58,6 +58,11 @@
       for (const h of s.highlights) hl.append(el('li', {}, h));
       td.append(el('p', {}, el('strong', {}, 'What stands out')), hl);
     }
+    if (s.inspected) {
+      const ul = el('ul', { class: 'highlights' });
+      for (const x of s.inspected.findings) ul.append(el('li', {}, x));
+      td.append(el('p', {}, el('strong', {}, 'Client files inspected (' + s.inspected.date + ')'), el('span', { class: 'sub' }, s.inspected.method)), ul);
+    }
     if (s.launched) td.append(el('p', {}, el('strong', {}, 'Launched: '), s.launched));
     const links = el('ul', { class: 'links' });
     for (const [k, url] of Object.entries(s.links || {}))

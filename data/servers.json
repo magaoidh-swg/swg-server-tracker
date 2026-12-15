@@ -1450,9 +1450,9 @@
       "backend": "unknown",
       "era": "pre-cu",
       "status": "dev",
-      "client": "'Modernized client' + SWGNB installer",
+      "client": "Own 64-bit Pre-CU 14.1 client with native DX12 (SWGNB64.exe, \"SwgClient_r 2.0b\"), DLSS/XeSS + SWGNB launcher",
       "source": "partial",
-      "summary": "Pre-CU with custom content (Hoth, familiars, podracer and other vehicles, structure management UI). Hiring Lua scripters, which hints at Core3.",
+      "summary": "Pre-CU with custom content (Hoth, Gungan zone, familiars, podracer and other vehicles, structure management UI). Ships a modern 64-bit Pre-CU 14.1 client with a native DX12 renderer and ~16 GB of its own archives. The protocol means a Pre-CU emulator server (most likely Core3: Lua hiring, port 44453), but the backend isn't stated.",
       "links": {
         "site": "https://swgnb.com/",
         "github": "https://github.com/SWGNB",
@@ -1461,8 +1461,8 @@
       "claims": [
         {
           "claim": "SWG-Source NGE client with Pre-CU content",
-          "verdict": "unverified",
-          "note": "Pre-CU is confirmed; nothing names SWG-Source or the NGE client."
+          "verdict": "corrected",
+          "note": "The client is a custom 64-bit Pre-CU 14.1 client (network version 20050408-18:00), not NGE. Launcher galaxies are typed \"PreCU\"."
         },
         {
           "claim": "Can't find GitHub",
@@ -1518,7 +1518,29 @@
           "v": "custom",
           "note": "Optional donations, no gameplay advantages",
           "src": "https://swgnb.com/swg/"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "64-bit SWGNB64.exe",
+          "src": "https://swgnb.com/"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "Native DX12 with DLSS and XeSS",
+          "src": "https://swgnb.com/"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
+        "findings": [
+          "Client SWGNB64.exe: x64, version info \"SwgClient_r\" 2.0b, built Nov 2026",
+          "Network version 20050408-18:00 (Pre-CU Publish 14.1); no NGE string",
+          "Archives: retail Pre-CU data/patch up to patch_14, RotW sku1 only, plus ~40 custom beginnings_*/nb_* archives (~16 GB total)",
+          "Native DX12 renderer (SWGNB.RendererDX12.dll) behind the legacy gl05-07 slots; NVIDIA DLSS/Reflex and Intel XeSS",
+          "Likely derived from the SWG 2.0 64-bit (Malakai) client line: medium-high confidence",
+          "Live login server on port 44453; separate Test Center"
+        ]
       }
     },
     {
@@ -1627,23 +1649,25 @@
     {
       "id": "cuemu",
       "name": "CUEmu",
-      "backend": "unknown",
+      "backend": "core3",
       "era": "cu",
+      "eraNote": "CU emulation built on top of Core3",
       "status": "beta",
-      "client": "CU-era client + CUEmu launcher",
+      "client": "Original 32-bit SOE CU client (20051010-17:00) + cuemu patch archive",
       "source": "closed",
-      "summary": "Full emulation of CU as it was live (Publish 23 baseline): Jedi, JTL, RotW, ToOW; no NGE content, TCG or bonus XP. Status page: 203 of 210 features (97%), Nov 2026.",
+      "summary": "Full emulation of CU as it was live (Publish 23 baseline), built on SWGEmu's Core3: Jedi, JTL, RotW, ToOW; no NGE content, TCG or bonus XP. Status page: 203 of 210 features (97%), Nov 2026.",
       "links": {
         "site": "https://cuemu.com/",
         "status": "https://cuemu.com/status",
         "gitlab": "https://gitlab.com/CUEmu",
-        "discord": "https://discord.com/invite/RJ6eEsW"
+        "discord": "https://discord.com/invite/RJ6eEsW",
+        "listing": "https://mmofolklorist.com/2022/07/the-complete-list-of-star-wars-galaxies-rogue-servers-2022/"
       },
       "claims": [
         {
           "claim": "Based on Core3",
-          "verdict": "unverified",
-          "note": "Not stated. Close ties to SWGRealms/NFS (Core3 hosts) are indirect evidence only."
+          "verdict": "confirmed",
+          "note": "CUEmu's own site doesn't name it; MMO Folklorist lists it as 'CU emulator based on SWGEmu code', and the r/swgemu wiki as 'using Core3 and the CU Client'."
         },
         {
           "claim": "Custom NGE client to run CU",
@@ -1718,7 +1742,27 @@
           "v": "stock",
           "note": "Creature Handler and creature mounts",
           "src": "https://cuemu.com/status"
+        },
+        "client-64": {
+          "v": "no",
+          "note": "Original 32-bit CU client",
+          "src": "https://cuemu.com/"
+        },
+        "renderer": {
+          "v": "no",
+          "note": "Stock D3D9 renderers",
+          "src": "https://cuemu.com/"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
+        "findings": [
+          "Client: original SOE retail CU exe, 32-bit, network version 20051010-17:00",
+          "Renderer: stock gl05-07 (D3D9)",
+          "Archives: retail set plus cuemu_patch1.tre",
+          "No launcher in this install"
+        ]
       }
     },
     {
@@ -1802,7 +1846,7 @@
       "era": "hybrid",
       "eraNote": "NGE base, CU-style combat",
       "status": "live",
-      "client": "Own 64-bit NGE client (experimental DX12) + Restoration launcher",
+      "client": "Own 64-bit NGE client: D3D12 with DLSS/XeSS/FidelityFX (D3D9 fallbacks) + Electron launcher",
       "source": "closed",
       "launched": "Early access May 2021; Publish 1.0 Oct 2022",
       "summary": "NGE content and expansions (incl. JTL) with CU-like combat. Custom species, GCW, Jedi unlock, a Force path and city customisation.",
@@ -1941,9 +1985,19 @@
         },
         "own-install": {
           "v": "no",
-          "note": "No SWG copy needed; launcher downloads the game",
+          "note": "Launcher downloads 14.5 GB of its own archives",
           "src": "https://swgr.org/play/"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
+        "findings": [
+          "Client: 64-bit SWG-Source-derived build, with 64- and 32-bit D3D9 fallbacks",
+          "Renderer: D3D12 (dxcompiler/dxil) with DLSS, XeSS and FidelityFX",
+          "Archives: 14.5 GB, all SwgRestoration_*.tre, no SOE archives",
+          "Launcher: restoration-launcher 4.1.2 (Electron), downloads the full game"
+        ]
       }
     },
     {
@@ -2204,7 +2258,7 @@
       "backend": "nge-source",
       "era": "nge",
       "status": "live",
-      "client": "Legends launcher (NGE client); 64-bit client in internal testing",
+      "client": "Rebuilt 32-bit NGE client (LegendsExt.dll) + Java launcher that downloads the full game; 64-bit in testing",
       "source": "closed",
       "launched": "Feb 2016 (Omega)",
       "summary": "The largest NGE server (~550 online when checked). Bespin and Cloud City, a Star Viper questline, farming and ranching, Jedi themepark, city expertise.",
@@ -2322,9 +2376,19 @@
         },
         "own-install": {
           "v": "no",
-          "note": "Retail copy not required; launcher downloads and updates",
+          "note": "Launcher downloads the full game",
           "src": "https://swglegends.com/"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
+        "findings": [
+          "Client: rebuilt retail NGE exe, 32-bit, build stamp 2025-12-11, extended by LegendsExt.dll",
+          "Renderer: rebuilt gl05-07 (D3D9)",
+          "140 custom archives",
+          "Launcher: SWG Legends Launcher 2.91 (Java/JavaFX, bundled JRE), downloads the full game"
+        ]
       }
     },
     {

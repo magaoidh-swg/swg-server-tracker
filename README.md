@@ -44,7 +44,7 @@ Three teams wrote clean-room emulators, rebuilding the server from scratch witho
 Core3 and MMOServer were the two original Pre-CU emulators. Core3 became the base for most
 Pre-CU servers. MMOServer went quiet around 2015 and was revived in 2025 as
 [SWG Rebellion](https://swg-rebellion.com/). Holocore is the CU emulator behind ProjectSWG.
-[CUEmu](https://cuemu.com/) also targets CU but doesn't say what it runs on.
+[CUEmu](https://cuemu.com/) also targets CU, but builds its CU emulation on top of Core3.
 
 The fourth family is not an emulator. [SWG-Source](https://github.com/SWG-Source) is built from
 SOE's leaked NGE server code, and most NGE servers come from it.
@@ -84,6 +84,7 @@ verified.
 | **SWG Infinity** | Pre-CU | Pre-CU 14.1 client + launcher | Live | 🔴 Closed | [site](https://www.swginfinity.com/) |
 | **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | 🟢 Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/wCcBs2PWRA) |
 | **SWG Sunfire** | Pre-CU | Pre-CU client | Beta | 🔴 Closed | [site](https://swgsunfire.com/) |
+| **CUEmu** | CU: CU emulation built on top of Core3 | Original 32-bit SOE CU client (20051010-17:00) + cuemu patch archive | Beta | 🔴 Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) · [listing](https://mmofolklorist.com/2022/07/the-complete-list-of-star-wars-galaxies-rogue-servers-2022/) |
 
 ### MMOServer (SWG:ANH team)
 
@@ -101,17 +102,16 @@ verified.
 
 | Server | Era | Client | Status | Source | Links |
 |---|---|---|---|---|---|
-| **SWG New Beginnings (SWGNB)** | Pre-CU | 'Modernized client' + SWGNB installer | In development | 🟡 Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
-| **CUEmu** | CU | CU-era client + CUEmu launcher | Beta | 🔴 Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) |
+| **SWG New Beginnings (SWGNB)** | Pre-CU | Own 64-bit Pre-CU 14.1 client with native DX12 (SWGNB64.exe, "SwgClient_r 2.0b"), DLSS/XeSS + SWGNB launcher | In development | 🟡 Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
 
 ### NGE source based (SWG-Source and the leaked NGE code)
 
 | Server | Era | Client | Status | Source | Links |
 |---|---|---|---|---|---|
-| **SWG Restoration III** | Hybrid: NGE base, CU-style combat | Own 64-bit NGE client (experimental DX12) + Restoration launcher | Live | 🔴 Closed | [site](https://swgr.org/) · [about](https://swgr.org/about/) · [wiki](https://swgr.org/wiki/) · [discord](https://swgr.org/discord) · [github](https://github.com/RestoSWG) |
+| **SWG Restoration III** | Hybrid: NGE base, CU-style combat | Own 64-bit NGE client: D3D12 with DLSS/XeSS/FidelityFX (D3D9 fallbacks) + Electron launcher | Live | 🔴 Closed | [site](https://swgr.org/) · [about](https://swgr.org/about/) · [wiki](https://swgr.org/wiki/) · [discord](https://swgr.org/discord) · [github](https://github.com/RestoSWG) |
 | **SWG Beyond** | NGE | Beyond launcher; new client with UI scaling announced Jul 2026 | Live | 🔴 Closed | [site](https://swgbeyond.com/) · [wiki](https://wiki.swgbeyond.com/) · [discord](https://discord.gg/ycuQZqA) |
 | **SWG Evolve** | Hybrid: NGE base, CU-style combat, classless | Own 64-bit NGE client (SWG-Source line; Vulkan, Windows/Linux/macOS) + Evolve launcher | Live | 🟡 Partial | [site](https://swgevolve.com/) · [wiki](https://swgevolve.com/wiki) · [github](https://github.com/SWGEvolve) · [discord](https://discord.gg/P2XmhjS7ZM) |
-| **SWG Legends** | NGE | Legends launcher (NGE client); 64-bit client in internal testing | Live | 🔴 Closed | [site](https://swglegends.com/) · [wiki](https://swglegends.com/wiki) · [github](https://github.com/SWGLegends) · [discord](https://discord.gg/swg-legends) |
+| **SWG Legends** | NGE | Rebuilt 32-bit NGE client (LegendsExt.dll) + Java launcher that downloads the full game; 64-bit in testing | Live | 🔴 Closed | [site](https://swglegends.com/) · [wiki](https://swglegends.com/wiki) · [github](https://github.com/SWGLegends) · [discord](https://discord.gg/swg-legends) |
 | **SWG Secura (BMC Studios)** | Hybrid: NGE base, Pre-CU skill system | Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher | Live | 🔴 Closed | [site](https://swgsecura.bmcstudios.org/) · [wiki](https://swgsecura-wiki.bmcstudios.org/) · [discord](https://discord.com/invite/VmdjBWQTNE) |
 | **SWG Plus (formerly Havelon)** | NGE | Not verified | Unknown | 🔴 Closed | [site](https://swgplus.eu/) · [discord](https://discord.gg/nD57Y3Kk4t) |
 | **SWG Remastered** | NGE | Remastered launcher (Windows 10/11 64-bit) | Live | 🔴 Closed | [site](https://swgremastered.com/) · [github](https://github.com/swgremastered) |
