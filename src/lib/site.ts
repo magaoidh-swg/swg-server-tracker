@@ -18,7 +18,7 @@ export type Feature = { id: string; name: string; desc: string; introduced?: str
 export type FeatureGroup = { id: string; name: string; desc?: string; yesno?: boolean; features: Feature[] };
 export type Features = { values: Record<string, string>; baselines: Record<string, { note?: string }>; groups: FeatureGroup[] };
 
-export const data = serversJson as unknown as { updated: string; legend: Record<string, Record<string, string>>; servers: Server[]; clients: any[] };
+export const data = serversJson as unknown as { updated: string; legend: Record<string, Record<string, string>>; servers: Server[]; clients: any[]; clientLineage: { date: string; text: string; src: string }[] };
 export const features = featuresJson as unknown as Features;
 export const launchers = (launchersJson as any).launchers as any[];
 

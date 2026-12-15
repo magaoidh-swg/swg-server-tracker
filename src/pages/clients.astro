@@ -40,4 +40,15 @@ const eras = ['pre-cu', 'cu', 'nge', 'hybrid'].map(e => ({ e, list: data.clients
       </div>
     </section>
   ))}
+  <section class="mt-10 max-w-3xl">
+    <h2 class="mb-2 text-xl font-semibold tracking-tight">Where the NGE clients come from</h2>
+    <p class="mb-4 leading-relaxed text-muted-foreground">Every NGE client in this list, and the NGE-code clients on Pre-CU servers, is built from the same leaked NGE client source that SWG-Source maintains. Most servers that went 64-bit did their own port and do not say what they started from; only Old Flurry is known to ship the SWG 2.0 package.</p>
+    <ol class="space-y-3 border-l pl-4">
+      {data.clientLineage.map(e => (
+        <li class="text-sm leading-relaxed">
+          <span class="font-medium tabular-nums">{e.date}</span> {e.text} <a class="tlink" href={e.src} rel="noopener">Source</a>
+        </li>
+      ))}
+    </ol>
+  </section>
 </Base>

@@ -16,7 +16,7 @@ export default function FeatureMatrix({ servers, feat, base }: { servers: Server
   const groups = feat.groups.filter(g => group === 'all' || g.id === group);
   const cols = backendGroups.flatMap(g => state.shown.filter(s => s.backend === g.id));
   const firstIds = new Set(backendGroups.map(g => cols.find(s => s.backend === g.id)?.id).filter(Boolean));
-  const yesnoNames = feat.groups.filter(g => g.yesno).map(g => g.name.replace(/ \(.*\)$/, ''));
+  const yesnoNames = [...new Set(feat.groups.filter(g => g.yesno).map(g => g.name.replace(/ \(.*\)$/, '').replace(/:.*$/, '')))];
 
   return (
     <div className="space-y-4">

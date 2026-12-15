@@ -11,7 +11,7 @@ Keep the files' formatting: two-space JSON, existing line endings, key order as 
 
 ## data/servers.json
 
-`{ updated, legend, servers[], clients[] }`
+`{ updated, legend, servers[], clients[], clientLineage[] }`
 
 - `updated`: the date the data was last checked (shown in the footer and on the home page).
 - `legend`: definitions shown on the About page, keyed by `backend`, `era`, `status`, `source`.
@@ -34,6 +34,11 @@ Keep the files' formatting: two-space JSON, existing line endings, key order as 
   - `domain`: `{ name, registered, expires, src, via: RDAP|WHOIS, checked, note? }`.
   - `features`: the server's own matrix values, `{ <featureId>: { v, note?, src? } }`.
 - `clients[]`: `{ id, name, era, arch, source, usedBy[] (server ids), summary, links? }`.
+- `clientLineage[]`: `{ date, text, src }`, the dated history of the public NGE client code shown on the
+  Clients page. Add an entry when a server publicly ships a new client line.
+- The Client-and-tech rows `client-soe`, `client-tools` and `client-swg2` say which code a client comes from.
+  The "2.0b, Compiled for Stella Bellum Testing" version string is in every client-tools build since 2016,
+  so it proves a client-tools base and nothing more.
 
 ## data/features.json
 
