@@ -88,7 +88,7 @@
       const row = el('tr', { class: 'row', tabindex: '0', 'aria-expanded': 'false' },
         el('td', {}, s.name),
         el('td', {}, label.backend[s.backend]),
-        el('td', {}, label.era[s.era]),
+        el('td', {}, label.era[s.era], s.eraNote ? el('span', { class: 'sub' }, s.eraNote) : null),
         el('td', { class: 'client' }, s.client),
         el('td', {}, el('span', { class: 'tag st-' + s.status }, label.status[s.status])),
         el('td', {}, el('span', { class: 'tag src-' + s.source }, label.source[s.source])),

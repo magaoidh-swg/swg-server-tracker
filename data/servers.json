@@ -1800,8 +1800,9 @@
       "name": "SWG Restoration III",
       "backend": "nge-source",
       "era": "hybrid",
+      "eraNote": "NGE base, CU-style combat",
       "status": "live",
-      "client": "Restoration launcher: own 64-bit client, experimental DX12",
+      "client": "Own 64-bit NGE client (experimental DX12) + Restoration launcher",
       "source": "closed",
       "launched": "Early access May 2021; Publish 1.0 Oct 2022",
       "summary": "NGE content and expansions (incl. JTL) with CU-like combat. Custom species, GCW, Jedi unlock, a Force path and city customisation.",
@@ -2063,11 +2064,12 @@
       "name": "SWG Evolve",
       "backend": "nge-source",
       "era": "hybrid",
+      "eraNote": "NGE base, CU-style combat, classless",
       "status": "live",
-      "client": "Own 64-bit client (x64/ARM64, Vulkan, native Linux and macOS) + Evolve launcher",
+      "client": "Own 64-bit NGE client (SWG-Source line; Vulkan, Windows/Linux/macOS) + Evolve launcher",
       "source": "partial",
       "launched": "2023",
-      "summary": "Classless: 20+ CU-inspired skill trees inside the NGE expertise system, Jedi unlock and FRS, level 90 content. Server moved to 64-bit. GitHub has src/dsrc/client repos forked from SWG-Titan, crediting SWG-Source.",
+      "summary": "NGE-based server with CU-inspired combat, like Restoration III: rebuilt CU-style health/action attributes and a classless system of 19 combat, 12 crafting and 5 social skill sets, spent with expertise. Jedi and FRS unlock, level 90 content, new planets (Mandalore, Tralus). GitHub has src/dsrc/client repos forked from SWG-Titan, crediting SWG-Source.",
       "links": {
         "site": "https://swgevolve.com/",
         "wiki": "https://swgevolve.com/wiki",
@@ -2078,7 +2080,7 @@
         {
           "claim": "SWG-Source NGE + custom",
           "verdict": "corrected",
-          "note": "SWG-Source confirmed, but it ships its own 64-bit client and plays as a classless CU-inspired hybrid, not stock NGE."
+          "note": "NGE base and NGE-line client, but CU-inspired combat (\"reminiscent of pre-cu/cu\") in a classless system, like Restoration III."
         }
       ],
       "highlights": [
@@ -2126,8 +2128,8 @@
         },
         "combat": {
           "v": "custom",
-          "note": "CU-inspired combat, rebuilt attributes, new abilities, level 90",
-          "src": "https://swgevolve.com/"
+          "note": "CU-inspired combat on the NGE base; rebuilt CU-style health/action attributes",
+          "src": "https://swgevolve.com/wiki/attributes/"
         },
         "jedi": {
           "v": "custom",
@@ -2330,6 +2332,7 @@
       "name": "SWG Secura (BMC Studios)",
       "backend": "nge-source",
       "era": "hybrid",
+      "eraNote": "NGE base, Pre-CU skill system",
       "status": "live",
       "client": "Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher",
       "source": "closed",

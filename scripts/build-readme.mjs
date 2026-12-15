@@ -25,7 +25,7 @@ for (const [backend, title] of groups) {
   out += `\n### ${title}\n\n| Server | Era | Client | Status | Source | Links |\n|---|---|---|---|---|---|\n`;
   for (const s of rows) {
     const links = Object.entries(s.links || {}).map(([k, u]) => `[${k}](${u})`).join(' · ');
-    out += `| **${cell(s.name)}** | ${label.era[s.era]} | ${cell(s.client)} | ${label.status[s.status]} | ${label.source[s.source]} | ${links} |\n`;
+    out += `| **${cell(s.name)}** | ${label.era[s.era]}${s.eraNote ? ': ' + cell(s.eraNote) : ''} | ${cell(s.client)} | ${label.status[s.status]} | ${label.source[s.source]} | ${links} |\n`;
   }
 }
 out += `\n### Clients\n\n| Client | Era | Build | Source | Used by |\n|---|---|---|---|---|\n`;

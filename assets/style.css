@@ -141,3 +141,4 @@ table.matrix { width: auto; font-size: 0.85rem; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .m-info { min-height: 1.5em; font-size: 0.92rem; }
 .highlights { margin: 0 0 10px; padding-left: 20px; }
+#servers .sub { display: block; color: var(--muted); font-size: 0.8rem; }
