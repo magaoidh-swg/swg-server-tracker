@@ -11,7 +11,7 @@ The [website](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) shows
 🕒 **planned**: Announced or in development, not live yet.  
 · **na**: Not part of the era this server recreates (or removed by the NGE), so not expected.  
 (blank) **unknown**: Not stated anywhere we could find.  
-(✅) in brackets: the server doesn't say; assumed from its base code (stock Core3, or SOE's final NGE code for SWG-Source servers).
+(✅) in brackets: the server doesn't say; assumed from its base code (stock Core3, the current MMOServer or Holocore code, or SOE's final NGE code for SWG-Source servers).
 
 Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 
@@ -19,28 +19,28 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **32 skill-box professions** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | · | · | · | · | ⭐ | · | · | · |
-| **Creature Handler pets** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | · | · | · | · | · | · | · | · |
-| **Player cities** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Mounts and vehicles** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Theme parks** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Original dungeons** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Death Watch Bunker** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Corellian Corvette** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Jedi village unlock** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | · | · | · | · | · | · | · | · |
-| **Force Ranking (FRS)** | ⭐ | (✅) | ✅ | ⭐ | (✅) | ⭐ | ⭐ | ⭐ | (✅) | (✅) | ❌ | (✅) | (✅) | (✅) | (✅) | (✅) | ✅ |  |  | 🕒 | · | ✅ | · | · | · | · | · |
-| **Pre-CU GCW** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |  |  | · | · | · | · | · | · | · | · |
+| **32 skill-box professions** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (◐) | (◐) | · | · | · | · | ⭐ | · | · | · |
+| **Creature Handler pets** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | · | · | · | · | · | · | · | · |
+| **Player cities** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Mounts and vehicles** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (◐) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Theme parks** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Original dungeons** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Death Watch Bunker** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Corellian Corvette** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (◐) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Jedi village unlock** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (❌) | (❌) | · | · | · | · | · | · | · | · |
+| **Force Ranking (FRS)** | ⭐ | (✅) | ✅ | ⭐ | (✅) | ⭐ | ⭐ | ⭐ | (✅) | (✅) | ❌ | (✅) | (✅) | (✅) | (✅) | (✅) | ✅ | (❌) | (❌) | 🕒 | · | ✅ | · | · | · | · | · |
+| **Pre-CU GCW** | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (◐) | (◐) | · | · | · | · | · | · | · | · |
 | **Space (JTL)** | 🕒 | ⭐ | (◐) | (◐) | (◐) | ⭐ | ⭐ | ✅ | (◐) | (◐) | ❌ | ❌ | 🕒 | 🕒 | 🕒 | 🕒 | ✅ | 🕒 | 🕒 | ✅ | ✅ | ✅ | ⭐ | ⭐ | (✅) | 🕒 | (✅) |
-| **Veteran rewards** |  |  |  |  |  |  |  |  |  |  | · |  |  |  |  |  |  |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
-| **Secrets of the Syren** | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | · | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) |  |  | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Veteran rewards** |  |  |  |  |  |  |  |  |  |  | · |  |  |  |  |  |  | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **Secrets of the Syren** | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | · | (◐) | (◐) | (◐) | (◐) | (◐) | (◐) | (❌) | (❌) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 
 ## Official content: CU (Apr–Nov 2005)
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Combat Upgrade** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ✅ | · |  | ⭐ | · | ⭐ | · | · | · | · | · |
-| **Kashyyyk (Rage of the Wookiees)** | ❌ | ⭐ | · | · | ⭐ | · | · | · | · | · | · | · | · | · | ⭐ | · | ✅ | · | ✅ | ⭐ | (✅) | ⭐ | ✅ | (✅) | (✅) | (✅) | (✅) |
-| **Mustafar (Trials of Obi-Wan)** | ❌ | · | · | · | ⭐ | · | ❌ | · | · | · | · | · | · | · | ⭐ | · | ✅ | · | ✅ | ⭐ | ✅ | (✅) | ✅ | (✅) | (✅) | (✅) | (✅) |
+| **Combat Upgrade** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ✅ | · | (✅) | ⭐ | · | ⭐ | · | · | · | · | · |
+| **Kashyyyk (Rage of the Wookiees)** | ❌ | ⭐ | · | · | ⭐ | · | · | · | · | · | · | · | · | · | ⭐ | · | ✅ | · | ◐ | ⭐ | (✅) | ⭐ | ✅ | (✅) | (✅) | (✅) | (✅) |
+| **Mustafar (Trials of Obi-Wan)** | ❌ | · | · | · | ⭐ | · | ❌ | · | · | · | · | · | · | · | ⭐ | · | ✅ | · | ◐ | ⭐ | ✅ | (✅) | ✅ | (✅) | (✅) | (✅) | (✅) |
 
 ## Official content: NGE (Nov 2005 to 2011)
 

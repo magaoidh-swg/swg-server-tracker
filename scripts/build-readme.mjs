@@ -76,7 +76,7 @@ if (process.argv.includes('--check')) {
 const feat = JSON.parse(readFileSync('data/features.json', 'utf8'));
 const mk = { stock: '✅', custom: '⭐', partial: '◐', no: '❌', planned: '🕒', na: '·' };
 let m = `# Feature matrix\n\nWhat each server has of the official game (Pre-CU, CU and NGE content), and what it has changed or added.\nGenerated from \`data/servers.json\` and \`data/features.json\` (checked ${data.updated}).\nThe [website](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) shows the notes and sources for every cell.\n\n`;
-m += Object.entries(feat.values).map(([v, t]) => `${mk[v] || '(blank)'} **${v}**: ${t}`).join('  \n') + '  \n(✅) in brackets: the server doesn\'t say; assumed from its base code (stock Core3, or SOE\'s final NGE code for SWG-Source servers).\n';
+m += Object.entries(feat.values).map(([v, t]) => `${mk[v] || '(blank)'} **${v}**: ${t}`).join('  \n') + '  \n(✅) in brackets: the server doesn\'t say; assumed from its base code (stock Core3, the current MMOServer or Holocore code, or SOE\'s final NGE code for SWG-Source servers).\n';
 const fams = ['core3', 'mmoserver', 'holocore', 'nge-source', 'unknown'];
 const order = fams.flatMap(f => data.servers.filter(s => s.backend === f));
 m += '\nServers are grouped by backend: ' + fams.filter(f => data.servers.some(s => s.backend === f)).map(f => label.backend[f]).join(', ') + '.\n';

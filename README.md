@@ -183,7 +183,8 @@ content the server made itself, changes to core systems, rules, and client tech.
 
 Each cell is **stock**, **custom**, **partial**, **missing**, **planned** or **not this era**, with
 a short note and a link to where the server says so. Where a server says nothing, the matrix shows
-what its base code has (stock SWGEmu Core3, or SOE's final NGE code for SWG-Source servers),
+what its base code has (stock SWGEmu Core3, the current MMOServer or Holocore code, or SOE's
+final NGE code for SWG-Source servers),
 marked as an assumption. A plain version is in [MATRIX.md](MATRIX.md). Feature definitions live in
 [`data/features.json`](data/features.json).
 

@@ -20,7 +20,9 @@
           "introduced": "Launch, Jun 2003",
           "desc": "The original 32 professions with skill boxes and mix-and-match templates.",
           "base": {
-            "core3": "stock"
+            "core3": "stock",
+            "mmoserver": "partial",
+            "holocore": "partial"
           },
           "ngeRemoved": true
         },
@@ -31,7 +33,9 @@
           "introduced": "Launch; Publish 2, Sep 2003",
           "desc": "Taming and training creature pets, and Bio-Engineer pet cloning.",
           "base": {
-            "core3": "stock"
+            "core3": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           },
           "ngeRemoved": true
         },
@@ -43,7 +47,9 @@
           "desc": "Player-built cities with mayors and city specialisations.",
           "base": {
             "core3": "stock",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           }
         },
         {
@@ -54,7 +60,9 @@
           "desc": "Creature mounts and speeders/swoops.",
           "base": {
             "core3": "stock",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "partial",
+            "holocore": "partial"
           }
         },
         {
@@ -65,7 +73,9 @@
           "desc": "Jabba's, Imperial, Rebel and Nym's theme parks.",
           "base": {
             "core3": "stock",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           }
         },
         {
@@ -76,7 +86,9 @@
           "desc": "The Warren, the Nightsister cave and the Geonosian lab.",
           "base": {
             "core3": "stock",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "partial"
           }
         },
         {
@@ -87,7 +99,9 @@
           "desc": "Endor dungeon with Mandalorian armour crafting.",
           "base": {
             "core3": "stock",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "partial"
           }
         },
         {
@@ -98,7 +112,9 @@
           "desc": "Instanced starship dungeon with faction missions.",
           "base": {
             "core3": "stock",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "partial"
           }
         },
         {
@@ -108,7 +124,9 @@
           "introduced": "Publish 9 and 10, 2004",
           "desc": "Force-sensitive village of Aurilia phases, then Padawan and Knight trials.",
           "base": {
-            "core3": "stock"
+            "core3": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           },
           "ngeRemoved": true
         },
@@ -119,7 +137,9 @@
           "era": "pre-cu",
           "introduced": "Publish 9, Jun 2004",
           "base": {
-            "core3": "stock"
+            "core3": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           },
           "ngeRemoved": true
         },
@@ -130,7 +150,9 @@
           "introduced": "Launch; Imperial Crackdown, Publish 6",
           "desc": "Faction points, player bases and base busting, contraband scans.",
           "base": {
-            "core3": "stock"
+            "core3": "stock",
+            "mmoserver": "partial",
+            "holocore": "partial"
           },
           "ngeRemoved": true
         },
@@ -142,7 +164,9 @@
           "introduced": "Expansion, Oct 2004",
           "base": {
             "core3": "partial",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           }
         },
         {
@@ -152,7 +176,9 @@
           "introduced": "Publish 13, Feb 2005",
           "desc": "Rewards for account age.",
           "base": {
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           }
         },
         {
@@ -163,7 +189,9 @@
           "desc": "Story questline (chapter 4 came in the CU era).",
           "base": {
             "core3": "partial",
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "mmoserver": "no",
+            "holocore": "no"
           }
         }
       ]
@@ -178,7 +206,10 @@
           "era": "cu",
           "introduced": "Publish 15, Apr 2005",
           "desc": "CU combat: reworked HAM, armour, weapons and specials.",
-          "ngeRemoved": true
+          "ngeRemoved": true,
+          "base": {
+            "holocore": "stock"
+          }
         },
         {
           "id": "kashyyyk",
@@ -187,7 +218,8 @@
           "era": "cu",
           "introduced": "Expansion, May 2005",
           "base": {
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "holocore": "partial"
           }
         },
         {
@@ -197,7 +229,8 @@
           "era": "cu",
           "introduced": "Expansion, Nov 2005",
           "base": {
-            "nge-source": "stock"
+            "nge-source": "stock",
+            "holocore": "partial"
           }
         }
       ]
@@ -490,6 +523,16 @@
       "name": "SOE's final NGE code (SWG-Source)",
       "ref": "swg-source dsrc",
       "note": "Assumed from SOE's final NGE server code that SWG-Source servers start from; not confirmed for this server."
+    },
+    "mmoserver": {
+      "name": "the SWG:ANH MMOServer code",
+      "ref": "master 0049059, 2026-12-13",
+      "note": "Assumed from what the SWG:ANH MMOServer code implements (master 0049059, 2026-12-13); not confirmed for this server."
+    },
+    "holocore": {
+      "name": "ProjectSWG's Holocore code",
+      "ref": "master 92448f1, 2026-10-19",
+      "note": "Assumed from what ProjectSWG's Holocore code implements (master 92448f1, 2026-10-19); not confirmed for this server."
     }
   }
 }

@@ -2149,14 +2149,14 @@
           "src": "https://projectswg.com/features/"
         },
         "kashyyyk": {
-          "v": "stock",
-          "note": "Rage of the Wookiees listed as included expansion",
-          "src": "https://projectswg.com/"
+          "v": "partial",
+          "note": "projectswg.com lists Rage of the Wookiees as included. Holocore master (Oct 2026) has the Kashyyyk zones, spawns and teleports; the RotW quests are data only and the dungeons are not scripted.",
+          "src": "https://github.com/ProjectSWGCore/Holocore"
         },
         "mustafar": {
-          "v": "stock",
-          "note": "Trials of Obi-Wan listed as included expansion",
-          "src": "https://projectswg.com/"
+          "v": "partial",
+          "note": "projectswg.com lists Trials of Obi-Wan as included. Holocore master (Oct 2026) has the planet, spawns, one hunt quest and a droid army invasion; the instances are not scripted.",
+          "src": "https://github.com/ProjectSWGCore/Holocore"
         },
         "combat": {
           "v": "stock",
