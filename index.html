@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SWG Server Tracker</title>
 <meta name="description" content="A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.">
-<link rel="stylesheet" href="assets/style.css?v=21">
+<link rel="stylesheet" href="assets/style.css?v=22">
 </head>
 <body>
 <header class="wrap">
@@ -59,7 +59,8 @@
 
   <section aria-labelledby="matrix-h">
     <h2 id="matrix-h">Feature matrix</h2>
-    <p>What each server has changed or added compared to the original game of its era. Features run down the side, servers across the top, grouped by backend. The matrix follows the filters above. Select a cell for the detail and its source.</p>
+    <p>What each server has of the official game, and what it has changed or added. The <strong>Official content</strong> rows list what SOE shipped in each era (Pre-CU, CU and NGE): a server is only expected to have the content of the era it recreates, so later content shows as <em>not this era</em> unless the server added it. The other groups cover content the server made itself and changes to core systems. Features run down the side, servers across the top, grouped by backend. The matrix follows the filters above. Select a cell for the detail and its source.</p>
+    <p>Where a server says nothing, a <strong>faded</strong> mark shows what its base code has: stock SWGEmu Core3 for Core3 servers, SOE's final NGE code for SWG-Source servers. These are assumptions, not checks; a server may have changed them. Solid marks are what the server itself states.</p>
     <div class="filters">
       <select id="m-group" aria-label="Feature group"><option value="">All feature groups</option></select>
     </div>
@@ -109,6 +110,7 @@
 </footer>
 
 <script src="assets/money.js?v=20"></script>
-<script src="assets/app.js?v=22"></script>
+<script src="assets/matrix.js?v=1"></script>
+<script src="assets/app.js?v=23"></script>
 </body>
 </html>

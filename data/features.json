@@ -1,60 +1,495 @@
 {
   "values": {
-    "stock": "Present as in the original game for that era.",
-    "custom": "Present, but modified, extended, or newly made by the server.",
-    "no": "Not present (removed, or not part of this server).",
+    "stock": "Present as in the original game.",
+    "custom": "Present, but modified, rebuilt or newly made by the server.",
+    "partial": "Partly present: some of it works, some is missing.",
+    "no": "Not present.",
     "planned": "Announced or in development, not live yet.",
+    "na": "Not part of the era this server recreates (or removed by the NGE), so not expected.",
     "unknown": "Not stated anywhere we could find."
   },
   "groups": [
     {
-      "id": "content",
-      "name": "World and content",
+      "id": "official-precu",
+      "name": "Official content: Pre-CU (2003 to Publish 14.1)",
       "features": [
-        { "id": "jtl", "name": "Space (JTL)", "desc": "Jump to Lightspeed space flight and combat." },
-        { "id": "atmo-flight", "name": "Atmospheric flight", "desc": "Flying ships over planets (never in retail)." },
-        { "id": "kashyyyk", "name": "Kashyyyk", "desc": "Rage of the Wookiees planet and dungeons." },
-        { "id": "mustafar", "name": "Mustafar", "desc": "Trials of Obi-Wan planet and instances." },
-        { "id": "new-planets", "name": "New planets / zones", "desc": "Planets or zones never in retail at this era (e.g. Hoth, Bespin, Nal Hutta)." },
-        { "id": "dungeons", "name": "New dungeons / bosses", "desc": "New or reworked instances, heroics, world bosses." },
-        { "id": "quests", "name": "New quests / story", "desc": "New questlines, storylines or themeparks." },
-        { "id": "events", "name": "Live events", "desc": "Staff-run or scripted world events." }
+        {
+          "id": "precu-professions",
+          "name": "32 skill-box professions",
+          "era": "pre-cu",
+          "introduced": "Launch, Jun 2003",
+          "desc": "The original 32 professions with skill boxes and mix-and-match templates.",
+          "base": {
+            "core3": "stock"
+          },
+          "ngeRemoved": true
+        },
+        {
+          "id": "creature-handler",
+          "name": "Creature Handler pets",
+          "era": "pre-cu",
+          "introduced": "Launch; Publish 2, Sep 2003",
+          "desc": "Taming and training creature pets, and Bio-Engineer pet cloning.",
+          "base": {
+            "core3": "stock"
+          },
+          "ngeRemoved": true
+        },
+        {
+          "id": "player-cities",
+          "name": "Player cities",
+          "era": "pre-cu",
+          "introduced": "Publish 4, Nov 2003",
+          "desc": "Player-built cities with mayors and city specialisations.",
+          "base": {
+            "core3": "stock",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "mounts-vehicles",
+          "name": "Mounts and vehicles",
+          "era": "pre-cu",
+          "introduced": "Publish 4 and 5, Nov–Dec 2003",
+          "desc": "Creature mounts and speeders/swoops.",
+          "base": {
+            "core3": "stock",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "themeparks",
+          "name": "Theme parks",
+          "era": "pre-cu",
+          "introduced": "Launch; Nym in Publish 3",
+          "desc": "Jabba's, Imperial, Rebel and Nym's theme parks.",
+          "base": {
+            "core3": "stock",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "precu-dungeons",
+          "name": "Original dungeons",
+          "era": "pre-cu",
+          "introduced": "Publish 1–6, 2003–2004",
+          "desc": "The Warren, the Nightsister cave and the Geonosian lab.",
+          "base": {
+            "core3": "stock",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "dwb",
+          "name": "Death Watch Bunker",
+          "era": "pre-cu",
+          "introduced": "By May 2004",
+          "desc": "Endor dungeon with Mandalorian armour crafting.",
+          "base": {
+            "core3": "stock",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "corvette",
+          "name": "Corellian Corvette",
+          "era": "pre-cu",
+          "introduced": "Apr 2004",
+          "desc": "Instanced starship dungeon with faction missions.",
+          "base": {
+            "core3": "stock",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "jedi-village",
+          "name": "Jedi village unlock",
+          "era": "pre-cu",
+          "introduced": "Publish 9 and 10, 2004",
+          "desc": "Force-sensitive village of Aurilia phases, then Padawan and Knight trials.",
+          "base": {
+            "core3": "stock"
+          },
+          "ngeRemoved": true
+        },
+        {
+          "id": "frs",
+          "name": "Force Ranking (FRS)",
+          "desc": "Enclaves and the Force Ranking System for Jedi. Switched off at the CU.",
+          "era": "pre-cu",
+          "introduced": "Publish 9, Jun 2004",
+          "base": {
+            "core3": "stock"
+          },
+          "ngeRemoved": true
+        },
+        {
+          "id": "precu-gcw",
+          "name": "Pre-CU GCW",
+          "era": "pre-cu",
+          "introduced": "Launch; Imperial Crackdown, Publish 6",
+          "desc": "Faction points, player bases and base busting, contraband scans.",
+          "base": {
+            "core3": "stock"
+          },
+          "ngeRemoved": true
+        },
+        {
+          "id": "jtl",
+          "name": "Space (JTL)",
+          "desc": "Jump to Lightspeed: space flight and combat, pilots, shipwrights. Stock Core3 has space but only 3 of 9 pilot squadrons.",
+          "era": "pre-cu",
+          "introduced": "Expansion, Oct 2004",
+          "base": {
+            "core3": "partial",
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "vet-rewards",
+          "name": "Veteran rewards",
+          "era": "pre-cu",
+          "introduced": "Publish 13, Feb 2005",
+          "desc": "Rewards for account age.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "syren",
+          "name": "Secrets of the Syren",
+          "era": "pre-cu",
+          "introduced": "Publish 14, Mar 2005",
+          "desc": "Story questline (chapter 4 came in the CU era).",
+          "base": {
+            "core3": "partial",
+            "nge-source": "stock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "official-cu",
+      "name": "Official content: CU (Apr–Nov 2005)",
+      "features": [
+        {
+          "id": "cu-combat",
+          "name": "Combat Upgrade",
+          "era": "cu",
+          "introduced": "Publish 15, Apr 2005",
+          "desc": "CU combat: reworked HAM, armour, weapons and specials.",
+          "ngeRemoved": true
+        },
+        {
+          "id": "kashyyyk",
+          "name": "Kashyyyk (Rage of the Wookiees)",
+          "desc": "Rage of the Wookiees: Kashyyyk zones and dungeons. Not in stock Core3.",
+          "era": "cu",
+          "introduced": "Expansion, May 2005",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "mustafar",
+          "name": "Mustafar (Trials of Obi-Wan)",
+          "desc": "Trials of Obi-Wan: Mustafar and its instances. Not in stock Core3.",
+          "era": "cu",
+          "introduced": "Expansion, Nov 2005",
+          "base": {
+            "nge-source": "stock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "official-nge",
+      "name": "Official content: NGE (Nov 2005 to 2011)",
+      "features": [
+        {
+          "id": "nge-professions",
+          "name": "9 professions, levels 1–90",
+          "era": "nge",
+          "introduced": "Publish 25, Nov 2005",
+          "desc": "The NGE profession set and level roadmaps.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "expertise",
+          "name": "Expertise",
+          "era": "nge",
+          "introduced": "Chapters 2–5, 2006–2007",
+          "desc": "Expertise trees on top of the roadmap.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "restuss",
+          "name": "Restuss PvP zone",
+          "era": "nge",
+          "introduced": "Chapter 1.1, Jun 2006",
+          "desc": "The contested city on Rori.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "nge-gcw",
+          "name": "NGE GCW",
+          "era": "nge",
+          "introduced": "Chapters 2–3; GU15, Jan 2010",
+          "desc": "Faction ranks, static bases and ground city invasions.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "nge-stories",
+          "name": "Chapter storylines",
+          "era": "nge",
+          "introduced": "Chapters 1–10, 2006–2008",
+          "desc": "Corellian Captives, Smugglers and Scoundrels, Nova Orion, the Meatlump King.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "beast-master",
+          "name": "Beast Master",
+          "era": "nge",
+          "introduced": "Chapter 6, May 2007",
+          "desc": "NGE creature pets with incubation and abilities.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "storyteller",
+          "name": "Storyteller and Chronicles",
+          "era": "nge",
+          "introduced": "Chapter 6; GU13, 2007–2009",
+          "desc": "Player-made scenes and player-written quests.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "collections",
+          "name": "Collections",
+          "era": "nge",
+          "introduced": "Chapter 7, Nov 2007",
+          "desc": "Collection books and rewards.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "heroics",
+          "name": "Heroics",
+          "era": "nge",
+          "introduced": "Chapters 7–9, 2007–2008",
+          "desc": "Tusken Army, Axkva Min, IG-88, Star Destroyer and Exar Kun.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "echo-base",
+          "name": "Echo Base (Hoth)",
+          "era": "nge",
+          "introduced": "Chapter 11, Nov 2008",
+          "desc": "The Battle of Echo Base heroic on Hoth.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "nge-late",
+          "name": "Late NGE zones",
+          "era": "nge",
+          "introduced": "GU14–19, 2009–2010",
+          "desc": "Death Troopers, Stronghold of the Lok Revenants, Witches of Dathomir.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "nge-battlefields",
+          "name": "Battlefields",
+          "era": "nge",
+          "introduced": "GU10, Jun 2009",
+          "desc": "Massassi Isle, Jungle Warfare, Bunker Assault.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "space-gcw",
+          "name": "Space GCW",
+          "era": "nge",
+          "introduced": "GU20, Aug 2011",
+          "desc": "Faction battles in space.",
+          "base": {
+            "nge-source": "stock"
+          }
+        },
+        {
+          "id": "atmo-flight",
+          "name": "Atmospheric flight",
+          "desc": "Flying ships over planets. Retail added it two months before shutdown; the code is in the NGE data but the client side is not in the public client code, so it is not assumed.",
+          "era": "nge",
+          "introduced": "GU21, Sep 2011"
+        },
+        {
+          "id": "tcg",
+          "name": "TCG items",
+          "era": "nge",
+          "introduced": "From Aug 2008",
+          "desc": "Rewards from the Star Wars Galaxies trading card game.",
+          "base": {
+            "nge-source": "stock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "name": "Additional content (made by the server)",
+      "features": [
+        {
+          "id": "new-planets",
+          "name": "New planets / zones",
+          "desc": "Planets or zones never in retail at this era (e.g. Hoth, Bespin, Nal Hutta)."
+        },
+        {
+          "id": "dungeons",
+          "name": "New dungeons / bosses",
+          "desc": "New or reworked instances, heroics, world bosses."
+        },
+        {
+          "id": "quests",
+          "name": "New quests / story",
+          "desc": "New questlines, storylines or themeparks."
+        },
+        {
+          "id": "events",
+          "name": "Live events",
+          "desc": "Staff-run or scripted world events."
+        }
       ]
     },
     {
       "id": "systems",
-      "name": "Systems",
+      "name": "Changes to core systems",
       "features": [
-        { "id": "professions", "name": "Professions", "desc": "Changes to the profession set: new professions, reworks, or a classless system." },
-        { "id": "combat", "name": "Combat", "desc": "Combat system changes beyond the era's original (e.g. CU-style combat on NGE)." },
-        { "id": "jedi", "name": "Jedi unlock", "desc": "How Jedi is unlocked and progressed." },
-        { "id": "frs", "name": "Force Ranking (FRS)", "desc": "Enclave / Force Ranking System." },
-        { "id": "gcw-pvp", "name": "GCW / PvP", "desc": "Galactic Civil War, factions, battlefields, PvP rules." },
-        { "id": "species", "name": "Playable species", "desc": "New playable species beyond retail (e.g. Chiss)." },
-        { "id": "crafting", "name": "Crafting / resources", "desc": "Crafting, resources or economy changes." },
-        { "id": "housing", "name": "Housing / cities", "desc": "Player housing, decoration, city changes." },
-        { "id": "creatures", "name": "Pets / mounts / vehicles", "desc": "Creature handler, beast master, mounts, vehicles, familiars." }
+        {
+          "id": "professions",
+          "name": "Professions",
+          "desc": "Changes to the profession set: new professions, reworks, or a classless system."
+        },
+        {
+          "id": "combat",
+          "name": "Combat",
+          "desc": "Combat system changes beyond the era's original (e.g. CU-style combat on NGE)."
+        },
+        {
+          "id": "jedi",
+          "name": "Jedi unlock",
+          "desc": "How Jedi is unlocked and progressed."
+        },
+        {
+          "id": "gcw-pvp",
+          "name": "GCW / PvP",
+          "desc": "Galactic Civil War, factions, battlefields, PvP rules."
+        },
+        {
+          "id": "species",
+          "name": "Playable species",
+          "desc": "New playable species beyond retail (e.g. Chiss)."
+        },
+        {
+          "id": "crafting",
+          "name": "Crafting / resources",
+          "desc": "Crafting, resources or economy changes."
+        },
+        {
+          "id": "housing",
+          "name": "Housing / cities",
+          "desc": "Player housing, decoration, city changes."
+        },
+        {
+          "id": "creatures",
+          "name": "Pets / mounts / vehicles",
+          "desc": "Creature handler, beast master, mounts, vehicles, familiars."
+        }
       ]
     },
     {
       "id": "rules",
       "name": "Rules and quality of life",
       "features": [
-        { "id": "xp-rate", "name": "XP rate", "desc": "Boosted or standard XP. Note the multiplier if stated." },
-        { "id": "qol", "name": "QoL changes", "desc": "Convenience changes (travel, inventory, UI helpers, etc.)." },
-        { "id": "monetisation", "name": "Donations / shop", "desc": "Donations, subscriptions or a cash shop, and what they give." }
+        {
+          "id": "xp-rate",
+          "name": "XP rate",
+          "desc": "Boosted or standard XP. Note the multiplier if stated."
+        },
+        {
+          "id": "qol",
+          "name": "QoL changes",
+          "desc": "Convenience changes (travel, inventory, UI helpers, etc.)."
+        },
+        {
+          "id": "monetisation",
+          "name": "Donations / shop",
+          "desc": "Donations, subscriptions or a cash shop, and what they give."
+        }
       ]
     },
     {
       "id": "client",
       "name": "Client and tech",
       "features": [
-        { "id": "client-64", "name": "64-bit client", "desc": "Ships or supports a 64-bit client." },
-        { "id": "renderer", "name": "Modern renderer", "desc": "DX12, Vulkan or other renderer beyond the original D3D9." },
-        { "id": "ui-scale", "name": "UI scaling", "desc": "Interface scaling for high resolutions." },
-        { "id": "mac-linux", "name": "Mac / Linux", "desc": "Native or supported play on macOS or Linux." },
-        { "id": "own-install", "name": "Needs own SWG install", "desc": "stock = you must bring a retail install; no = launcher downloads everything." }
+        {
+          "id": "client-64",
+          "name": "64-bit client",
+          "desc": "Ships or supports a 64-bit client."
+        },
+        {
+          "id": "renderer",
+          "name": "Modern renderer",
+          "desc": "DX12, Vulkan or other renderer beyond the original D3D9."
+        },
+        {
+          "id": "ui-scale",
+          "name": "UI scaling",
+          "desc": "Interface scaling for high resolutions."
+        },
+        {
+          "id": "mac-linux",
+          "name": "Mac / Linux",
+          "desc": "Native or supported play on macOS or Linux."
+        },
+        {
+          "id": "own-install",
+          "name": "Needs own SWG install",
+          "desc": "stock = you must bring a retail install; no = launcher downloads everything."
+        }
       ]
     }
-  ]
+  ],
+  "baselines": {
+    "core3": {
+      "name": "stock SWGEmu Core3",
+      "ref": "upstream/unstable 403893d, Oct 2026",
+      "note": "Assumed from what stock Core3 implements; not confirmed for this server."
+    },
+    "nge-source": {
+      "name": "SOE's final NGE code (SWG-Source)",
+      "ref": "swg-source dsrc",
+      "note": "Assumed from SOE's final NGE server code that SWG-Source servers start from; not confirmed for this server."
+    }
+  }
 }

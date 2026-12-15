@@ -173,12 +173,18 @@ _Generated from `data/servers.json` (checked 2026-12-15)._
 
 ## Feature matrix
 
-Beyond the basics, each server changes the game in its own way. The
-[feature matrix](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) compares 25 features
-across every server: space and atmospheric flight, new planets, dungeons, professions, combat,
-Jedi, GCW, species, crafting, XP rate, client tech and more. Each cell is **stock**, **custom**,
-**no** or **planned**, with a short note and a link to where the server says so. A plain version
-is in [MATRIX.md](MATRIX.md). Feature definitions live in
+The [feature matrix](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) compares 52
+features across every server. It starts with **official content**: what SOE shipped in each era,
+from the 32 Pre-CU professions, the Jedi village and Jump to Lightspeed, through the CU expansions
+(Kashyyyk, Mustafar), to the NGE chapters and game updates (Beast Master, Collections, heroics,
+battlefields, space GCW, atmospheric flight). A server is only expected to have the content of the
+era it recreates; later content shows as *not this era* unless the server added it. Then come
+content the server made itself, changes to core systems, rules, and client tech.
+
+Each cell is **stock**, **custom**, **partial**, **missing**, **planned** or **not this era**, with
+a short note and a link to where the server says so. Where a server says nothing, the matrix shows
+what its base code has (stock SWGEmu Core3, or SOE's final NGE code for SWG-Source servers),
+marked as an assumption. A plain version is in [MATRIX.md](MATRIX.md). Feature definitions live in
 [`data/features.json`](data/features.json).
 
 ## How we check

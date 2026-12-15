@@ -1277,6 +1277,18 @@
           "v": "custom",
           "note": "All starports connected; no veteran rewards or anti-decay kits",
           "src": "https://www.swglostera.com/faq.php"
+        },
+        "jedi-village": {
+          "v": "na",
+          "note": "Added after Publish 9, the era Lost Era recreates."
+        },
+        "vet-rewards": {
+          "v": "na",
+          "note": "Added after Publish 9, the era Lost Era recreates."
+        },
+        "syren": {
+          "v": "na",
+          "note": "Added after Publish 9, the era Lost Era recreates."
         }
       },
       "claims": [
@@ -2072,6 +2084,10 @@
           "v": "no",
           "note": "Stock D3D9 renderers",
           "src": "https://cuemu.com/"
+        },
+        "cu-combat": {
+          "v": "stock",
+          "note": "Recreates CU as it was live (Publish 23)."
         }
       },
       "inspected": {
@@ -2331,6 +2347,10 @@
           "v": "no",
           "note": "Launcher downloads 14.5 GB of its own archives",
           "src": "https://swgr.org/play/"
+        },
+        "cu-combat": {
+          "v": "custom",
+          "note": "CU-like combat rebuilt on the NGE base."
         }
       },
       "inspected": {
@@ -2657,6 +2677,10 @@
           "v": "no",
           "note": "Launcher downloads the full game (~3.6 GB)",
           "src": "https://swgevolve.com/play/"
+        },
+        "cu-combat": {
+          "v": "custom",
+          "note": "CU-style health/action attributes rebuilt on the NGE base."
         }
       },
       "inspected": {
@@ -2987,6 +3011,14 @@
           "v": "no",
           "note": "Launcher downloads the full game",
           "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "precu-professions": {
+          "v": "custom",
+          "note": "Pre-CU skill boxes (150 skill points, no expertise) on the NGE base."
+        },
+        "expertise": {
+          "v": "no",
+          "note": "Replaced by the Pre-CU skill system."
         }
       },
       "inspected": {

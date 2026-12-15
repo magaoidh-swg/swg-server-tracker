@@ -117,14 +117,15 @@
   }
 
   // Feature matrix: one row per server (same filters as the table), one column per feature.
-  const mark = { stock: '✓', custom: '★', no: '–', planned: '…', unknown: '' };
-  const vLabel = { stock: 'Stock', custom: 'Custom', no: 'No', planned: 'Planned', unknown: 'Unknown' };
+  const mark = { stock: '✓', custom: '★', partial: '◐', no: '✕', planned: '…', na: '·', unknown: '' };
+  const vLabel = { stock: 'Stock', custom: 'Custom', partial: 'Partial', no: 'Missing', planned: 'Planned', na: 'Not this era', unknown: 'Unknown' };
   const groupSel = document.getElementById('m-group');
   for (const g of feat.groups) groupSel.append(el('option', { value: g.id }, g.name));
   groupSel.addEventListener('change', () => render());
   const mlegend = document.getElementById('m-legend');
   for (const [v, text] of Object.entries(feat.values))
-    mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-' + v }, mark[v] || '·'), ' ' + vLabel[v], el('span', { class: 'sr' }, ': ' + text)));
+    mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-' + v }, mark[v] || ' '), ' ' + vLabel[v], el('span', { class: 'sr' }, ': ' + text)));
+  mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-stock base' }, mark.stock), " Faded: assumed from the server's base code"));
   const info = document.getElementById('m-info');
 
   // Features down the side (grouped), servers across the top (grouped by backend family).
@@ -158,16 +159,17 @@
       body.append(el('tr', { class: 'grprow' }, el('th', { class: 'stick', scope: 'rowgroup' }, g.name),
         el('td', { colspan: String(cols.length) })));
       for (const f of g.features) {
-        const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row', title: f.desc }, f.name));
+        const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row', title: f.desc + (f.introduced ? ' (' + f.introduced + ')' : '') }, f.name));
         for (const s of cols) {
-          const c = (s.features || {})[f.id] || { v: 'unknown' };
-          const td = el('td', { class: 'cell' + gs(s), title: s.name + ' · ' + vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v }, mark[c.v]));
+          const c = resolveCell(s, f, feat);
+          const td = el('td', { class: 'cell' + gs(s), title: s.name + ' · ' + vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v + (c.base ? ' base' : '') }, mark[c.v]));
           if (c.v !== 'unknown') {
             td.tabIndex = 0;
             const show = () => {
-              const kids = [el('strong', {}, s.name + ' · ' + f.name + ': '), vLabel[c.v]];
+              const kids = [el('strong', {}, s.name + ' · ' + f.name + ': '), vLabel[c.v] + (c.base ? ' (assumed)' : '')];
               if (c.note) kids.push(' — ' + c.note);
               if (c.src) kids.push(' ', el('a', { href: c.src, rel: 'noopener' }, 'source'));
+              if (f.introduced) kids.push(el('span', { class: 'sub-inline' }, ' · Official since ' + f.introduced));
               info.replaceChildren(...kids);
             };
             td.addEventListener('click', show);
