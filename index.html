@@ -36,9 +36,22 @@
     <p class="hint">Select a row for details, links, and which claims we checked.</p>
   </section>
 
+  <section aria-labelledby="matrix-h">
+    <h2 id="matrix-h">Feature matrix</h2>
+    <p>What each server has changed or added compared to the original game of its era. The matrix follows the filters above. Select a cell for the detail and its source.</p>
+    <div class="filters">
+      <select id="m-group" aria-label="Feature group"><option value="">All feature groups</option></select>
+    </div>
+    <p class="m-legend" id="m-legend"></p>
+    <div class="table-scroll matrix-scroll">
+      <table id="matrix" class="matrix"></table>
+    </div>
+    <p class="m-info" id="m-info" aria-live="polite">Select a cell to see what it means.</p>
+  </section>
+
   <section aria-labelledby="clients-h">
     <h2 id="clients-h">Clients</h2>
-    <p>The protocol splits the scene in two. Core3 servers speak the Pre-CU (or CU) protocol; NGE-source servers speak the NGE one. A client works with one family, not both.</p>
+    <p>The protocol splits the scene in two. Pre-CU and CU emulators (Core3, MMOServer, Holocore) speak the original protocol; NGE-source servers speak the NGE one. A client works with one family, not both.</p>
     <div id="clients" class="cards"></div>
   </section>
 

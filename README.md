@@ -66,11 +66,12 @@ verified.
 | **SWG Uprising** | Pre-CU | Pre-CU client + 64-bit Uprising launcher | Live | 🔴 Closed | [site](https://swguprising.com/) · [discord](https://discord.gg/MP4BMmtmtV) |
 | **Outer Rim** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](https://outerrim.gg/portal/) · [discord](https://discord.gg/naQPHuKVa8) |
 | **Bellum Gero** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](http://bellumgero.net/) · [discord](https://discord.gg/jSsR2hQZGw) |
-| **Empire in Flames** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](https://www.empireinflames.com/) |
+| **Empire in Flames** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](https://www.empireinflames.net/) |
 | **SWG: Rebirth** | Pre-CU | Pre-CU client; experimental 64-bit Vulkan client (D3D9 fallback) | Unknown | 🔴 Closed | [site](https://jkursg.com/swgslauncher/) |
-| **SWG Awakening** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](https://swgawakening.com/portal) · [discord](https://discord.gg/QxQSXwY) |
+| **SWG Lost Era** | Pre-CU | Not stated | In development | 🔴 Closed | [site](https://www.swglostera.com/) · [discord](https://discord.gg/2F5tuKgKgE) |
+| **SWG Awakening** | Pre-CU | Pre-CU client + launcher | Live | 🟢 Public | [site](https://swgawakening.com/portal) · [discord](https://discord.gg/QxQSXwY) · [source](https://github.com/SWG-Awakening/Awakening-Core3) |
 | **SWG Infinity** | Pre-CU | Pre-CU 14.1 client + launcher | Live | 🔴 Closed | [site](https://www.swginfinity.com/) |
-| **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | 🟢 Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/Bec9e73gEr) |
+| **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | 🟢 Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/wCcBs2PWRA) |
 | **SWG Sunfire** | Pre-CU | Pre-CU client | Beta | 🔴 Closed | [site](https://swgsunfire.com/) |
 
 ### SWG:ANH MMOServer based
@@ -83,7 +84,6 @@ verified.
 
 | Server | Era | Client | Status | Source | Links |
 |---|---|---|---|---|---|
-| **SWG Lost Era** | Pre-CU | Not stated | In development | 🔴 Closed | [site](https://www.swglostera.com/) · [discord](https://discord.gg/2F5tuKgKgE) |
 | **SWG New Beginnings (SWGNB)** | Pre-CU | 'Modernized client' + SWGNB installer | In development | 🟡 Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
 | **CUEmu** | CU | CU-era client + CUEmu launcher | Beta | 🔴 Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) |
 
@@ -103,8 +103,8 @@ verified.
 | **SWG Legends** | NGE | Legends launcher (NGE client); 64-bit client in internal testing | Live | 🔴 Closed | [site](https://swglegends.com/) · [wiki](https://swglegends.com/wiki) · [github](https://github.com/SWGLegends) · [discord](https://discord.gg/swg-legends) |
 | **SWG Secura (BMC Studios)** | Hybrid | Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher | Live | 🔴 Closed | [site](https://swgsecura.bmcstudios.org/) · [wiki](https://swgsecura-wiki.bmcstudios.org/) · [discord](https://discord.com/invite/VmdjBWQTNE) |
 | **SWG Plus (formerly Havelon)** | NGE | Not verified | Unknown | 🔴 Closed | [site](https://swgplus.eu/) · [discord](https://discord.gg/nD57Y3Kk4t) |
-| **SWG Remastered** | NGE | Remastered launcher (Windows 10/11 64-bit) | Live | 🔴 Closed | [site](https://swgremastered.com/) |
-| **SWG Old Flurry** | NGE | SWG 2.0 64-bit DX12 client (beta) | Beta | 🟡 Partial | [github](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit) · [launcher](https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher) |
+| **SWG Remastered** | NGE | Remastered launcher (Windows 10/11 64-bit) | Live | 🔴 Closed | [site](https://swgremastered.com/) · [github](https://github.com/swgremastered) |
+| **SWG Old Flurry** | NGE | SWG 2.0 64-bit DX12 client (beta) | Beta | 🟡 Partial | [github](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit) · [launcher](https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher) · [assets](https://github.com/edgewoodnm/SWG-Old-Flurry-Assets) |
 
 ### Clients
 
@@ -119,6 +119,16 @@ verified.
 
 _Generated from `data/servers.json` (checked 2026-12-15)._
 <!-- tables:end -->
+
+## Feature matrix
+
+Beyond the basics, each server changes the game in its own way. The
+[feature matrix](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) compares 25 features
+across every server: space and atmospheric flight, new planets, dungeons, professions, combat,
+Jedi, GCW, species, crafting, XP rate, client tech and more. Each cell is **stock**, **custom**,
+**no** or **planned**, with a short note and a link to where the server says so. A plain version
+is in [MATRIX.md](MATRIX.md). Feature definitions live in
+[`data/features.json`](data/features.json).
 
 ## Our own work
 
@@ -138,9 +148,9 @@ group and publish what we can:
 All data lives in [`data/servers.json`](data/servers.json). The website reads it directly, and
 the tables above are generated from it.
 
-1. Edit `data/servers.json`. Link to a public source for anything you add (the server's own
+1. Edit `data/servers.json` (server facts and feature cells) or `data/features.json` (the feature list). Link to a public source for anything you add (the server's own
    site, a repo, or press coverage).
-2. Run `node scripts/build-readme.mjs` to refresh the README tables.
+2. Run `node scripts/build-readme.mjs` to refresh the README tables and MATRIX.md.
 3. Open a pull request, or open an issue if you'd rather we make the change.
 
 Only public facts go here: what a project says about itself, what its public repos show, and

@@ -56,7 +56,51 @@
           "verdict": "confirmed",
           "note": "Remaining devs moved to the NFS team in 2025; SWGEmu calls it passing the torch."
         }
-      ]
+      ],
+      "highlights": [
+        "Reference emulation of Publish 14.1 ground game (1.0 declared 2025)",
+        "JTL kept out of 1.0; space work continues in Core3 source",
+        "GCW Zone on Lok with PvP tokens and no cloning",
+        "FRS seasons that reset ranks to 0",
+        "Finalizer shuts down 2026-12-31; players pointed to New Foundations"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Not part of 1.0; space missions under development in Core3 unstable",
+          "src": "https://github.com/swgemu/Core3"
+        },
+        "kashyyyk": {
+          "v": "no",
+          "note": "Emulates Publish 14.1 only",
+          "src": "https://www.swgemu.com/forums/archive/index.php/t-228703.html"
+        },
+        "mustafar": {
+          "v": "no",
+          "note": "Emulates Publish 14.1 only",
+          "src": "https://www.swgemu.com/forums/archive/index.php/t-228703.html"
+        },
+        "jedi": {
+          "v": "stock",
+          "note": "Village of Aurilia Force Sensitive path and Jedi screenplays as in 14.1",
+          "src": "https://github.com/swgemu/Core3/tree/unstable/MMOCoreORB/bin/scripts/screenplays/village"
+        },
+        "frs": {
+          "v": "custom",
+          "note": "FRS seasons reset members to rank 0; FRS XP only from GCW PvP",
+          "src": "https://www.swgemu.com/forums/archive/index.php/t-244200.html"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "GCW Zone on Lok: no cloning, airstrikes, tradeable GCW PvP tokens",
+          "src": "https://www.swgemu.com/forums/archive/index.php/t-244200.html"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Original Pre-CU client files from a retail install required",
+          "src": "https://lutris.net/games/install/908/view"
+        }
+      }
     },
     {
       "id": "new-foundations",
@@ -67,7 +111,7 @@
       "client": "NFS's own upgraded Pre-CU 14.1 client (new assets and systems)",
       "source": "closed",
       "launched": "Closed Alpha 1: Oct 2026",
-      "summary": "Pre-CU beyond 14.1, powered by SWGEmu and hosted by SWGRealms. Adds JTL with all nine squadrons, Kashyyyk, Mustafar, a new tutorial hub and a Lok GCW zone. Rebuilding infrastructure after a security incident (Nov 2026).",
+      "summary": "Pre-CU beyond 14.1, powered by SWGEmu and hosted by SWGRealms. Adds JTL with all nine squadrons, Kashyyyk, a new tutorial hub and multi-passenger vehicles. Rebuilding infrastructure after a security incident (Nov 2026).",
       "links": {
         "site": "https://www.swgnfs.com/",
         "about": "https://swgnfs.com/about",
@@ -84,7 +128,77 @@
           "verdict": "confirmed",
           "note": "Per SWGEmu's April 2025 announcement; the NFS site itself doesn't say so."
         }
-      ]
+      ],
+      "highlights": [
+        "JTL with all nine squadrons, Kessel, Deep Space and space stations",
+        "Fully populated Kashyyyk including Kashyyyk space",
+        "Nova Orion Station new-player tutorial and shared hub",
+        "Weather systems with storms, lightning and exposure damage",
+        "Structure pack-up to datapad; multipassenger player-crafted vehicles",
+        "Upgraded 14.1 client extended with new assets and systems"
+      ],
+      "features": {
+        "jtl": {
+          "v": "custom",
+          "note": "Nine squadrons, Kessel and Deep Space, pilot tactical abilities, POB grouping",
+          "src": "https://swgnfs.com/updates"
+        },
+        "kashyyyk": {
+          "v": "custom",
+          "note": "All zones and Kashyyyk space active; questlines in progress",
+          "src": "https://swgnfs.com/updates"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Nova Orion Station tutorial and central hub",
+          "src": "https://swgnfs.com/updates"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Landing-permission quests; ground questlines branching into space",
+          "src": "https://swgnfs.com/updates"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Kessel Spawn Switch surge event after capital ship kills",
+          "src": "https://swgnfs.com/updates"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Full-suit armor bonuses; attack speed diminishing returns; tiered enemy AI",
+          "src": "https://swgnfs.com/updates"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Naval service linked to ground GCW allegiance",
+          "src": "https://swgnfs.com/updates"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Expanded playable species roster; redistributed attribute limits",
+          "src": "https://swgnfs.com/updates"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Customization and removal kits; player-crafted vehicles and kits; vendor modifiers",
+          "src": "https://swgnfs.com/updates"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Pack structures to datapad with contents; maintenance droids",
+          "src": "https://swgnfs.com/updates"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Multipassenger vehicles; herd formations; pet growth scaling",
+          "src": "https://swgnfs.com/updates"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Lost & Found item recovery, indoor NPC pathing, weather shelters",
+          "src": "https://swgnfs.com/updates"
+        }
+      }
     },
     {
       "id": "reckoning",
@@ -110,7 +224,61 @@
           "verdict": "corrected",
           "note": "Public Bitbucket repo, last commit 2025-03-23."
         }
-      ]
+      ],
+      "highlights": [
+        "Randomised per-character Jedi requirements with full Knight Trials",
+        "Pre-Publish 13 TEF PvP with custom city alignment",
+        "Post-Pre-CU housing, speeders, furniture and armors",
+        "Structure and vendor pack-up; 1M resource stacks",
+        "No database wipe since launch"
+      ],
+      "features": {
+        "jedi": {
+          "v": "custom",
+          "note": "Random per-character unlock requirements; full Knight Trials; visibility and bounties",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "frs": {
+          "v": "stock",
+          "note": "Voting rank advancement, FRS skill mods, titles and robes",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Pre-Publish 13 TEF system; aligned cities give PvP City TEF",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "New craftable items; 1M resource stacks; crafters rename items",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Post-Pre-CU houses, structure pack-up, more storage, 3-axis furniture rotation",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Post-Pre-CU speeders added",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Staff events most weekends; holiday events with double XP",
+          "src": "https://swgreckoning.com/about/"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Donations cover server costs; no rewards stated",
+          "src": "https://swgreckoning.com/donate/"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Needs An Empire Divided, Total Experience or Complete Online Adventures",
+          "src": "https://swgreckoning.com/connect/"
+        }
+      }
     },
     {
       "id": "genesis",
@@ -136,7 +304,50 @@
           "verdict": "unverified",
           "note": "ServerRepo last pushed 2025-05-16, tre repo 2025-10-30; site still live."
         }
-      ]
+      ],
+      "highlights": [
+        "Pre-Publish 9 Jedi with a custom unlock",
+        "Custom FRS and saber TEF",
+        "Janta cave and Geonosian Lab reworked as end-game dungeons",
+        "Criminal TEF: any PvP opens you to all PvP"
+      ],
+      "features": {
+        "jedi": {
+          "v": "custom",
+          "note": "Pre-revamp (pre-Publish 9) Jedi with a twist",
+          "src": "https://swggenesis.com/"
+        },
+        "frs": {
+          "v": "custom",
+          "note": "Custom FRS system",
+          "src": "https://swggenesis.com/"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Custom dungeons; original dungeons overhauled as end-game content",
+          "src": "https://swggenesis.com/"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Saber TEF; criminal TEF per Reddit roundup (search summary only)",
+          "src": "https://reddit.birdcat.cafe/r/swg/comments/1jb7yxf/swg_genesis_recent_updates_roundup"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "All armor types craftable to match composite (Reddit search summary)",
+          "src": "https://reddit.birdcat.cafe/r/swg/comments/1jb7yxf/swg_genesis_recent_updates_roundup"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Many QoL updates, e.g. vendor framework, rangeless guild invite",
+          "src": "https://github.com/SWGGenesis/ServerRepo"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Requires an An Empire Divided copy plus Genesis launcher",
+          "src": "https://swggenesis.com/play/"
+        }
+      }
     },
     {
       "id": "shadow-of-mandalore",
@@ -163,7 +374,102 @@
           "verdict": "confirmed",
           "note": "Not stated in the README; commit authors and codex/* PR branches indicate agent-driven development."
         }
-      ]
+      ],
+      "highlights": [
+        "Kashyyyk, Mustafar, Ord Mantell, Korriban, Dromund Kaas, Lothal, Coruscant added",
+        "Level-350 private dungeons, world bosses and an Endless Arena",
+        "Gray Jedi start with a teacher in Aurilia",
+        "Creature Handler and Smuggler overhauls; Criminal Empire businesses",
+        "Galactic Cold Cases, Personal Nemesis and other quest lines",
+        "Community bounty board and Hall of Fame"
+      ],
+      "features": {
+        "kashyyyk": {
+          "v": "custom",
+          "note": "Added Nov 2026 with shuttle landing and level 550 rare hunts",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "mustafar": {
+          "v": "custom",
+          "note": "Added Nov 2026 with shuttle landing and wildlife",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Ord Mantell, Korriban, Dromund Kaas, Lothal, Coruscant, Geonosis outpost",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Five level-350 private dungeons, five world bosses, Endless Arena",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Galactic Cold Cases, Kestrel distress call, legendary bounties",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Life Day, Bestine election, weekly Alderaan dispatch",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Creature Handler and Smuggler overhauls; Criminal Empire businesses",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Hostile NPCs double HAM; stronger Force powers; saber resist factions",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Gray Jedi start in Aurilia; saber forms and personal crystals",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "GCW campaign rewards, six new ranks, planetary control on more worlds",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "287 new schematics; Mandalorian crafting; 1,000-use powerups",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Battle droid faction pets; faster Arakyd and seeker droids",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "Experience-type caps removed; no multiplier stated",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "500-item backpacks, 1,000-item inventory, portable activity journal",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Donations and a merch shop via PayPal; no in-game rewards stated",
+          "src": "https://shadowofmandalore.com/shop.php"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "64-bit display options added Dec 2026",
+          "src": "https://vlusbountyhunters.github.io/updates.html"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Requires ownership of the original game; SOM launcher updates files",
+          "src": "https://shadowofmandalore.com/download.php"
+        }
+      }
     },
     {
       "id": "uprising",
@@ -184,7 +490,107 @@
           "verdict": "unverified",
           "note": "Backend not stated on the site."
         }
-      ]
+      ],
+      "highlights": [
+        "Ronin third faction with Grey Jedi alignment and Planetary Bases",
+        "Jedi unlock after 10M Combat XP, solo Padawan trials",
+        "Expanded dungeons: Exar Kun, Axkva Min, Lost Star Destroyer, Droid Factory",
+        "Roaming world bosses and a Krayt Dragon Queen",
+        "In-game Resource Board and zero-point crafter professions",
+        "Optional Vulkan (DXVK) renderer and 64-bit launcher preview"
+      ],
+      "features": {
+        "jtl": {
+          "v": "custom",
+          "note": "Pilot training for nine squadrons; free starter Scyk; ground return on death",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Exar Kun, Axkva Min, Droid Factory, Lost Star Destroyer, roaming world bosses",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Lost Star Destroyer investigation; Mos Espa Siege; Talus Quarantine Zone",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Beta and launch events; double XP launch week",
+          "src": "https://swguprising.com/"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Crafting professions cost zero skill points; new master abilities",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Separate PvE/PvP rules; Flash Step, Guard, Saber Fracture, Cryo Projector",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "10M Combat XP starts Old Man; solo Padawan trials; Grey Jedi path",
+          "src": "https://swguprising.com/#grey-jedi"
+        },
+        "frs": {
+          "v": "custom",
+          "note": "Grey council; flat weekly FRS upkeep; toughness per rank",
+          "src": "https://swguprising.com/#grey-jedi"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Ronin third faction; Planetary Bases with siege windows; planetary control",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Swappable racial skill packages; shared Equilibrium ability; free stat migration",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Resource Board, 5,000-item factory runs, four-socket crafting, cybernetics",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Pack decorated houses; 450 m cities at every rank; shared account storage",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Rare egg pets, Plains Stalker mount, 1.5x vehicle speed, buffbots",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "5x normal XP and 3x Jedi XP (10x/6x launch week)",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Direct interplanetary travel, 60-player groups, /loot area, galaxy chat Discord relay",
+          "src": "https://swguprising.com/#whats-different"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Optional PayPal support; grants no in-game items or perks",
+          "src": "https://swguprising.com/#support-us"
+        },
+        "client-64": {
+          "v": "planned",
+          "note": "64-bit launcher in preview alongside 32-bit launcher 0.7.46",
+          "src": "https://swguprising.com/#download"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "Optional Vulkan (DXVK) renderer selectable in launcher",
+          "src": "https://swguprising.com/#whats-different"
+        }
+      }
     },
     {
       "id": "outer-rim",
@@ -198,6 +604,126 @@
       "links": {
         "site": "https://outerrim.gg/portal/",
         "discord": "https://discord.gg/naQPHuKVa8"
+      },
+      "highlights": [
+        "Full Jump to Lightspeed with Rebel, Imperial and Freelance pilot paths, Kessel and Deep Space",
+        "New planets: Hoth with Echo Base, Dromund Kaas, Mandalore, Taanab; Tansarii Station start",
+        "Four-act Mandalorian storyline with Death Watch Bunker and Mandalorian Forge crafting",
+        "New Miner, Ordnance Specialist and Special Operations paths",
+        "Playable Togruta and Gungan",
+        "64-bit and native Linux client in open beta"
+      ],
+      "features": {
+        "jtl": {
+          "v": "custom",
+          "note": "Full JTL; squadron missions; new Taanab and Kashyyyk space systems",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "mustafar": {
+          "v": "no",
+          "note": "Only a Mustafar house style and vehicle; no planet stated",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Hoth, Dromund Kaas, Mandalore, Taanab; Geonosis being built",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Blackwing Vault, Ruined Sith Complex, Death Watch Bunker; world bosses",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Four-act Mandalorian storyline; original questlines",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Battle of Hoth, Life Day, Moon Festival, Blackwing Outbreak",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "New Miner, Ordnance Specialist, Special Operations talents, Mandalorian Forge",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Armor rebuilt; DPS meter; combat balance review in progress",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Hermit's ghost on Tatooine; FS trees free; councils switchable",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "frs": {
+          "v": "custom",
+          "note": "FRS activated Aug 2026; roadmap says switched off for rework",
+          "src": "https://outerrim.gg/portal/roadmap"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Faction base limits, Hoth blockade, Death Watch bounty marks",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Female Togruta and Gungan playable; more species planned",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Stack combining, crate stacking, armor layers, Mythosaur materials",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "/decorate grid mode, wall deco modules, house signs, Mustafar house",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Most lair bosses tameable as babies; rideable turkey mount",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "5x XP, Jedi and Force rank 3x (June 2026); double XP events",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Account ignore, waypoint commands, raid frames, radar text size",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Free to play; donate page",
+          "src": "https://outerrim.gg/portal/"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "64-bit client in open beta",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "DirectX 12 fixes mentioned",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "mac-linux": {
+          "v": "custom",
+          "note": "Native Linux client in open beta",
+          "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "Launcher installs everything; no discs or old install needed",
+          "src": "https://outerrim.gg/portal/guide"
+        }
       }
     },
     {
@@ -212,6 +738,101 @@
       "links": {
         "site": "http://bellumgero.net/",
         "discord": "https://discord.gg/jSsR2hQZGw"
+      },
+      "highlights": [
+        "10x XP across all professions",
+        "New planets Hoth (Wampa caves, outposts) and Taanab (Norulac Raider Cave)",
+        "Custom Jedi unlock: Path of Awakening, Holocrons of Destiny, Rite of Aurelia",
+        "Random world bosses and weekly staff events",
+        "Housing: 300 items per lot, any style on any planet, house pack-up",
+        "Groups of up to 50, universal shuttle travel, /arealoot"
+      ],
+      "features": {
+        "jtl": {
+          "v": "stock",
+          "note": "Pilot trees largely unchanged; ships managed from any starport",
+          "src": "https://www.bellumgero.net/profession-changes.html"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Hoth (Oct 2026) and Taanab (Nov 2026)",
+          "src": "https://www.bellumgero.net/patch-notes.html"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Norulac Raider Cave, Wampa caves, Force Crystal Cave, Acklay instances",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Ranger's Path, Mandalorian questline, Galactic Tour, Lost Holocron",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "events": {
+          "v": "custom",
+          "note": "World bosses, weekly staff events, FRS Dark Jedi Invasion",
+          "src": "https://www.bellumgero.net/events.html"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Most professions reworked; profession trials; Village trees free",
+          "src": "https://www.bellumgero.net/profession-changes.html"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Armor and combat rebalanced; Force powers revamp; Reaper area attacks",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Custom unlock replaces Village; Path of Awakening, Holocrons of Destiny",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "frs": {
+          "v": "custom",
+          "note": "PvE-driven FRS progression; PvP death penalty removed",
+          "src": "https://www.bellumgero.net/profession-changes.html"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "TEF limits Squad Leader bonuses; GCW on Taanab",
+          "src": "https://www.bellumgero.net/patch-notes.html"
+        },
+        "species": {
+          "v": "custom",
+          "note": "New playable species added Oct 2026, unnamed, no racial stats",
+          "src": "https://www.bellumgero.net/patch-notes.html"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Max sockets, faster factories, 10-schematic queues, bazaar search",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "300 items per lot, any style anywhere, pack-up, 100-lot account cap",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Extra CH pets, craftable Acklay pet, instant pet and vehicle calls",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "10x XP across all professions",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Groups of 50, universal shuttles, /arealoot, /harvestarea, shared deposit box",
+          "src": "https://www.bellumgero.net/index.html#features"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Subscription support tiers and one-time PayPal donations",
+          "src": "https://www.bellumgero.net/donations.html"
+        }
       }
     },
     {
@@ -224,7 +845,82 @@
       "source": "closed",
       "summary": "Heavily customised SWGEmu server set after the Original Trilogy. Continues the Starsider/Sunrunner lineage; Exar Kun instance added Oct 2026.",
       "links": {
-        "site": "https://www.empireinflames.com/"
+        "site": "https://www.empireinflames.net/"
+      },
+      "highlights": [
+        "Post-Endor setting with Imperial and New Republic factions",
+        "Profession system split into 8 professions and 21 free-mix skills",
+        "Many new playable species (Togruta, Zeltron, Kubaz, Ewok and more)",
+        "Core-based weaponsmith and armorsmith crafting",
+        "Houses must be built inside city limits",
+        "Exar Kun instance on Yavin IV with three bosses"
+      ],
+      "features": {
+        "new-planets": {
+          "v": "custom",
+          "note": "Events on Taanab, Kuat and Chandrila",
+          "src": "https://www.empireinflames.net/?p=2023"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Limited-time Exar Kun instance on Yavin IV, three bosses",
+          "src": "https://www.empireinflames.com/"
+        },
+        "quests": {
+          "v": "planned",
+          "note": "Three-faction questline over Jabba's criminal empire announced",
+          "src": "https://www.empireinflames.net/?p=714"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Taanab Harvest, Empire Day/Remembrance Day, Egg Hunt",
+          "src": "https://www.empireinflames.com/"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "8 single-choice professions plus 21 free-mix skills",
+          "src": "https://www.empireinflames.net/?p=714"
+        },
+        "jedi": {
+          "v": "planned",
+          "note": "Planned for the Schisms of the Force patch",
+          "src": "https://www.empireinflames.net/?p=714"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Post-Endor Empire vs New Republic; proper GCW patch planned",
+          "src": "https://www.empireinflames.net/?p=714"
+        },
+        "species": {
+          "v": "custom",
+          "note": "New races incl. Togruta, Zeltron, Kubaz, Ewok",
+          "src": "https://www.empireinflames.net/?p=2023"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Core-based weaponsmith and armorsmith with attachment modifiers",
+          "src": "https://www.empireinflames.net/?p=714"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Extra housing options; houses only inside city limits",
+          "src": "https://www.empireinflames.net/?p=714"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "V-4XD airspeeder event reward",
+          "src": "https://www.empireinflames.net/?p=1343"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "PayPal tip jar",
+          "src": "https://www.empireinflames.com/"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Launcher patches an existing base SWG plus SWGEmu install",
+          "src": "https://www.empireinflames.net/?page_id=318"
+        }
       }
     },
     {
@@ -238,12 +934,87 @@
       "summary": "Classic Pre-CU built on SWGEmu Core3 with many new systems on top. Its 64-bit client matches swg-ninja's design but the source isn't named.",
       "links": {
         "site": "https://jkursg.com/swgslauncher/"
+      },
+      "highlights": [
+        "Parallel worlds: Normal, Wilds I to X (harder, up to x11 rewards) and Homestead",
+        "Prestige rebirth, Paragon levels, hardcore permadeath mode",
+        "Buy and run city cantinas, starports and banks as businesses",
+        "NPC settlements that grow, trade and can be raided",
+        "Vehicle part tuning; Collector droids gather resources offline",
+        "Experimental 64-bit client with Vulkan, D3D9 fallback"
+      ],
+      "features": {
+        "new-planets": {
+          "v": "custom",
+          "note": "Each planet in Normal, Wilds I-X and Homestead worlds",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Tricks and Treats every October",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Prestige, Paragon, Manager skill, apprenticeships, fitness",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "New Jedi path through prestige, apprenticeship and alignment",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Imperial searches, Rebel occupations, faction street battles",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Schematic mastery, collector droids, offline sampling, resource board",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Own city cantinas, starports, banks; building only in Homestead",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Creature rarity, CreatureDex, pet genetics, vehicle part tuning",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "xp-rate": {
+          "v": "stock",
+          "note": "1x XP; 1.2x grouped; +50% vote bonus; Wilds up to x11",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Buff bots, 4 missions, 1-minute shuttles, /gift, shared structure access",
+          "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "Experimental 64-bit client, opt-in in launcher",
+          "src": "https://jkursg.com/swgslauncher/news.txt"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "Vulkan, falls back to Direct3D 9",
+          "src": "https://jkursg.com/swgslauncher/news.txt"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "Launcher can download SWGEmu client; site says you must own SWG",
+          "src": "https://jkursg.com/swgslauncher/"
+        }
       }
     },
     {
       "id": "lost-era",
       "name": "SWG Lost Era",
-      "backend": "unknown",
+      "backend": "core3",
       "era": "pre-cu",
       "status": "dev",
       "client": "Not stated",
@@ -252,7 +1023,69 @@
       "links": {
         "site": "https://www.swglostera.com/",
         "discord": "https://discord.gg/2F5tuKgKgE"
-      }
+      },
+      "highlights": [
+        "Pre-Publish 9 emulation on Core3",
+        "Jedi with three lives, regained over time, then permanent death",
+        "Custom Jedi unlock path to be discovered; force-sensitive third slot",
+        "No FRS; custom GCW system instead",
+        "Jump to Lightspeed removed by design",
+        "Generational lightsaber crafting"
+      ],
+      "features": {
+        "jtl": {
+          "v": "no",
+          "note": "Intentionally removed, no plans to add",
+          "src": "https://www.swglostera.com/faq.php"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Boosted crafting and entertainer XP; original saber crafting restored",
+          "src": "https://www.swglostera.com/faq.php"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Altered unlock path; three lives then permadeath; Jedi wear armor",
+          "src": "https://www.swglostera.com/faq.php"
+        },
+        "frs": {
+          "v": "no",
+          "note": "No Force Ranking System",
+          "src": "https://www.swglostera.com/faq.php"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Custom GCW system; accounts faction-locked; GTEF flagging",
+          "src": "https://www.swglostera.com/faq.php"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Generational lightsaber crafting carries stats forward",
+          "src": "https://www.swglostera.com/"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "Full group XP; higher crafting and entertainer XP",
+          "src": "https://www.swglostera.com/faq.php"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "All starports connected; no veteran rewards or anti-decay kits",
+          "src": "https://www.swglostera.com/faq.php"
+        }
+      },
+      "claims": [
+        {
+          "claim": "Backend",
+          "verdict": "corrected",
+          "note": "Its FAQ says it is built on Core3."
+        },
+        {
+          "claim": "Live (r/swg wiki)",
+          "verdict": "corrected",
+          "note": "Site says still in development."
+        }
+      ]
     },
     {
       "id": "awakening",
@@ -261,12 +1094,88 @@
       "era": "pre-cu",
       "status": "live",
       "client": "Pre-CU client + launcher",
-      "source": "closed",
+      "source": "public",
       "launched": "2014",
       "summary": "Long-running Pre-CU 'powered by SWGEmu'. 12th anniversary in 2026.",
       "links": {
         "site": "https://swgawakening.com/portal",
-        "discord": "https://discord.gg/QxQSXwY"
+        "discord": "https://discord.gg/QxQSXwY",
+        "source": "https://github.com/SWG-Awakening/Awakening-Core3"
+      },
+      "highlights": [
+        "Unique Jedi unlock system; Force affinity set at character creation",
+        "New and enhanced boss mobs with custom loot",
+        "Player-crafted NGE-style houses and speeders",
+        "Bounty Hunter buffs against Jedi",
+        "Enhancement droids in starter zones",
+        "Public AGPL source repository (Awakening-Core3)"
+      ],
+      "features": {
+        "jtl": {
+          "v": "no",
+          "note": "Not available; site says still in development by SWGEmu",
+          "src": "https://swgawakening.com/about"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "New boss mobs; enhanced originals with custom loot",
+          "src": "https://swgawakening.com/about"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Scheduled staff events; 12th anniversary event week",
+          "src": "https://swgawakening.com/portal"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Bounty Hunter survivability, saber defense and traps vs Jedi",
+          "src": "https://swgawakening.com/about"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "PvE creatures slightly boosted against AFK camping",
+          "src": "https://swgawakening.com/about"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Unique unlock system; Force affinity set at creation",
+          "src": "https://swgawakening.com/about"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Pre-CU crafting kept; anti-decay kits disabled; rarer DoT and legendary loot",
+          "src": "https://swgawakening.com/about"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Pre-CU rules plus crafted NGE-style houses; city mechanics scale",
+          "src": "https://swgawakening.com/about"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Player-crafted NGE-style speeders",
+          "src": "https://swgawakening.com/about"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "2x global XP",
+          "src": "https://swgawakening.com/about"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Enhancement droids in starter zones; unspecified QoL changes",
+          "src": "https://swgawakening.com/about"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Optional donations, no subscriptions or pay-to-win",
+          "src": "https://swgawakening.com/faq"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Original retail client required (Empire Divided, TTE or TCOA)",
+          "src": "https://swgawakening.com/faq"
+        }
       }
     },
     {
@@ -281,6 +1190,90 @@
       "summary": "Pre-CU 14.1 on SWGEmu with custom content; space combat planned.",
       "links": {
         "site": "https://www.swginfinity.com/"
+      },
+      "highlights": [
+        "Jump to Lightspeed being added: pilots and ship crafting live, space combat zones ~75%",
+        "Dynamic Themepark: Gauntlet quest system (Mar 2026)",
+        "Infinity Launcher v3 downloads the whole client; no retail install needed",
+        "Roadmap: space rework, new dungeons, housing expansion, Event System v2",
+        "Cosmetic-only donations, no subscription"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Pilots and ship crafting live; space combat zones ~75%, target Fall 2026",
+          "src": "https://www.swginfinity.com/faq"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Hoth in 2026 patch notes (AT-AT, snowspeeder); site cites 12 playable planets",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "dungeons": {
+          "v": "planned",
+          "note": "Original dungeons with unique loot on the roadmap",
+          "src": "https://www.swginfinity.com/about-infinity/roadmap"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Dynamic Themepark: Gauntlet quest system added Mar 2026",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Server-wide events; Event System v2 (seasonal, dynamic) planned",
+          "src": "https://www.swginfinity.com/about-infinity/roadmap"
+        },
+        "professions": {
+          "v": "planned",
+          "note": "34+ Pre-CU professions; new profession trees on roadmap horizon",
+          "src": "https://www.swginfinity.com/about-infinity/roadmap"
+        },
+        "jedi": {
+          "v": "stock",
+          "note": "Village unlock path through Knight Trials",
+          "src": "https://www.swginfinity.com/swg-server-comparison"
+        },
+        "gcw-pvp": {
+          "v": "stock",
+          "note": "Overt/covert, player bases; faction capital cities on roadmap horizon",
+          "src": "https://www.swginfinity.com/server-information/galactic-civil-war"
+        },
+        "crafting": {
+          "v": "planned",
+          "note": "Economy rebalancing in progress: credit sinks, loot, resource distribution",
+          "src": "https://www.swginfinity.com/about-infinity/roadmap"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Houses hold up to 1,500 items; housing expansion planned",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Pets follow into private buildings; pets and vehicles auto-store on travel",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Galaxy-wide bank access, vendor coordinates, web character builder",
+          "src": "https://www.swginfinity.com/patchupdates/2026"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Voluntary cosmetic-only donations; no subscription",
+          "src": "https://www.swginfinity.com/swg-server-comparison"
+        },
+        "mac-linux": {
+          "v": "no",
+          "note": "Windows only; launcher needs WebView2, does not run under Wine",
+          "src": "https://www.swginfinity.com/faq"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "Infinity Launcher provides the game files; no retail copy needed",
+          "src": "https://www.swginfinity.com/faq"
+        }
       }
     },
     {
@@ -295,7 +1288,57 @@
       "links": {
         "site": "https://stardust-swg.com/",
         "source": "https://github.com/levarrishawk/Stardust-3",
-        "discord": "https://discord.gg/Bec9e73gEr"
+        "discord": "https://discord.gg/wCcBs2PWRA"
+      },
+      "highlights": [
+        "Set in 14 BBY, the Dark Times, with the Empire in control",
+        "New planets: Alderaan, Moraband, Nal Hutta, Chandrila, Coruscant",
+        "Permadeath: five clones, then the character dies",
+        "No skill point cap; new Armorweaver profession",
+        "Reworked pre-NGE combat and a criminal flagging system",
+        "Not released; launcher coming soon"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "JTL code integrated, custom JTL missions; server not released",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "new-planets": {
+          "v": "planned",
+          "note": "Alderaan, Moraband, Nal Hutta, Chandrila, Coruscant",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "dungeons": {
+          "v": "planned",
+          "note": "Custom instanced dungeons",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "professions": {
+          "v": "planned",
+          "note": "Armorweaver added; skill point caps removed",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "combat": {
+          "v": "planned",
+          "note": "Reworked pre-NGE combat balanced across professions; five-clone permadeath",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "jedi": {
+          "v": "planned",
+          "note": "Custom Jedi unlock",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "gcw-pvp": {
+          "v": "planned",
+          "note": "Criminal Flagging System; 14 BBY setting",
+          "src": "http://www.stardust-swg.com/features"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Must own a legal SWG copy; Stardust launcher coming soon",
+          "src": "http://www.stardust-swg.com/play"
+        }
       }
     },
     {
@@ -309,6 +1352,96 @@
       "summary": "Pre-CU with custom planets and assets. Credits the Sunrunner 2 and Tarkin's Revenge teams; waiting on SWGEmu JTL.",
       "links": {
         "site": "https://swgsunfire.com/"
+      },
+      "highlights": [
+        "Eleven added planets incl. Taanab, Hoth, Nal Hutta, Dagobah, Mon Calamari, Mandalore",
+        "Open-world Kashyyyk and Mustafar restorations",
+        "27 new playable species, incl. Chiss, Togruta and Nautolan",
+        "Prestige skill trees after mastery; Doctor merged into Medic",
+        "100+ new tamable creatures and 50+ mounts",
+        "Sunfire points from bosses buy heroic dungeon keys"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Waits on the SWGEmu JTL team",
+          "src": "https://swgsunfire.com/"
+        },
+        "kashyyyk": {
+          "v": "custom",
+          "note": "Open-world Kashyyyk integrating original instances; post-14.1 content",
+          "src": "https://swgsunfire.com/features/planets"
+        },
+        "mustafar": {
+          "v": "custom",
+          "note": "Open-world restoration; keyed instances; HK-47 army roams",
+          "src": "https://swgsunfire.com/features/planets"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Taanab, Hoth, Nal Hutta, Dagobah, Mon Calamari, Kuat, Coruscant, Ord Mantell, Mandalore",
+          "src": "https://swgsunfire.com/features/planets"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Heroic keys from boss points; Death Watch Bunker moved to Mandalore",
+          "src": "https://swgsunfire.com/features/planets"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Themepark rewards improved, journal support, encounter-triggered quests",
+          "src": "https://swgsunfire.com/features"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Doctor merged into Medic; Entertainer combines dancer, musician, ID; prestige trees",
+          "src": "https://swgsunfire.com/features/professions"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "New abilities and damage types; armor capped at 84%",
+          "src": "https://swgsunfire.com/features/professions"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Heavily modified, lower power; custom unlock; new Force Sensitive tree",
+          "src": "https://swgsunfire.com/"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Special forces bonus faction; deathblows list you on BH terminals",
+          "src": "https://swgsunfire.com/features"
+        },
+        "species": {
+          "v": "custom",
+          "note": "27 new species incl. Chiss, Togruta, Nautolan, Hutt, IG-100",
+          "src": "https://swgsunfire.com/features"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "14 new droids, recolouring, new weapons, speeders; 1,000 component stacks",
+          "src": "https://swgsunfire.com/features/professions"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Craftable roads, windowed houses, more decoration, 150 storage per lot",
+          "src": "https://swgsunfire.com/features"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "100+ new tamables, 50+ mounts, pet level 120, 5s call time",
+          "src": "https://swgsunfire.com/features/professions"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Mission filters, remote group invites, 180-day vendors, dye kits",
+          "src": "https://swgsunfire.com/features"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "PayPal donations; rewards not stated",
+          "src": "https://swgsunfire.com/"
+        }
       }
     },
     {
@@ -336,7 +1469,57 @@
           "verdict": "corrected",
           "note": "github.com/SWGNB exists with one installer repo."
         }
-      ]
+      ],
+      "highlights": [
+        "Hoth live and expanding with missions, creatures and survival mechanics",
+        "Otoh Gunga underwater Gungan zone in development",
+        "New familiars and custom vehicles such as a podracer",
+        "Custom structure management interface",
+        "New Jedi system and 5-10 player instances in development",
+        "Holocron character builder and NB Harvester resource tracker"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Listed as imminent",
+          "src": "https://swgnb.com/swg/"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Hoth live; Otoh Gunga underwater zone in development",
+          "src": "https://swgnb.com/swg/"
+        },
+        "dungeons": {
+          "v": "planned",
+          "note": "Purpose-built 5-10 player instances",
+          "src": "https://swgnb.com/swg/"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Hoth missions and encounters; more quests and theme parks planned",
+          "src": "https://swgnb.com/swg/"
+        },
+        "jedi": {
+          "v": "planned",
+          "note": "New Jedi system in development",
+          "src": "https://swgnb.com/swg/"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "New familiars; custom podracer and Hoth speeder",
+          "src": "https://swgnb.com/"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Structure management UI; resizable windows and better maps planned",
+          "src": "https://swgnb.com/swg/"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Optional donations, no gameplay advantages",
+          "src": "https://swgnb.com/swg/"
+        }
+      }
     },
     {
       "id": "swg-rebellion",
@@ -370,7 +1553,76 @@
           "verdict": "unverified",
           "note": "We counted 243 gtest + 76 pytest cases in the repo."
         }
-      ]
+      ],
+      "highlights": [
+        "Faithful Pre-CU rebuild on the revived SWG:ANH MMOServer",
+        "Pre-CU content recreated from client files and 2004 guides (no leaked source, per the maintainer)",
+        "Creature lairs and NPC camps on every planet",
+        "Jedi unlock to be a Lua script with hologrind or village routes",
+        "Test sessions only, scheduled on the forum"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Parked until factions and pets exist",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "new-planets": {
+          "v": "no",
+          "note": "The ten original planets",
+          "src": "https://swg-rebellion.com/"
+        },
+        "dungeons": {
+          "v": "planned",
+          "note": "Caves and dungeons need server work; content phase planned",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "quests": {
+          "v": "planned",
+          "note": "Quests and theme parks in content phase",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "professions": {
+          "v": "stock",
+          "note": "Pre-CU professions; several combat professions still lack effects",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "combat": {
+          "v": "stock",
+          "note": "Pre-CU HAM combat: specials, wounds, battle fatigue, cloning",
+          "src": "https://swg-rebellion.com/"
+        },
+        "jedi": {
+          "v": "planned",
+          "note": "Last; scripted unlock offering hologrind or village routes",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "gcw-pvp": {
+          "v": "planned",
+          "note": "Factions, overt/covert, TEF next on roadmap",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "crafting": {
+          "v": "stock",
+          "note": "Surveying, experimentation, harvesters, factories",
+          "src": "https://swg-rebellion.com/"
+        },
+        "housing": {
+          "v": "stock",
+          "note": "Houses and guild halls; player cities planned",
+          "src": "https://swg-rebellion.com/"
+        },
+        "creatures": {
+          "v": "planned",
+          "note": "Creature handler, droids, mounts, bio-engineer planned",
+          "src": "https://github.com/swganh/mmoserver/blob/master/docs/ROADMAP.md"
+        },
+        "own-install": {
+          "v": "stock",
+          "note": "Own game client needed; project does not distribute it",
+          "src": "https://swg-rebellion.com/"
+        }
+      }
     },
     {
       "id": "cuemu",
@@ -403,7 +1655,71 @@
           "verdict": "confirmed",
           "note": "GitLab has only a 2020 launcher; GitHub org is empty."
         }
-      ]
+      ],
+      "highlights": [
+        "Publish 23 baseline for combat, progression and content",
+        "203 of 210 features implemented, 7 in testing",
+        "JTL, Kashyyyk and Mustafar content on the feature list",
+        "Live bugs may be corrected without changing intent",
+        "Web tools: resource finder, quest compendium, skill and city planners"
+      ],
+      "features": {
+        "jtl": {
+          "v": "stock",
+          "note": "Listed on Publish 23 feature status",
+          "src": "https://cuemu.com/status"
+        },
+        "kashyyyk": {
+          "v": "stock",
+          "note": "Kashyyyk quests and dungeons listed",
+          "src": "https://cuemu.com/status"
+        },
+        "mustafar": {
+          "v": "stock",
+          "note": "Mustafar quests and dungeons listed",
+          "src": "https://cuemu.com/status"
+        },
+        "professions": {
+          "v": "stock",
+          "note": "Publish 23 professions and skill paths",
+          "src": "https://cuemu.com/"
+        },
+        "combat": {
+          "v": "stock",
+          "note": "Publish 23 combat; live flaws may be corrected",
+          "src": "https://cuemu.com/"
+        },
+        "jedi": {
+          "v": "stock",
+          "note": "Jedi via the Village",
+          "src": "https://cuemu.com/status"
+        },
+        "frs": {
+          "v": "stock",
+          "note": "FRS listed on feature status",
+          "src": "https://cuemu.com/status"
+        },
+        "gcw-pvp": {
+          "v": "stock",
+          "note": "GCW, recruiters, ranks, base placement",
+          "src": "https://cuemu.com/status"
+        },
+        "crafting": {
+          "v": "stock",
+          "note": "Resources, experimentation, factory crates",
+          "src": "https://cuemu.com/status"
+        },
+        "housing": {
+          "v": "stock",
+          "note": "Player housing, guild halls, cities",
+          "src": "https://cuemu.com/status"
+        },
+        "creatures": {
+          "v": "stock",
+          "note": "Creature Handler and creature mounts",
+          "src": "https://cuemu.com/status"
+        }
+      }
     },
     {
       "id": "projectswg",
@@ -433,7 +1749,51 @@
           "claim": "Uses the official CU client",
           "verdict": "unverified"
         }
-      ]
+      ],
+      "highlights": [
+        "Holocore: CU emulator in Kotlin, AGPL, self-hostable via Docker",
+        "Aims to be close to original CU out of the box, with config options",
+        "Basic combat, missions, loot and resources working",
+        "Crafting and space combat not implemented yet",
+        "No public server since TestCenter sunset May 2025"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Listed as included; space combat not implemented yet",
+          "src": "https://projectswg.com/features/"
+        },
+        "kashyyyk": {
+          "v": "stock",
+          "note": "Rage of the Wookiees listed as included expansion",
+          "src": "https://projectswg.com/"
+        },
+        "mustafar": {
+          "v": "stock",
+          "note": "Trials of Obi-Wan listed as included expansion",
+          "src": "https://projectswg.com/"
+        },
+        "combat": {
+          "v": "stock",
+          "note": "Basic combat working",
+          "src": "https://projectswg.com/features/"
+        },
+        "crafting": {
+          "v": "no",
+          "note": "Crafting not implemented yet; resources implemented",
+          "src": "https://projectswg.com/features/"
+        },
+        "xp-rate": {
+          "v": "stock",
+          "note": "xpMultiplier config option, default 1",
+          "src": "https://github.com/ProjectSWGCore/Holocore/blob/master/configurations.txt"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Donations for hosting, currently on hold",
+          "src": "https://projectswg.com/"
+        }
+      }
     },
     {
       "id": "restoration",
@@ -463,7 +1823,127 @@
           "verdict": "confirmed",
           "note": "Two tool repos, last pushed Jan 2022."
         }
-      ]
+      ],
+      "highlights": [
+        "CU-reminiscent combat with 34 pre-NGE style professions on the NGE base",
+        "Five extra playable species: Bith, Chiss, Devaronian, Mirialan, Nautolan",
+        "Phased secret Jedi unlock with Force Sensitive trees and safehouse 'Path'",
+        "Seasonal Prestige progression tracks (surveying, manufacturing, PvP, piracy)",
+        "Vehicle tinkering, Galactic Supply Lines and Galactic Trade Network",
+        "64-bit client with experimental DX12 renderer (DLSS/FSR/XeSS)"
+      ],
+      "features": {
+        "jtl": {
+          "v": "stock",
+          "note": "All NGE expansions incl. Jump to Lightspeed; space rework on roadmap",
+          "src": "https://swgr.org/about/"
+        },
+        "kashyyyk": {
+          "v": "custom",
+          "note": "Six Kashyyyk encounters made repeatable with difficulty modes, daily resets",
+          "src": "https://mixed-news.com/en/star-wars-galaxies-restoration-directx-12-a-new-dawn/"
+        },
+        "mustafar": {
+          "v": "custom",
+          "note": "Reworked Sher Kar encounter ('Queen of Mustafar') with new mechanics",
+          "src": "https://swgr.org/news?prefix=34"
+        },
+        "new-planets": {
+          "v": "planned",
+          "note": "Nar Shaddaa in design, rolling out from 2.0",
+          "src": "https://swgr.org/roadmap/"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Reworked Sher Kar; repeatable Kashyyyk instances with difficulty modes",
+          "src": "https://mixed-news.com/en/star-wars-galaxies-restoration-directx-12-a-new-dawn/"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Staff PvP battlefield events (Operation Token Monsoon), holiday events",
+          "src": "https://swgr.org/post/pvp-battlefields-and-operation-token-monsoon.4985/"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "34 pre-NGE style professions incl. Fencer, Lancer, Creature Handler, Politician",
+          "src": "https://swgr.org/wiki/"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Combat style reminiscent of the Combat Upgrade",
+          "src": "https://swgr.org/about/"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Revamped phased unlock: holocrons, shrine, Village, Padawan Trials",
+          "src": "https://swgr.org/wiki/jedi_theory/"
+        },
+        "frs": {
+          "v": "planned",
+          "note": "Phase V 'The Order', a new take on FRS, not in game yet",
+          "src": "https://swgr.org/wiki/jedi_theory/"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Own GCW spin: static PvP bases, supply lines, battlefields, Prestige PvP tracks",
+          "src": "https://swgr.org/wiki/galactic_civil_war/"
+        },
+        "species": {
+          "v": "custom",
+          "note": "15 species incl. Bith, Chiss, Devaronian, Mirialan, Nautolan",
+          "src": "https://swgr.org/wiki/species/"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Galactic Trade Network merges vendors and bazaar; crafted GCW supply crates",
+          "src": "https://mixed-news.com/en/star-wars-galaxies-restoration-directx-12-a-new-dawn/"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Expanded city system with more city customisation",
+          "src": "https://swgr.org/about/"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Creature Handler profession; vehicle tinkering with engine/booster components",
+          "src": "https://swgr.org/post/vehicle-tinkering-system.4989/"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "New player tutorial, widescreen FOV scaling, Galactic Fortitude tokens",
+          "src": "https://swgr.org/news?prefix=34"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Donations give no tangible benefits; donor badges only",
+          "src": "https://swgr.org/donate"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "64-bit client; 32-bit client deprecated",
+          "src": "https://swgr.org/wiki/tech-issues-faq/"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "Experimental DX12 renderer with DLSS/FSR/XeSS, volumetrics",
+          "src": "https://mixed-news.com/en/star-wars-galaxies-restoration-directx-12-a-new-dawn/"
+        },
+        "ui-scale": {
+          "v": "custom",
+          "note": "UI Scale setting (125/150/200%) in launcher game settings",
+          "src": "https://swgr.org/wiki/tech-issues-faq/"
+        },
+        "mac-linux": {
+          "v": "no",
+          "note": "Windows 10+ only officially; Linux/Steam Deck via community guide",
+          "src": "https://swgr.org/play/"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "No SWG copy needed; launcher downloads the game",
+          "src": "https://swgr.org/play/"
+        }
+      }
     },
     {
       "id": "beyond",
@@ -491,7 +1971,92 @@
           "verdict": "confirmed",
           "note": "Only an empty third-party launcher repo."
         }
-      ]
+      ],
+      "highlights": [
+        "Atmospheric flight on 10 planets (Oct 2026)",
+        "Vanguard: new support profession between Officer and Medic",
+        "Playable Chiss species and collectible stat-granting Familiars",
+        "Hoth Ball objective PvP battlefield, arena, GCW flashpoints",
+        "N-K Necrosis challenge mode, legendary heroics and four world bosses",
+        "'Old Ways of the Force' Jedi path to an ancient temple (announced)"
+      ],
+      "features": {
+        "jtl": {
+          "v": "stock",
+          "note": "JTL space; Space Component Analyzer added",
+          "src": "https://wiki.swgbeyond.com/index.php/Exclusive_Content"
+        },
+        "atmo-flight": {
+          "v": "custom",
+          "note": "Own ships over 10 base planets; not Kashyyyk/Mustafar; cities no-fly",
+          "src": "https://swgbeyond.com/threads/take-to-the-skies-atmospheric-flight-is-here.1704/"
+        },
+        "mustafar": {
+          "v": "stock",
+          "note": "Weekly 'Mustafar Monday' group event; no atmospheric flight there",
+          "src": "https://swgbeyond.com/"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "N-K Necrosis challenge mode, legendary heroics, four world bosses",
+          "src": "https://wiki.swgbeyond.com/index.php/World_Boss"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Exclusive quests incl. Corellian G9 Rigger freighter quest",
+          "src": "https://wiki.swgbeyond.com/index.php/Exclusive_Content"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Scheduled weekly group events, anniversary and holiday heroics",
+          "src": "https://swgbeyond.com/"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "New Vanguard support profession (melee/pistol healer-DPS)",
+          "src": "https://wiki.swgbeyond.com/index.php/Vanguard"
+        },
+        "jedi": {
+          "v": "planned",
+          "note": "Old Ways of the Force: shrine, holocrons, hidden temple; Phase 1 announced",
+          "src": "https://swgbeyond.com/threads/the-old-ways-of-the-force.1625/"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Hoth Ball battlefield, PvP arena, GCW flashpoints, commendations, leaderboard",
+          "src": "https://wiki.swgbeyond.com/index.php/Exclusive_Content_(PvP)"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Chiss playable species added",
+          "src": "https://wiki.swgbeyond.com/index.php/Chiss_Species"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Exclusive crafting system; survey droids; public RE house",
+          "src": "https://wiki.swgbeyond.com/index.php/Exclusive_Content"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Familiars: collectible companions granting stat bonuses",
+          "src": "https://wiki.swgbeyond.com/index.php/Familiars"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Group finder, readycheck, box of achievements, recruit-a-friend",
+          "src": "https://wiki.swgbeyond.com/index.php/Quality_of_Life_Updates"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Donations cover server costs; donor name listed, no perks stated",
+          "src": "https://swgbeyond.com/donate/"
+        },
+        "ui-scale": {
+          "v": "planned",
+          "note": "New client with UI scaling announced Jul 2026 for a server reset",
+          "src": "https://swgbeyond.com/threads/new-client-ui-scaling.1644/"
+        }
+      }
     },
     {
       "id": "evolve",
@@ -515,7 +2080,121 @@
           "verdict": "corrected",
           "note": "SWG-Source confirmed, but it ships its own 64-bit client and plays as a classless CU-inspired hybrid, not stock NGE."
         }
-      ]
+      ],
+      "highlights": [
+        "Classless 'Combat Evolved' system: 36 skill sets, CU-inspired, level 90",
+        "New worlds Tralus, Mandalore, New Mandalore and a Mandalorian faction",
+        "Five-phase Jedi unlock that enrols Jedi in the FRS",
+        "Mounted combat for Beast Master and Creature Handler mounts",
+        "64-bit client and server, Vulkan, native Linux and Apple silicon"
+      ],
+      "features": {
+        "jtl": {
+          "v": "stock",
+          "note": "Space flight from the ground game; Pilot open to any character",
+          "src": "https://swgevolve.com/wiki/professions/"
+        },
+        "kashyyyk": {
+          "v": "custom",
+          "note": "New versions of classic instances; Kashyyyk residential zone",
+          "src": "https://swgevolve.com/forums/topic/782/chapter-5-return-to-kashyyyk-05-30-2025"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Tralus, Mandalore, New Mandalore opened; Korriban, Zeltros planned",
+          "src": "https://swgevolve.com/forums/topic/1328/chapter-6-rise-of-the-mandalorians"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Heroic Undead Bunker, Avatar 16-man, Hardmode instances, world bosses",
+          "src": "https://swgevolve.com/forums/category/25/patch-notes"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Mandalorian Themepark questline released monthly",
+          "src": "https://swgevolve.com/forums/topic/1328/chapter-6-rise-of-the-mandalorians"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Weekly live events",
+          "src": "https://swgevolve.com/"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Classless: 19 combat, 12 crafting, 5 social skill sets plus Jedi",
+          "src": "https://swgevolve.com/wiki/professions/"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "CU-inspired combat, rebuilt attributes, new abilities, level 90",
+          "src": "https://swgevolve.com/"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Five phases: badges, collections, heroic kills, shrines, Elder relics",
+          "src": "https://swgevolve.com/wiki/jedi-unlock/"
+        },
+        "frs": {
+          "v": "stock",
+          "note": "Unlock grants Light/Dark Enclave holocron enrolling in FRS",
+          "src": "https://swgevolve.com/wiki/jedi-unlock/"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Mandalorian faction, faction swap tokens, auto bounty system, CC immunity timers",
+          "src": "https://swgevolve.com/wiki/pvp/"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Duros and Nightbrothers referenced as playable in patch 5.8",
+          "src": "https://swgevolve.com/forums/topic/1025/chapter-5.8-10-14-2025"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Crafting, resource, harvesting and reverse-engineering QoL sections",
+          "src": "https://swgevolve.com/wiki/qolfeatures/"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Housing on Dathomir/Endor; Mandalorian-only cities on New Mandalore",
+          "src": "https://swgevolve.com/forums/topic/1328/chapter-6-rise-of-the-mandalorians"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Mounted combat for BM/CH mounts; vehicle upgrade system",
+          "src": "https://swgevolve.com/forums/topic/1328/chapter-6-rise-of-the-mandalorians"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Hundreds of QoL changes; automatic LFG via /instance; 8 characters",
+          "src": "https://swgevolve.com/wiki/qolfeatures/"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Free, non-profit; Patreon and donate page, rewards not stated",
+          "src": "https://swgevolve.com/"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "x64 and ARM64 clients; game server moved to 64-bit in 6.1",
+          "src": "https://swgevolve.com/"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "Vulkan rendering with in-engine visual tuning controls",
+          "src": "https://swgevolve.com/"
+        },
+        "mac-linux": {
+          "v": "custom",
+          "note": "Native Linux and Apple silicon macOS clients",
+          "src": "https://swgevolve.com/play/"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "No existing SWG install needed; launcher installs full client",
+          "src": "https://swgevolve.com/play/"
+        }
+      }
     },
     {
       "id": "legends",
@@ -526,7 +2205,7 @@
       "client": "Legends launcher (NGE client); 64-bit client in internal testing",
       "source": "closed",
       "launched": "Feb 2016 (Omega)",
-      "summary": "The largest NGE server (~550 online when checked). Bespin and Cloud City, farming and ranching, Jedi themepark, restored NPC AI.",
+      "summary": "The largest NGE server (~550 online when checked). Bespin and Cloud City, a Star Viper questline, farming and ranching, Jedi themepark, city expertise.",
       "links": {
         "site": "https://swglegends.com/",
         "wiki": "https://swglegends.com/wiki",
@@ -544,7 +2223,107 @@
           "verdict": "corrected",
           "note": "One repo: a fork of SWG-Source/client-assets."
         }
-      ]
+      ],
+      "highlights": [
+        "Bespin expansion 'The City in the Clouds' (2021): Cloud City, ~170 quests",
+        "Witches of Dathomir and Jedi theme parks, Marauder Theme Park",
+        "Ranching and farming systems (2022)",
+        "Player City Update 2.0, GCW flashpoints and multi-faction battlefields",
+        "Medic-run species change service; Space Bounty Hunting",
+        "Dec 2026 graphics overhaul; 64-bit client in progress"
+      ],
+      "features": {
+        "jtl": {
+          "v": "custom",
+          "note": "Space Bounty Hunting (2024), Bespin upper atmosphere zone, deep-space station",
+          "src": "https://swglegends.com/wiki/index.php?title=SWG_Legends_Timeline"
+        },
+        "kashyyyk": {
+          "v": "stock",
+          "note": "Listed among the 13 worlds",
+          "src": "https://swglegends.com/"
+        },
+        "mustafar": {
+          "v": "stock",
+          "note": "Listed among the 13 worlds",
+          "src": "https://swglegends.com/"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Bespin with Cloud City (May 2021); another new world being explored",
+          "src": "https://swglegends.com/wiki/index.php?title=Bespin"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Bespin sector instances; Jedi Themepark heroics",
+          "src": "https://swglegends.com/wiki/index.php?title=Bespin"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Witches of Dathomir, Jedi and Marauder theme parks; Bespin questline",
+          "src": "https://swglegends.com/wiki/index.php?title=SWG_Legends_Timeline"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Life Day Wampa Raid; scheduled double XP/token weekends",
+          "src": "https://swglegends.com/news/swg-legends-double-weekend-schedule-2027"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "GCW Flashpoints (2020), multi-faction battlefields (2024)",
+          "src": "https://swglegends.com/wiki/index.php?title=SWG_Legends_Timeline"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Medics can change species/gender at terminals; no new species",
+          "src": "https://swglegends.com/wiki/index.php?title=Development_Update,_2024-06:_Species_Change"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "Farming with seed grinder; new Structure Trader schematics",
+          "src": "https://swglegends.com/wiki/index.php?title=Development_Update,_2022-05:_Ranching_%26_Farming"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Player City Update 1 (2019) and 2.0 (2024)",
+          "src": "https://swglegends.com/wiki/index.php?title=SWG_Legends_Timeline"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Ranching: tame and keep animals on ranches (needs Beast Master)",
+          "src": "https://swglegends.com/wiki/index.php?title=Development_Update,_2022-05:_Ranching_%26_Farming"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Expertise build slots, galactic blacklist, in-game browser (2026)",
+          "src": "https://swglegends.com/roadmap"
+        },
+        "monetisation": {
+          "v": "custom",
+          "note": "Free, non-profit; monthly donation goal, no rewards stated",
+          "src": "https://swglegends.com/"
+        },
+        "client-64": {
+          "v": "planned",
+          "note": "64-bit client modernization in progress, Q4 2026",
+          "src": "https://swglegends.com/roadmap"
+        },
+        "ui-scale": {
+          "v": "custom",
+          "note": "UI Scale graphics option (save fix in Dec 2026 update)",
+          "src": "https://swglegends.com/news/development-update-december-2026-life-day"
+        },
+        "mac-linux": {
+          "v": "no",
+          "note": "Linux not officially supported; community Wine/Lutris guide",
+          "src": "https://swglegends.com/wiki/index.php?title=Linux_Installation_%26_Setup_Guide"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "Retail copy not required; launcher downloads and updates",
+          "src": "https://swglegends.com/"
+        }
+      }
     },
     {
       "id": "secura",
@@ -571,7 +2350,102 @@
           "claim": "Can't find GitHub",
           "verdict": "confirmed"
         }
-      ]
+      ],
+      "highlights": [
+        "Pre-CU skill boxes on NGE: 150 skill points, no expertise",
+        "Playable Chiss; Nal Hutta planet and space zone",
+        "Seamless atmospheric flight over Tatooine, Corellia and Naboo",
+        "Added professions: Merchant, Ranger, Teras Kasi, Mandalorian, Singing Mountain Clan",
+        "Own 64-bit DX12 client with DX9 fallback and native 4K UI",
+        "Two galaxies: Horizon (up to 5x XP) and Origins (1x, one character)"
+      ],
+      "features": {
+        "jtl": {
+          "v": "custom",
+          "note": "Nal Hutta space zone; pilot professions cost no skill points",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/the-pre-cu-skill-system-player-guide"
+        },
+        "atmo-flight": {
+          "v": "custom",
+          "note": "Seamless planetary flight over Tatooine, Corellia and Naboo",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Nal Hutta, plus Hutta resource zone",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Hollow Crown campaign on Endor; Dynamic Quest campaigns; Singing Mountain questline",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Pre-CU skill boxes, 150 points, no expertise; Merchant, Ranger, Mandalorian, Singing Mountain Clan",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/the-pre-cu-skill-system-player-guide"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Enhanced Combat Engine; combat level derived from mastered combat skills",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Jedi and Sith open to everyone, no unlock; four phases",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/the-pre-cu-skill-system-player-guide"
+        },
+        "gcw-pvp": {
+          "v": "custom",
+          "note": "Faction and GCW revamp: 12 ranks, quartermasters, campaigns and contracts",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/faction-and-gcw-revamp"
+        },
+        "species": {
+          "v": "custom",
+          "note": "Playable Chiss",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "crafting": {
+          "v": "custom",
+          "note": "10-point experimentation cap removed; Merchant profession",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/v250-live-update-singing-mountain-clan-and-theme-parks"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "40 custom Imperial and Rebel player structures; city buff terminals",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Any profession can raise beasts (half damage); bonded rancor profession",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/server-updates/page/the-pre-cu-skill-system-player-guide"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "Horizon up to 5x via /setXpRate; Origins 1x",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/secura-origins/page/secura-origins"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "No idle disconnect; instant in-city travel; daily token and login gifts",
+          "src": "https://swgsecura-wiki.bmcstudios.org/books/secura-origins/page/secura-origins"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "Own 64-bit client, requires 64-bit Windows",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "DirectX 12 by default, automatic DX9 fallback; render scale, HDR",
+          "src": "https://swgsecura.bmcstudios.org/"
+        },
+        "ui-scale": {
+          "v": "custom",
+          "note": "Native 4K and 1080p UI",
+          "src": "https://swgsecura.bmcstudios.org/"
+        }
+      }
     },
     {
       "id": "swgplus",
@@ -585,6 +2459,34 @@
       "links": {
         "site": "https://swgplus.eu/",
         "discord": "https://discord.gg/nD57Y3Kk4t"
+      },
+      "highlights": [
+        "New playable species",
+        "Atmospheric flight",
+        "Underwater zones",
+        "Rare loot system"
+      ],
+      "features": {
+        "atmo-flight": {
+          "v": "custom",
+          "note": "Atmospheric flight listed on the Discord listing",
+          "src": "https://discord.me/swgplus"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Underwater zones listed; site geo-blocked, unverified",
+          "src": "https://discord.me/swgplus"
+        },
+        "species": {
+          "v": "custom",
+          "note": "New playable species (not named)",
+          "src": "https://discord.me/swgplus"
+        },
+        "monetisation": {
+          "v": "no",
+          "note": "States no pay-to-win; donation model not stated",
+          "src": "https://discord.me/swgplus"
+        }
       }
     },
     {
@@ -597,8 +2499,74 @@
       "source": "closed",
       "summary": "Built on SWG-Source, moving to a 64-bit core. NGE with a custom ruleset.",
       "links": {
-        "site": "https://swgremastered.com/"
-      }
+        "site": "https://swgremastered.com/",
+        "github": "https://github.com/swgremastered"
+      },
+      "highlights": [
+        "NGE base with combat and movement reworked to feel like classic play",
+        "Launcher downloads all game files (~8.5 GB)",
+        "64-bit core port in progress",
+        "Free: no subscription, Patreon or shop"
+      ],
+      "features": {
+        "jtl": {
+          "v": "planned",
+          "note": "Roadmap lists space flight 'down the line'; FAQ lists it as current",
+          "src": "https://swgremastered.com/roadmap/"
+        },
+        "professions": {
+          "v": "planned",
+          "note": "NGE combat professions now; skill-based professions on the roadmap",
+          "src": "https://swgremastered.com/roadmap/"
+        },
+        "combat": {
+          "v": "custom",
+          "note": "Combat and movement reworked to play like players remember",
+          "src": "https://swgremastered.com/about/"
+        },
+        "jedi": {
+          "v": "custom",
+          "note": "Own unlock and progression path under custom ruleset; details unstated",
+          "src": "https://swgremastered.com/professions/"
+        },
+        "crafting": {
+          "v": "stock",
+          "note": "Classic crafting with four trader specialisations",
+          "src": "https://swgremastered.com/professions/"
+        },
+        "housing": {
+          "v": "planned",
+          "note": "Player housing and cities on the roadmap",
+          "src": "https://swgremastered.com/roadmap/"
+        },
+        "monetisation": {
+          "v": "no",
+          "note": "Free; no subscription, Patreon or corporate backing",
+          "src": "https://swgremastered.com/about/"
+        },
+        "client-64": {
+          "v": "planned",
+          "note": "64-bit port underway, not complete",
+          "src": "https://swgremastered.com/about/"
+        },
+        "mac-linux": {
+          "v": "planned",
+          "note": "Native macOS launcher planned; Mac via CrossOver meanwhile",
+          "src": "https://swgremastered.com/roadmap/"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "Launcher downloads ~8.5 GB of game files",
+          "src": "https://swgremastered.com/about/"
+        }
+      },
+      "claims": [
+        {
+          "claim": "Has a GitHub",
+          "verdict": "corrected",
+          "note": "The site's GitHub link is broken; github.com/swgremastered exists (May 2026) but only its profile repo is public."
+        }
+      ]
     },
     {
       "id": "old-flurry",
@@ -611,7 +2579,83 @@
       "summary": "SWG-Source NGE server from the same GitHub owner that published SWG 2.0 64-bit. The only named server found shipping that client.",
       "links": {
         "github": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit",
-        "launcher": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher"
+        "launcher": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher",
+        "assets": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+      },
+      "highlights": [
+        "Hoth with Echo Base, player cities, heroic and expedition quests",
+        "Atmospheric flight (QA on Tatooine)",
+        "Elder Jedi profession with lightsaber crafting progression",
+        "Storming the Imperial Castle and Jabba rancor pit content",
+        "Beta 64-bit DirectX 12 client beside the classic 32-bit client",
+        "Seasonal Halloween, Thanksgiving and Life Day content"
+      ],
+      "features": {
+        "atmo-flight": {
+          "v": "custom",
+          "note": "Owned fighters on Tatooine, with time, range and altitude limits",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "new-planets": {
+          "v": "custom",
+          "note": "Hoth with Echo Base, Imperial Stronghold and player cities",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "dungeons": {
+          "v": "custom",
+          "note": "Hoth Imperial Frozen Chamber heroic; Imperial Castle; Jabba rancor pit",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "quests": {
+          "v": "custom",
+          "note": "Hoth adventures with quest journal; repeatable Stronghold expedition",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "events": {
+          "v": "custom",
+          "note": "Halloween, Thanksgiving and Life Day content (Life Day not yet enabled)",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "professions": {
+          "v": "custom",
+          "note": "Standalone Elder Jedi profession with classic skill training",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "housing": {
+          "v": "custom",
+          "note": "Imperial Guild Hall deed; Hoth player cities; custom furniture",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-Assets"
+        },
+        "creatures": {
+          "v": "custom",
+          "note": "Vanguard speeder bikes, M-68 landspeeder, trained rancor mount",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "xp-rate": {
+          "v": "custom",
+          "note": "40x normal stated as a testing rate",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "qol": {
+          "v": "custom",
+          "note": "Buff keeper module (buffs survive zoning, logout, restarts) in author's SWG 2.0 source",
+          "src": "https://github.com/edgewoodnm/SWG-2.0-64-bit-Source"
+        },
+        "client-64": {
+          "v": "custom",
+          "note": "Beta x64 client and launcher; classic 32-bit client kept",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "renderer": {
+          "v": "custom",
+          "note": "DirectX 12 renderer, needs Shader Model 6.0",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        },
+        "own-install": {
+          "v": "no",
+          "note": "Launcher downloads base-game archives (~20 GB disk)",
+          "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
+        }
       }
     }
   ],

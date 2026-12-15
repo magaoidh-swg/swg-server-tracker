@@ -1,0 +1,60 @@
+{
+  "values": {
+    "stock": "Present as in the original game for that era.",
+    "custom": "Present, but modified, extended, or newly made by the server.",
+    "no": "Not present (removed, or not part of this server).",
+    "planned": "Announced or in development, not live yet.",
+    "unknown": "Not stated anywhere we could find."
+  },
+  "groups": [
+    {
+      "id": "content",
+      "name": "World and content",
+      "features": [
+        { "id": "jtl", "name": "Space (JTL)", "desc": "Jump to Lightspeed space flight and combat." },
+        { "id": "atmo-flight", "name": "Atmospheric flight", "desc": "Flying ships over planets (never in retail)." },
+        { "id": "kashyyyk", "name": "Kashyyyk", "desc": "Rage of the Wookiees planet and dungeons." },
+        { "id": "mustafar", "name": "Mustafar", "desc": "Trials of Obi-Wan planet and instances." },
+        { "id": "new-planets", "name": "New planets / zones", "desc": "Planets or zones never in retail at this era (e.g. Hoth, Bespin, Nal Hutta)." },
+        { "id": "dungeons", "name": "New dungeons / bosses", "desc": "New or reworked instances, heroics, world bosses." },
+        { "id": "quests", "name": "New quests / story", "desc": "New questlines, storylines or themeparks." },
+        { "id": "events", "name": "Live events", "desc": "Staff-run or scripted world events." }
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Systems",
+      "features": [
+        { "id": "professions", "name": "Professions", "desc": "Changes to the profession set: new professions, reworks, or a classless system." },
+        { "id": "combat", "name": "Combat", "desc": "Combat system changes beyond the era's original (e.g. CU-style combat on NGE)." },
+        { "id": "jedi", "name": "Jedi unlock", "desc": "How Jedi is unlocked and progressed." },
+        { "id": "frs", "name": "Force Ranking (FRS)", "desc": "Enclave / Force Ranking System." },
+        { "id": "gcw-pvp", "name": "GCW / PvP", "desc": "Galactic Civil War, factions, battlefields, PvP rules." },
+        { "id": "species", "name": "Playable species", "desc": "New playable species beyond retail (e.g. Chiss)." },
+        { "id": "crafting", "name": "Crafting / resources", "desc": "Crafting, resources or economy changes." },
+        { "id": "housing", "name": "Housing / cities", "desc": "Player housing, decoration, city changes." },
+        { "id": "creatures", "name": "Pets / mounts / vehicles", "desc": "Creature handler, beast master, mounts, vehicles, familiars." }
+      ]
+    },
+    {
+      "id": "rules",
+      "name": "Rules and quality of life",
+      "features": [
+        { "id": "xp-rate", "name": "XP rate", "desc": "Boosted or standard XP. Note the multiplier if stated." },
+        { "id": "qol", "name": "QoL changes", "desc": "Convenience changes (travel, inventory, UI helpers, etc.)." },
+        { "id": "monetisation", "name": "Donations / shop", "desc": "Donations, subscriptions or a cash shop, and what they give." }
+      ]
+    },
+    {
+      "id": "client",
+      "name": "Client and tech",
+      "features": [
+        { "id": "client-64", "name": "64-bit client", "desc": "Ships or supports a 64-bit client." },
+        { "id": "renderer", "name": "Modern renderer", "desc": "DX12, Vulkan or other renderer beyond the original D3D9." },
+        { "id": "ui-scale", "name": "UI scaling", "desc": "Interface scaling for high resolutions." },
+        { "id": "mac-linux", "name": "Mac / Linux", "desc": "Native or supported play on macOS or Linux." },
+        { "id": "own-install", "name": "Needs own SWG install", "desc": "stock = you must bring a retail install; no = launcher downloads everything." }
+      ]
+    }
+  ]
+}

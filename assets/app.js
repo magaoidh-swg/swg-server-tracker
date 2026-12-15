@@ -1,5 +1,6 @@
 (async function () {
-  const data = await (await fetch('data/servers.json')).json();
+  const [data, feat] = await Promise.all(
+    ['data/servers.json', 'data/features.json'].map(async u => (await fetch(u)).json()));
   const L = data.legend;
   const label = {
     backend: { core3: 'Core3', mmoserver: 'MMOServer (ANH)', 'nge-source': 'NGE source', holocore: 'Holocore', unknown: 'Unknown' },
@@ -52,6 +53,11 @@
   function detail(s) {
     const td = el('td', { colspan: '7' });
     td.append(el('p', {}, s.summary));
+    if (s.highlights && s.highlights.length) {
+      const hl = el('ul', { class: 'highlights' });
+      for (const h of s.highlights) hl.append(el('li', {}, h));
+      td.append(el('p', {}, el('strong', {}, 'What stands out')), hl);
+    }
     if (s.launched) td.append(el('p', {}, el('strong', {}, 'Launched: '), s.launched));
     const links = el('ul', { class: 'links' });
     for (const [k, url] of Object.entries(s.links || {}))
@@ -73,10 +79,12 @@
     for (const key of ['backend', 'era', 'status', 'source']) f[key] = document.getElementById('f-' + key).value;
     tbody.replaceChildren();
     let n = 0;
+    const shown = [];
     for (const s of servers) {
       if (Object.entries(f).some(([k, v]) => v && s[k] !== v)) continue;
       if (q && !(s.name + ' ' + s.summary + ' ' + s.client).toLowerCase().includes(q)) continue;
       n++;
+      shown.push(s);
       const row = el('tr', { class: 'row', tabindex: '0', 'aria-expanded': 'false' },
         el('td', {}, s.name),
         el('td', {}, label.backend[s.backend]),
@@ -95,7 +103,54 @@
       tbody.append(row, d);
     }
     document.getElementById('count').textContent = `${n} of ${servers.length} servers`;
+    renderMatrix(shown);
   }
+
+  // Feature matrix: one row per server (same filters as the table), one column per feature.
+  const mark = { stock: '✓', custom: '★', no: '–', planned: '…', unknown: '' };
+  const vLabel = { stock: 'Stock', custom: 'Custom', no: 'No', planned: 'Planned', unknown: 'Unknown' };
+  const groupSel = document.getElementById('m-group');
+  for (const g of feat.groups) groupSel.append(el('option', { value: g.id }, g.name));
+  groupSel.addEventListener('change', () => render());
+  const mlegend = document.getElementById('m-legend');
+  for (const [v, text] of Object.entries(feat.values))
+    mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-' + v }, mark[v] || '·'), ' ' + vLabel[v], el('span', { class: 'sr' }, ': ' + text)));
+  const info = document.getElementById('m-info');
+
+  function renderMatrix(list) {
+    const groups = feat.groups.filter(g => !groupSel.value || g.id === groupSel.value);
+    const table = document.getElementById('matrix');
+    const head1 = el('tr', {}, el('th', { class: 'stick', rowspan: '2', scope: 'col' }, 'Server'));
+    const head2 = el('tr');
+    for (const g of groups) {
+      head1.append(el('th', { colspan: String(g.features.length), class: 'grp', scope: 'colgroup' }, g.name));
+      for (const f of g.features) head2.append(el('th', { class: 'feat', scope: 'col', title: f.desc }, el('span', {}, f.name)));
+    }
+    const body = el('tbody');
+    for (const s of list) {
+      const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row' }, s.name,
+        el('span', { class: 'sub' }, label.era[s.era] + ' · ' + label.backend[s.backend])));
+      for (const g of groups) for (const f of g.features) {
+        const c = (s.features || {})[f.id] || { v: 'unknown' };
+        const td = el('td', { class: 'cell', title: vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v }, mark[c.v]));
+        if (c.v !== 'unknown') {
+          td.tabIndex = 0;
+          const show = () => {
+            const kids = [el('strong', {}, s.name + ' · ' + f.name + ': '), vLabel[c.v]];
+            if (c.note) kids.push(' — ' + c.note);
+            if (c.src) kids.push(' ', el('a', { href: c.src, rel: 'noopener' }, 'source'));
+            info.replaceChildren(...kids);
+          };
+          td.addEventListener('click', show);
+          td.addEventListener('keydown', e => { if (e.key === 'Enter') show(); });
+        }
+        tr.append(td);
+      }
+      body.append(tr);
+    }
+    table.replaceChildren(el('thead', {}, head1, head2), body);
+  }
+
   render();
 
   const byId = Object.fromEntries(data.servers.map(s => [s.id, s.name]));

@@ -111,3 +111,33 @@ td.quick a { margin-right: 6px; }
 .legend dd { margin: 0 0 6px; color: var(--muted); }
 
 footer { color: var(--muted); font-size: 0.85rem; padding-top: 32px; padding-bottom: 40px; border-top: 1px solid var(--border); margin-top: 48px; }
+
+/* Feature matrix */
+.matrix-scroll { max-height: 75vh; }
+table.matrix { width: auto; font-size: 0.85rem; }
+.matrix th, .matrix td { border-bottom: 1px solid var(--border); padding: 6px 8px; }
+.matrix thead th { position: sticky; background: var(--surface); z-index: 2; }
+.matrix thead tr:first-child th { top: 0; }
+.matrix thead tr:nth-child(2) th { top: 31px; }
+.matrix th.grp { text-align: center; border-left: 1px solid var(--border); text-transform: none; letter-spacing: 0; color: var(--text); font-size: 0.82rem; }
+.matrix th.feat { vertical-align: bottom; height: 130px; padding: 4px 2px; white-space: nowrap; text-transform: none; letter-spacing: 0; font-weight: 500; }
+.matrix th.feat span { writing-mode: vertical-rl; transform: rotate(180deg); display: inline-block; }
+.matrix th.stick { position: sticky; left: 0; background: var(--surface); z-index: 3; text-align: left; min-width: 180px; text-transform: none; letter-spacing: 0; color: var(--text); font-size: 0.88rem; }
+.matrix thead th.stick { z-index: 4; vertical-align: bottom; }
+.matrix tbody th.stick { font-weight: 600; }
+.matrix .sub { display: block; font-weight: 400; color: var(--muted); font-size: 0.75rem; }
+.matrix td.cell { text-align: center; min-width: 30px; }
+.matrix td.cell[tabindex] { cursor: pointer; }
+.matrix td.cell:hover, .matrix td.cell:focus-visible { background: var(--row-hover); outline: none; }
+.mk { display: inline-block; width: 22px; height: 22px; line-height: 22px; border-radius: 5px; font-weight: 700; text-align: center; }
+.mk-custom { background: var(--accent); color: var(--surface); }
+.mk-stock { color: var(--confirmed); border: 1px solid var(--confirmed); }
+.mk-no { color: var(--muted); }
+.mk-planned { color: var(--dev); border: 1px dashed var(--dev); }
+.mk-unknown { background: transparent; }
+.m-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.88rem; color: var(--muted); }
+.mk-item .mk { width: 20px; height: 20px; line-height: 20px; }
+.mk-item .mk-unknown { border: 1px dotted var(--border); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.m-info { min-height: 1.5em; font-size: 0.92rem; }
+.highlights { margin: 0 0 10px; padding-left: 20px; }

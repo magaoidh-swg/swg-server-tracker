@@ -46,3 +46,18 @@ if (process.argv.includes('--check')) {
   writeFileSync('README.md', next);
   console.log('README.md updated.');
 }
+
+// MATRIX.md: one table per feature group, servers as rows.
+const feat = JSON.parse(readFileSync('data/features.json', 'utf8'));
+const mk = { stock: '✅', custom: '⭐', no: '➖', planned: '🕒' };
+let m = `# Feature matrix\n\nWhat each server has changed or added compared to the original game of its era.\nGenerated from \`data/servers.json\` and \`data/features.json\` (checked ${data.updated}).\nThe [website](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) shows the notes and sources for every cell.\n\n`;
+m += Object.entries(feat.values).map(([v, t]) => `${mk[v] || '(blank)'} **${v}**: ${t}`).join('  \n') + '\n';
+const order = data.servers;
+for (const g of feat.groups) {
+  m += `\n## ${g.name}\n\n| Server | ${g.features.map(f => f.name).join(' | ')} |\n|---|${g.features.map(() => ':-:').join('|')}|\n`;
+  for (const s of order) m += `| ${cell(s.name)} | ${g.features.map(f => mk[(s.features || {})[f.id]?.v] || '').join(' | ')} |\n`;
+}
+const prevM = (() => { try { return readFileSync('MATRIX.md', 'utf8'); } catch { return ''; } })();
+if (process.argv.includes('--check')) {
+  if (prevM !== m) { console.error('MATRIX.md is out of date. Run: node scripts/build-readme.mjs'); process.exit(1); }
+} else writeFileSync('MATRIX.md', m);
