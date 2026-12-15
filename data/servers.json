@@ -508,8 +508,8 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "clientShort": "SOE 14.1 (32-bit); 64-bit optional",
-      "client": "Original SOE 14.1 client (32-bit) by default; a 64-bit swg-ninja preview client is optional + .NET launcher",
+      "clientShort": "SOE 14.1 (32-bit); 64-bit becoming required",
+      "client": "Original SOE 14.1 client (32-bit) today; a 64-bit client (release candidate, Dec 2026) is staged by the launcher and will become required + .NET launcher",
       "source": "public",
       "summary": "Pre-CU with custom professions, combat, PvP, Jedi, worlds and crafting. Repo is a public AGPL snapshot of Core3 + Lua + engine3; its CI builds the swg-ninja client. Commits come largely from an automated 'Vlu Core3 Developer' identity on codex/* branches.",
       "links": {
@@ -616,7 +616,7 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "Optional 64-bit swg-ninja preview client; default is 32-bit",
+          "note": "64-bit client release candidate (built 2026-12-13) installed by the launcher; its notes say the old client cannot log in once it is required (checked 2026-12-15).",
           "src": "https://vlusbountyhunters.github.io/download.html"
         },
         "own-install": {
@@ -683,7 +683,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "clientShort": "SOE 14.1 (32-bit, patched)",
+      "clientShort": "SOE 14.1 (32-bit, patched); 64-bit preview",
       "client": "Original SOE 14.1 client (32-bit, 7 bytes patched) with a repacked data set + Electron launcher; 64-bit preview separate",
       "source": "closed",
       "summary": "Modern Pre-CU with a custom third faction and custom content.",
@@ -788,8 +788,8 @@
           "src": "https://swguprising.com/#support-us"
         },
         "client-64": {
-          "v": "planned",
-          "note": "64-bit launcher in preview alongside 32-bit launcher 0.7.46",
+          "v": "custom",
+          "note": "64-bit client preview (Dec 2026) offered next to the 32-bit live client.",
           "src": "https://swguprising.com/#download"
         },
         "renderer": {
@@ -3063,7 +3063,7 @@
         "date": "2026-12-15",
         "method": "Installed the official launcher with a Beyond account and read the downloaded files (PE headers, version resources, strings, file list). Nothing was decompiled or decrypted.",
         "findings": [
-          "SwgClient_r.exe is 32-bit (x86), linked 3 Dec 2026, version resource \"2.0b\".",
+          "SwgClient_r.exe is 32-bit (x86), linked 3 Dec 2026, version resource \"2.0b\". It installs to a folder named Win64, but the program itself is 32-bit.",
           "Network version 20261030-17:25: Beyond's own protocol stamp, not the SOE NGE (20100225-17:43), CU or Pre-CU one.",
           "Has the NGE interface: Expertise, Roadmap, Collections, Buff Builder, TCG and Incubator classes.",
           "Direct3D 9 only (gl05–gl07 raster plugins); no D3D11/12, Vulkan or DXVK.",
@@ -3492,7 +3492,7 @@
         "date": "2026-12-15",
         "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
         "findings": [
-          "Client: the copy we inspected was a rebuilt retail NGE exe, 32-bit, build stamp 2025-12-11, extended by LegendsExt.dll. That was an old install: Legends switched to a 64-bit client on 26 Oct 2026 and no longer ships the 32-bit one.",
+          "Client: the copy we inspected was 32-bit (built 2025-12-11) because our install was last patched on 2026-02-01; launcher 3.1 updated itself on 2026-12-15 but has not downloaded the new client yet. Legends has shipped only a 64-bit client since 2026-10-26.",
           "Renderer (old 32-bit install): rebuilt gl05-07 (D3D9); not re-checked on the 64-bit client",
           "140 custom archives",
           "Launcher: SWG Legends Launcher 2.91 (Java/JavaFX, bundled JRE), downloads the full game"

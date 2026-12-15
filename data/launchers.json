@@ -505,7 +505,7 @@
       "dependencies": [],
       "systemComponents": [],
       "image": "assets/launchers/shadow-of-mandalore.webp",
-      "note": "Delivered as a WiX Burn installer bundle that unpacks a self-contained .NET 8 application; the runtime files sit next to the executable. Points at an existing pre-CU game folder and ships a 64-bit client.",
+      "note": "Delivered as a WiX Burn installer bundle that unpacks a self-contained .NET 8 application, branded \"SWG Talon Launcher\" inside (installed as \"Vlu Launcher\"). Points at an existing Pre-CU game folder and stages a 64-bit client.",
       "facts": {
         "runtime": ".NET 8.0.31 (bundled)",
         "runtimeReleased": "2026",
