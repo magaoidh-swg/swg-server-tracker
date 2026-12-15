@@ -84,7 +84,7 @@ verified.
 | **SWG Infinity** | Pre-CU | Pre-CU client (32-bit) with DXVK + Tauri launcher with anti-cheat | Live | 🔴 Closed | [site](https://www.swginfinity.com/) |
 | **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | 🟢 Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/wCcBs2PWRA) |
 | **SWG Sunfire** | Pre-CU | Pre-CU client | Beta | 🔴 Closed | [site](https://swgsunfire.com/) |
-| **SWG New Beginnings (SWGNB)** | Pre-CU | Own 64-bit Pre-CU 14.1 client with native DX12 (SWGNB64.exe, "SwgClient_r 2.0b"), DLSS/XeSS + SWGNB launcher | In development | 🟡 Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
+| **SWG New Beginnings (SWGNB)** | Pre-CU | Own 64-bit client (SWGNB64.exe, "SwgClient_r 2.0b", likely the SWG 2.0 / SWG-Source code line) set up for the Pre-CU 14.1 protocol; native DX12, DLSS/XeSS | In development | 🟡 Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
 | **CUEmu** | CU: CU emulation built on top of Core3 | Original 32-bit SOE CU client (20051010-17:00) + cuemu patch archive | Beta | 🔴 Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) · [listing](https://mmofolklorist.com/2022/07/the-complete-list-of-star-wars-galaxies-rogue-servers-2022/) |
 
 ### MMOServer (ANH team)
