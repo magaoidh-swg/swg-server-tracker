@@ -1,0 +1,148 @@
+# SWG Server Tracker
+
+**Website: https://magaoidh-swg.github.io/swg-server-tracker/**
+
+A plain list of Star Wars Galaxies private servers: what each one runs on, which client it
+needs, how open its code is, and where to find it.
+
+## Why this exists
+
+There are too many servers to keep track of. In 2026 alone, new servers launched, old ones
+went quiet, SWGEmu announced it was closing Finalizer, and several teams started shipping
+their own 64-bit clients. Much of this new work is built with AI coding tools, which makes it
+faster to start a server and harder to tell what each one actually is.
+
+Most server pages describe themselves in marketing terms. What players and developers usually
+want to know is simpler:
+
+- Is it **Pre-CU, CU, NGE**, or a mix?
+- Is it built on **SWGEmu Core3** or on the **NGE source** (SWG-Source)?
+- Which **client** do I need, and is it the official one or a rebuilt one?
+- Is the **source public**?
+- Is it **live**, in development, or gone?
+
+This repo answers those questions in one table, with links to each project's own site, wiki and
+Discord, and a note on which claims we checked and how.
+
+For a wider take on why the scene keeps fragmenting (teams rebuilding the same JTL, client and
+planet work in private, and paying for it separately), read
+[An open letter to the SWG community](https://www.reddit.com/r/swg/comments/1yhqrlo/an_open_letter_to_the_swg_community/)
+on r/swg (December 2026). It argues for building in the open, building modules instead of
+forks, and working toward one modern client. The
+[r/swg wiki](https://www.reddit.com/r/swg/wiki/index/) keeps another list of servers.
+
+## The two families
+
+The game's network protocol splits the scene in two, and a client only works with one side:
+
+| | Core3 family | NGE-source family |
+|---|---|---|
+| Server | [SWGEmu Core3](https://github.com/swgemu/Core3) (C++ and Lua), a clean-room emulator, AGPL-3.0 | [SWG-Source](https://github.com/SWG-Source), built from SOE's leaked NGE server code |
+| Era it starts from | Pre-CU (Publish 14.1) | NGE (the final live game) |
+| Client | Official 14.1 client, or the rebuilt [swg-ninja client](https://gitlab.com/swgninja/swg-ninja-client) | SWG-Source client, or a server's own 64-bit build |
+| Typical custom work | JTL, new planets, Jedi changes, QoL | CU or Pre-CU style combat and skills on NGE content, 64-bit clients |
+
+Two CU-era projects sit apart: [CUEmu](https://cuemu.com/) (backend not stated) and
+[ProjectSWG](https://projectswg.com/) (its own Kotlin/Java emulator, Holocore).
+
+## Servers and clients
+
+Status was checked on the date below. Select a row on the
+[website](https://magaoidh-swg.github.io/swg-server-tracker/) for a summary and the claims we
+verified.
+
+<!-- tables:start -->
+
+### SWGEmu Core3 based
+
+| Server | Era | Client | Status | Source | Links |
+|---|---|---|---|---|---|
+| **SWGEmu (Finalizer)** | Pre-CU | Official Pre-CU 14.1 client | Closing | Public | [site](https://www.swgemu.com/) · [source](https://github.com/swgemu/Core3) · [news](https://massivelyop.com/2026/12/09/swgemu-finalizer-ends-development-for-financial-reasons-but-passes-the-pre-cu-torch-to-swg-new-foundations/) |
+| **SWG New Foundations (SWGNFS)** | Pre-CU | NFS's own upgraded Pre-CU 14.1 client (new assets and systems) | In development | Closed | [site](https://www.swgnfs.com/) · [about](https://swgnfs.com/about) · [youtube](https://www.youtube.com/@SWGNFS) |
+| **SWG Reckoning** | Pre-CU | Original SOE install + Reckoning launcher | Live | Public | [site](https://swgreckoning.com/) · [source](https://bitbucket.org/reck-dev-team/reckoning-core3) |
+| **SWG Genesis** | Pre-CU | An Empire Divided install + Genesis launcher | Dormant | Public | [site](https://swggenesis.com/) · [source](https://github.com/SWGGenesis/ServerRepo) · [discord](https://discord.gg/X3FyPUaKmE) |
+| **Shadow of Mandalore** | Pre-CU | swg-ninja rebuilt Pre-CU client (64-bit), bundled with the SOM launcher | Live | Public | [site](https://vlusbountyhunters.github.io/) · [site2](https://shadowofmandalore.com/) · [source](https://github.com/VluDagoth/SWG-Shadow-of-Mandalore) · [discord](https://discord.com/invite/QHnMDWVKwp) |
+| **SWG Uprising** | Pre-CU | Pre-CU client + 64-bit Uprising launcher | Live | Closed | [site](https://swguprising.com/) · [discord](https://discord.gg/MP4BMmtmtV) |
+| **Outer Rim** | Pre-CU | Pre-CU client + launcher | Live | Closed | [site](https://outerrim.gg/portal/) · [discord](https://discord.gg/naQPHuKVa8) |
+| **Bellum Gero** | Pre-CU | Pre-CU client + launcher | Live | Closed | [site](http://bellumgero.net/) · [discord](https://discord.gg/jSsR2hQZGw) |
+| **Empire in Flames** | Pre-CU | Pre-CU client + launcher | Live | Closed | [site](https://www.empireinflames.com/) |
+| **SWG: Rebirth** | Pre-CU | Pre-CU client; experimental 64-bit Vulkan client (D3D9 fallback) | Unknown | Closed | [site](https://jkursg.com/swgslauncher/) |
+| **SWG Awakening** | Pre-CU | Pre-CU client + launcher | Live | Closed | [site](https://swgawakening.com/portal) · [discord](https://discord.gg/QxQSXwY) |
+| **SWG Infinity** | Pre-CU | Pre-CU 14.1 client + launcher | Live | Closed | [site](https://www.swginfinity.com/) |
+| **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/Bec9e73gEr) |
+| **SWG Sunfire** | Pre-CU | Pre-CU client | Beta | Closed | [site](https://swgsunfire.com/) |
+
+### Backend not stated
+
+| Server | Era | Client | Status | Source | Links |
+|---|---|---|---|---|---|
+| **SWG Lost Era** | Pre-CU | Not stated | In development | Closed | [site](https://www.swglostera.com/) · [discord](https://discord.gg/2F5tuKgKgE) |
+| **SWG New Beginnings (SWGNB)** | Pre-CU | 'Modernized client' + SWGNB installer | In development | Partial | [site](https://swgnb.com/) · [github](https://github.com/SWGNB) · [discord](https://discord.gg/VfsU5rYXaB) |
+| **CUEmu** | CU | CU-era client + CUEmu launcher | Beta | Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) |
+
+### Holocore (ProjectSWG)
+
+| Server | Era | Client | Status | Source | Links |
+|---|---|---|---|---|---|
+| **ProjectSWG (Holocore)** | CU | Not stated (CU-era client + PSWG launcher) | Offline | Public | [site](https://projectswg.com/) · [source](https://github.com/ProjectSWGCore/Holocore) · [discord](https://discord.gg/BWhBx4F) |
+
+### NGE source based (SWG-Source and the leaked NGE code)
+
+| Server | Era | Client | Status | Source | Links |
+|---|---|---|---|---|---|
+| **SWG Restoration III** | Hybrid | Restoration launcher: own 64-bit client, experimental DX12 | Live | Closed | [site](https://swgr.org/) · [about](https://swgr.org/about/) · [wiki](https://swgr.org/wiki/) · [discord](https://swgr.org/discord) · [github](https://github.com/RestoSWG) |
+| **SWG Beyond** | NGE | Beyond launcher; new client with UI scaling announced Jul 2026 | Live | Closed | [site](https://swgbeyond.com/) · [wiki](https://wiki.swgbeyond.com/) · [discord](https://discord.gg/ycuQZqA) |
+| **SWG Evolve** | Hybrid | Own 64-bit client (x64/ARM64, Vulkan, native Linux and macOS) + Evolve launcher | Live | Partial | [site](https://swgevolve.com/) · [wiki](https://swgevolve.com/wiki) · [github](https://github.com/SWGEvolve) · [discord](https://discord.gg/P2XmhjS7ZM) |
+| **SWG Legends** | NGE | Legends launcher (NGE client); 64-bit client in internal testing | Live | Closed | [site](https://swglegends.com/) · [wiki](https://swglegends.com/wiki) · [github](https://github.com/SWGLegends) · [discord](https://discord.gg/swg-legends) |
+| **SWG Secura (BMC Studios)** | Hybrid | Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher | Live | Closed | [site](https://swgsecura.bmcstudios.org/) · [wiki](https://swgsecura-wiki.bmcstudios.org/) · [discord](https://discord.com/invite/VmdjBWQTNE) |
+| **SWG Plus (formerly Havelon)** | NGE | Not verified | Unknown | Closed | [site](https://swgplus.eu/) · [discord](https://discord.gg/nD57Y3Kk4t) |
+| **SWG Remastered** | NGE | Remastered launcher (Windows 10/11 64-bit) | Live | Closed | [site](https://swgremastered.com/) |
+| **SWG Old Flurry** | NGE | SWG 2.0 64-bit DX12 client (beta) | Beta | Partial | [github](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit) · [launcher](https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher) |
+
+### Clients
+
+| Client | Era | Build | Source | Used by |
+|---|---|---|---|---|
+| Official Pre-CU 14.1 client (SOE, 2005) | Pre-CU | 32-bit, D3D9 | Closed | SWGEmu (Finalizer), SWG Reckoning, SWG Genesis, SWG Awakening, SWG Infinity |
+| [swg-ninja client](https://gitlab.com/swgninja/swg-ninja-client) | Pre-CU | 64-bit (and 32-bit), D3D9 with optional Vulkan via DXVK | Public | Shadow of Mandalore |
+| NFS 14.1 Upgraded | Pre-CU | Not stated | Closed | SWG New Foundations (SWGNFS) |
+| [SWG-Source client (client-tools)](https://github.com/SWG-Source/client-tools) | NGE | 32-bit (VS2013); x64 build merged Nov 2026 | Public |  |
+| [SWG 2.0 64-bit (Malakai)](https://github.com/edgewoodnm/SWG-2.0-64-bit-Source) | NGE | 64-bit, native DX12 (fallback D3D9On12 / Vulkan) | Public | SWG Old Flurry |
+| Server-specific 64-bit NGE clients | NGE | 64-bit, varies (DX12, Vulkan) | Closed | SWG Restoration III, SWG Evolve, SWG Secura (BMC Studios), SWG Legends, SWG Beyond |
+
+_Generated from `data/servers.json` (checked 2026-12-15)._
+<!-- tables:end -->
+
+## Our own work
+
+[magaoidh-swg](https://github.com/magaoidh-swg) is not a public server. We self-host for a small
+group and publish what we can:
+
+- A customised **SWGEmu Core3** server (Pre-CU) with server-driven companions:
+  [swgemu-Core3](https://github.com/magaoidh-swg/swgemu-Core3)
+- A customised **SWG-Source NGE** server:
+  [swgsource-main](https://github.com/magaoidh-swg/swgsource-main)
+- **NGE client fixes**, such as a larger maximum camera zoom, on the 64-bit SWG 2.0 client
+- An **AI dungeon master** that runs events on the server:
+  [openclaw-swg](https://github.com/magaoidh-swg/openclaw-swg)
+
+## Corrections and additions
+
+All data lives in [`data/servers.json`](data/servers.json). The website reads it directly, and
+the tables above are generated from it.
+
+1. Edit `data/servers.json`. Link to a public source for anything you add (the server's own
+   site, a repo, or press coverage).
+2. Run `node scripts/build-readme.mjs` to refresh the README tables.
+3. Open a pull request, or open an issue if you'd rather we make the change.
+
+Only public facts go here: what a project says about itself, what its public repos show, and
+what has been reported. No rumours, leaks or private information.
+
+To preview the site locally, serve the folder (`npx serve .` or `python -m http.server`) and
+open it in a browser; opening `index.html` as a file won't load the data.
+
+## Disclaimer
+
+Unofficial and community-maintained. Star Wars Galaxies is a trademark of its owners, and none
+of the projects listed here are affiliated with them or with this repo.

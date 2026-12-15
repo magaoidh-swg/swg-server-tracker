@@ -1,0 +1,505 @@
+{
+  "updated": "2026-12-15",
+  "legend": {
+    "backend": {
+      "core3": "SWGEmu Core3 (C++ engine3 + Lua). Clean-room emulator, AGPL-3.0.",
+      "nge-source": "Built from SOE's leaked NGE server source, usually via the SWG-Source project.",
+      "holocore": "ProjectSWG Holocore (Kotlin/Java on the JVM). Clean-room emulator, AGPL-3.0.",
+      "unknown": "Not stated by the project."
+    },
+    "era": {
+      "pre-cu": "Pre-Combat Upgrade (Publish 14.1, 2005). The original 32 professions and skill boxes.",
+      "cu": "Combat Upgrade (Publish 23/24, 2005). Levels and CU combat, original professions.",
+      "nge": "New Game Enhancements (2005-2011). Nine iconic professions and expertise.",
+      "hybrid": "Mixes eras, e.g. NGE content with CU-style combat or Pre-CU skills."
+    },
+    "status": {
+      "live": "Public server, open to play.",
+      "beta": "Public or invite beta.",
+      "dev": "In development, not open to the public.",
+      "closing": "Announced shutdown.",
+      "dormant": "Site up, little visible activity.",
+      "offline": "No public server.",
+      "unknown": "Could not confirm."
+    },
+    "source": {
+      "public": "Server source code is public.",
+      "partial": "Some code is public (snapshot, launcher, client or tools), not the running server.",
+      "closed": "No public server source."
+    }
+  },
+  "servers": [
+    {
+      "id": "swgemu",
+      "name": "SWGEmu (Finalizer)",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "closing",
+      "client": "Official Pre-CU 14.1 client",
+      "source": "public",
+      "launched": "Basilisk 2008-ish; Finalizer Dec 2021",
+      "summary": "The original Core3 emulator. Declared 1.0 (complete Publish 14.1 emulation) in April 2025. Basilisk closed Nov 2022; Finalizer and other SWGEmu services go offline 2026-12-31 12:00 EST, handing players to New Foundations.",
+      "links": {
+        "site": "https://www.swgemu.com/",
+        "source": "https://github.com/swgemu/Core3",
+        "news": "https://massivelyop.com/2026/12/09/swgemu-finalizer-ends-development-for-financial-reasons-but-passes-the-pre-cu-torch-to-swg-new-foundations/"
+      },
+      "claims": [
+        { "claim": "Shut down their server", "verdict": "corrected", "note": "Basilisk closed Nov 2022. Finalizer closes 2026-12-31." },
+        { "claim": "Formed New Foundations", "verdict": "confirmed", "note": "Remaining devs moved to the NFS team in 2025; SWGEmu calls it passing the torch." }
+      ]
+    },
+    {
+      "id": "new-foundations",
+      "name": "SWG New Foundations (SWGNFS)",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "dev",
+      "client": "NFS's own upgraded Pre-CU 14.1 client (new assets and systems)",
+      "source": "closed",
+      "launched": "Closed Alpha 1: Oct 2026",
+      "summary": "Pre-CU beyond 14.1, powered by SWGEmu and hosted by SWGRealms. Adds JTL with all nine squadrons, Kashyyyk, Mustafar, a new tutorial hub and a Lok GCW zone. Rebuilding infrastructure after a security incident (Nov 2026).",
+      "links": {
+        "site": "https://www.swgnfs.com/",
+        "about": "https://swgnfs.com/about",
+        "youtube": "https://www.youtube.com/@SWGNFS"
+      },
+      "claims": [
+        { "claim": "NGE / SWG-Source client with Pre-CU content", "verdict": "corrected", "note": "Core3 with a modified Pre-CU 14.1 client. Nothing points to SWG-Source or NGE." },
+        { "claim": "Run by SWGEmu developers", "verdict": "confirmed", "note": "Per SWGEmu's April 2025 announcement; the NFS site itself doesn't say so." }
+      ]
+    },
+    {
+      "id": "reckoning",
+      "name": "SWG Reckoning",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Original SOE install + Reckoning launcher",
+      "source": "public",
+      "launched": "Claims to be the oldest running server without a wipe",
+      "summary": "Pre-CU with added items, quests and features on top of SWGEmu. States AGPL compliance and publishes running costs. Homepage news is mostly from 2023.",
+      "links": {
+        "site": "https://swgreckoning.com/",
+        "source": "https://bitbucket.org/reck-dev-team/reckoning-core3"
+      },
+      "claims": [
+        { "claim": "Pre-CU Core3 custom server", "verdict": "confirmed" },
+        { "claim": "Can't find source", "verdict": "corrected", "note": "Public Bitbucket repo, last commit 2025-03-23." }
+      ]
+    },
+    {
+      "id": "genesis",
+      "name": "SWG Genesis",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "dormant",
+      "client": "An Empire Divided install + Genesis launcher",
+      "source": "public",
+      "summary": "Pre-CU with pre-revamp Jedi, custom FRS, saber TEF and reworked dungeons as end-game content. Site is up; public repos quiet since 2025.",
+      "links": {
+        "site": "https://swggenesis.com/",
+        "source": "https://github.com/SWGGenesis/ServerRepo",
+        "discord": "https://discord.gg/X3FyPUaKmE"
+      },
+      "claims": [
+        { "claim": "Pre-CU Core3 custom server", "verdict": "confirmed" },
+        { "claim": "Looks abandoned", "verdict": "unverified", "note": "ServerRepo last pushed 2025-05-16, tre repo 2025-10-30; site still live." }
+      ]
+    },
+    {
+      "id": "shadow-of-mandalore",
+      "name": "Shadow of Mandalore",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "swg-ninja rebuilt Pre-CU client (64-bit), bundled with the SOM launcher",
+      "source": "public",
+      "summary": "Pre-CU with custom professions, combat, PvP, Jedi, worlds and crafting. Repo is a public AGPL snapshot of Core3 + Lua + engine3; its CI builds the swg-ninja client. Commits come largely from an automated 'Vlu Core3 Developer' identity on codex/* branches.",
+      "links": {
+        "site": "https://vlusbountyhunters.github.io/",
+        "site2": "https://shadowofmandalore.com/",
+        "source": "https://github.com/VluDagoth/SWG-Shadow-of-Mandalore",
+        "discord": "https://discord.com/invite/QHnMDWVKwp"
+      },
+      "claims": [
+        { "claim": "Core3 custom server on the swg-ninja Pre-CU client", "verdict": "confirmed" },
+        { "claim": "Heavily AI-built", "verdict": "confirmed", "note": "Not stated in the README; commit authors and codex/* PR branches indicate agent-driven development." }
+      ]
+    },
+    {
+      "id": "uprising",
+      "name": "SWG Uprising",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Pre-CU client + 64-bit Uprising launcher",
+      "source": "closed",
+      "summary": "Modern Pre-CU with a custom third faction and custom content.",
+      "links": { "site": "https://swguprising.com/", "discord": "https://discord.gg/MP4BMmtmtV" },
+      "claims": [{ "claim": "Core3 based (r/swg wiki)", "verdict": "unverified", "note": "Backend not stated on the site." }]
+    },
+    {
+      "id": "outer-rim",
+      "name": "Outer Rim",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Pre-CU client + launcher",
+      "source": "closed",
+      "summary": "Built on SWGEmu: custom PvE, Jedi progression, full Jump to Lightspeed and QoL. Building Geonosis.",
+      "links": { "site": "https://outerrim.gg/portal/", "discord": "https://discord.gg/naQPHuKVa8" }
+    },
+    {
+      "id": "bellum-gero",
+      "name": "Bellum Gero",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Pre-CU client + launcher",
+      "source": "closed",
+      "summary": "'Classic+' SWGEmu: faster progression (10x XP), custom Jedi content, QoL.",
+      "links": { "site": "http://bellumgero.net/", "discord": "https://discord.gg/jSsR2hQZGw" }
+    },
+    {
+      "id": "empire-in-flames",
+      "name": "Empire in Flames",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Pre-CU client + launcher",
+      "source": "closed",
+      "summary": "Heavily customised SWGEmu server set after the Original Trilogy. Continues the Starsider/Sunrunner lineage; Exar Kun instance added Oct 2026.",
+      "links": { "site": "https://www.empireinflames.com/" }
+    },
+    {
+      "id": "rebirth",
+      "name": "SWG: Rebirth",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "unknown",
+      "client": "Pre-CU client; experimental 64-bit Vulkan client (D3D9 fallback)",
+      "source": "closed",
+      "summary": "Classic Pre-CU built on SWGEmu Core3 with many new systems on top. Its 64-bit client matches swg-ninja's design but the source isn't named.",
+      "links": { "site": "https://jkursg.com/swgslauncher/" }
+    },
+    {
+      "id": "lost-era",
+      "name": "SWG Lost Era",
+      "backend": "unknown",
+      "era": "pre-cu",
+      "status": "dev",
+      "client": "Not stated",
+      "source": "closed",
+      "summary": "Pre-Publish 9 Pre-CU (the earliest era). The site says it is still researching and rebuilding; the r/swg wiki lists it as live.",
+      "links": { "site": "https://www.swglostera.com/", "discord": "https://discord.gg/2F5tuKgKgE" }
+    },
+    {
+      "id": "awakening",
+      "name": "SWG Awakening",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Pre-CU client + launcher",
+      "source": "closed",
+      "launched": "2014",
+      "summary": "Long-running Pre-CU 'powered by SWGEmu'. 12th anniversary in 2026.",
+      "links": { "site": "https://swgawakening.com/portal", "discord": "https://discord.gg/QxQSXwY" }
+    },
+    {
+      "id": "infinity",
+      "name": "SWG Infinity",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "live",
+      "client": "Pre-CU 14.1 client + launcher",
+      "source": "closed",
+      "launched": "2017",
+      "summary": "Pre-CU 14.1 on SWGEmu with custom content; space combat planned.",
+      "links": { "site": "https://www.swginfinity.com/" }
+    },
+    {
+      "id": "stardust",
+      "name": "Stardust 3 - An Empire United",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "dev",
+      "client": "Not stated",
+      "source": "public",
+      "summary": "Highly customised, set in 14 BBY before the Galactic Civil War, with its own combat system. Public Lua repo suggests Core3.",
+      "links": {
+        "site": "https://stardust-swg.com/",
+        "source": "https://github.com/levarrishawk/Stardust-3",
+        "discord": "https://discord.gg/Bec9e73gEr"
+      }
+    },
+    {
+      "id": "sunfire",
+      "name": "SWG Sunfire",
+      "backend": "core3",
+      "era": "pre-cu",
+      "status": "beta",
+      "client": "Pre-CU client",
+      "source": "closed",
+      "summary": "Pre-CU with custom planets and assets. Credits the Sunrunner 2 and Tarkin's Revenge teams; waiting on SWGEmu JTL.",
+      "links": { "site": "https://swgsunfire.com/" }
+    },
+    {
+      "id": "new-beginnings",
+      "name": "SWG New Beginnings (SWGNB)",
+      "backend": "unknown",
+      "era": "pre-cu",
+      "status": "dev",
+      "client": "'Modernized client' + SWGNB installer",
+      "source": "partial",
+      "summary": "Pre-CU with custom content (Hoth, familiars, podracer and other vehicles, structure management UI). Hiring Lua scripters, which hints at Core3.",
+      "links": {
+        "site": "https://swgnb.com/",
+        "github": "https://github.com/SWGNB",
+        "discord": "https://discord.gg/VfsU5rYXaB"
+      },
+      "claims": [
+        { "claim": "SWG-Source NGE client with Pre-CU content", "verdict": "unverified", "note": "Pre-CU is confirmed; nothing names SWG-Source or the NGE client." },
+        { "claim": "Can't find GitHub", "verdict": "corrected", "note": "github.com/SWGNB exists with one installer repo." }
+      ]
+    },
+    {
+      "id": "cuemu",
+      "name": "CUEmu",
+      "backend": "unknown",
+      "era": "cu",
+      "status": "beta",
+      "client": "CU-era client + CUEmu launcher",
+      "source": "closed",
+      "summary": "Full emulation of CU as it was live (Publish 23 baseline): Jedi, JTL, RotW, ToOW; no NGE content, TCG or bonus XP. Status page: 203 of 210 features (97%), Nov 2026.",
+      "links": {
+        "site": "https://cuemu.com/",
+        "status": "https://cuemu.com/status",
+        "gitlab": "https://gitlab.com/CUEmu",
+        "discord": "https://discord.com/invite/RJ6eEsW"
+      },
+      "claims": [
+        { "claim": "Based on Core3", "verdict": "unverified", "note": "Not stated. Close ties to SWGRealms/NFS (Core3 hosts) are indirect evidence only." },
+        { "claim": "Custom NGE client to run CU", "verdict": "unverified", "note": "Nothing public found." },
+        { "claim": "No source code", "verdict": "confirmed", "note": "GitLab has only a 2020 launcher; GitHub org is empty." }
+      ]
+    },
+    {
+      "id": "projectswg",
+      "name": "ProjectSWG (Holocore)",
+      "backend": "holocore",
+      "era": "cu",
+      "status": "offline",
+      "client": "Not stated (CU-era client + PSWG launcher)",
+      "source": "public",
+      "summary": "Independent CU (Publish 23/24) emulator in Kotlin/Java. Public TestCenter sunset May 2025 for low player numbers. Development comes in bursts (56 commits Sep 2026); 7-person team.",
+      "links": {
+        "site": "https://projectswg.com/",
+        "source": "https://github.com/ProjectSWGCore/Holocore",
+        "discord": "https://discord.gg/BWhBx4F"
+      },
+      "claims": [
+        { "claim": "CU emulator, Kotlin/Java backend", "verdict": "confirmed" },
+        { "claim": "Mostly abandoned", "verdict": "corrected", "note": "Active in bursts; there is no public server right now." },
+        { "claim": "Uses the official CU client", "verdict": "unverified" }
+      ]
+    },
+    {
+      "id": "restoration",
+      "name": "SWG Restoration III",
+      "backend": "nge-source",
+      "era": "hybrid",
+      "status": "live",
+      "client": "Restoration launcher: own 64-bit client, experimental DX12",
+      "source": "closed",
+      "launched": "Early access May 2021; Publish 1.0 Oct 2022",
+      "summary": "NGE content and expansions (incl. JTL) with CU-like combat. Custom species, GCW, Jedi unlock, a Force path and city customisation.",
+      "links": {
+        "site": "https://swgr.org/",
+        "about": "https://swgr.org/about/",
+        "wiki": "https://swgr.org/wiki/",
+        "discord": "https://swgr.org/discord",
+        "github": "https://github.com/RestoSWG"
+      },
+      "claims": [
+        { "claim": "NGE client with CU + custom content", "verdict": "confirmed", "note": "Built on the NGE source; SWG-Source by name is not stated." },
+        { "claim": "GitHub mostly empty", "verdict": "confirmed", "note": "Two tool repos, last pushed Jan 2022." }
+      ]
+    },
+    {
+      "id": "beyond",
+      "name": "SWG Beyond",
+      "backend": "nge-source",
+      "era": "nge",
+      "status": "live",
+      "client": "Beyond launcher; new client with UI scaling announced Jul 2026",
+      "source": "closed",
+      "launched": "2019",
+      "summary": "Customised NGE: Hoth PvP battlefield, challenge modes, atmospheric flight, Jedi rework, Chiss, familiars, Vanguard profession.",
+      "links": {
+        "site": "https://swgbeyond.com/",
+        "wiki": "https://wiki.swgbeyond.com/",
+        "discord": "https://discord.gg/ycuQZqA"
+      },
+      "claims": [
+        { "claim": "SWG-Source NGE + custom content", "verdict": "confirmed", "note": "NGE source confirmed; SWG-Source by name not stated." },
+        { "claim": "Can't find GitHub", "verdict": "confirmed", "note": "Only an empty third-party launcher repo." }
+      ]
+    },
+    {
+      "id": "evolve",
+      "name": "SWG Evolve",
+      "backend": "nge-source",
+      "era": "hybrid",
+      "status": "live",
+      "client": "Own 64-bit client (x64/ARM64, Vulkan, native Linux and macOS) + Evolve launcher",
+      "source": "partial",
+      "launched": "2023",
+      "summary": "Classless: 20+ CU-inspired skill trees inside the NGE expertise system, Jedi unlock and FRS, level 90 content. Server moved to 64-bit. GitHub has src/dsrc/client repos forked from SWG-Titan, crediting SWG-Source.",
+      "links": {
+        "site": "https://swgevolve.com/",
+        "wiki": "https://swgevolve.com/wiki",
+        "github": "https://github.com/SWGEvolve",
+        "discord": "https://discord.gg/P2XmhjS7ZM"
+      },
+      "claims": [
+        { "claim": "SWG-Source NGE + custom", "verdict": "corrected", "note": "SWG-Source confirmed, but it ships its own 64-bit client and plays as a classless CU-inspired hybrid, not stock NGE." }
+      ]
+    },
+    {
+      "id": "legends",
+      "name": "SWG Legends",
+      "backend": "nge-source",
+      "era": "nge",
+      "status": "live",
+      "client": "Legends launcher (NGE client); 64-bit client in internal testing",
+      "source": "closed",
+      "launched": "Feb 2016 (Omega)",
+      "summary": "The largest NGE server (~550 online when checked). Bespin and Cloud City, farming and ranching, Jedi themepark, restored NPC AI.",
+      "links": {
+        "site": "https://swglegends.com/",
+        "wiki": "https://swglegends.com/wiki",
+        "github": "https://github.com/SWGLegends",
+        "discord": "https://discord.gg/swg-legends"
+      },
+      "claims": [
+        { "claim": "SWG-Source NGE client + custom content", "verdict": "confirmed", "note": "NGE confirmed; SWG-Source by name not stated." },
+        { "claim": "Empty GitHub", "verdict": "corrected", "note": "One repo: a fork of SWG-Source/client-assets." }
+      ]
+    },
+    {
+      "id": "secura",
+      "name": "SWG Secura (BMC Studios)",
+      "backend": "nge-source",
+      "era": "hybrid",
+      "status": "live",
+      "client": "Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher",
+      "source": "closed",
+      "launched": "2024",
+      "summary": "NGE content with the Pre-CU skill system (150 skill points, skill boxes, no expertise). Two galaxies (Horizon, Origins). Chiss, Nal Hutta, atmospheric flight, Merchant profession.",
+      "links": {
+        "site": "https://swgsecura.bmcstudios.org/",
+        "wiki": "https://swgsecura-wiki.bmcstudios.org/",
+        "discord": "https://discord.com/invite/VmdjBWQTNE"
+      },
+      "claims": [
+        { "claim": "SWG-Source NGE client with CU + custom", "verdict": "corrected", "note": "NGE with Pre-CU skills, not CU. Ships its own 64-bit DX12 client." },
+        { "claim": "Can't find GitHub", "verdict": "confirmed" }
+      ]
+    },
+    {
+      "id": "swgplus",
+      "name": "SWG Plus (formerly Havelon)",
+      "backend": "nge-source",
+      "era": "nge",
+      "status": "unknown",
+      "client": "Not verified",
+      "source": "closed",
+      "summary": "Community-driven NGE server. The site is geo-blocked from our checks.",
+      "links": { "site": "https://swgplus.eu/", "discord": "https://discord.gg/nD57Y3Kk4t" }
+    },
+    {
+      "id": "remastered",
+      "name": "SWG Remastered",
+      "backend": "nge-source",
+      "era": "nge",
+      "status": "live",
+      "client": "Remastered launcher (Windows 10/11 64-bit)",
+      "source": "closed",
+      "summary": "Built on SWG-Source, moving to a 64-bit core. NGE with a custom ruleset.",
+      "links": { "site": "https://swgremastered.com/" }
+    },
+    {
+      "id": "old-flurry",
+      "name": "SWG Old Flurry",
+      "backend": "nge-source",
+      "era": "nge",
+      "status": "beta",
+      "client": "SWG 2.0 64-bit DX12 client (beta)",
+      "source": "partial",
+      "summary": "SWG-Source NGE server from the same GitHub owner that published SWG 2.0 64-bit. The only named server found shipping that client.",
+      "links": {
+        "github": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit",
+        "launcher": "https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher"
+      }
+    }
+  ],
+  "clients": [
+    {
+      "id": "official-precu",
+      "name": "Official Pre-CU 14.1 client (SOE, 2005)",
+      "era": "pre-cu",
+      "arch": "32-bit, D3D9",
+      "source": "closed",
+      "summary": "The retail client from an An Empire Divided / Total Experience install. Most Core3 servers wrap it in their own launcher.",
+      "usedBy": ["swgemu", "reckoning", "genesis", "awakening", "infinity"]
+    },
+    {
+      "id": "swg-ninja",
+      "name": "swg-ninja client",
+      "era": "pre-cu",
+      "arch": "64-bit (and 32-bit), D3D9 with optional Vulkan via DXVK",
+      "source": "public",
+      "summary": "Rebuilt April 2005 Pre-CU client in C++17, MIT. UI scaling 50-200%. Connects to Core3-compatible servers. Ships no game assets: bring your own install. Not DX12.",
+      "links": { "source": "https://gitlab.com/swgninja/swg-ninja-client" },
+      "usedBy": ["shadow-of-mandalore"]
+    },
+    {
+      "id": "nfs-client",
+      "name": "NFS 14.1 Upgraded",
+      "era": "pre-cu",
+      "arch": "Not stated",
+      "source": "closed",
+      "summary": "New Foundations' own build of the last Pre-CU client, extended with new assets and systems.",
+      "usedBy": ["new-foundations"]
+    },
+    {
+      "id": "swgsource-client",
+      "name": "SWG-Source client (client-tools)",
+      "era": "nge",
+      "arch": "32-bit (VS2013); x64 build merged Nov 2026",
+      "source": "public",
+      "summary": "The NGE client from the leaked source, maintained by SWG-Source. Base for most NGE servers' clients.",
+      "links": { "source": "https://github.com/SWG-Source/client-tools" }
+    },
+    {
+      "id": "swg2-64",
+      "name": "SWG 2.0 64-bit (Malakai)",
+      "era": "nge",
+      "arch": "64-bit, native DX12 (fallback D3D9On12 / Vulkan)",
+      "source": "public",
+      "summary": "Patch package on SWG-Source client-tools: DX12 renderer, HD textures, volumetric clouds, UI scaling, plus server modules (atmospheric flight, Hoth, buff keeper). Published Oct 2026, built with Claude.",
+      "links": { "source": "https://github.com/edgewoodnm/SWG-2.0-64-bit-Source" },
+      "usedBy": ["old-flurry"]
+    },
+    {
+      "id": "custom-nge",
+      "name": "Server-specific 64-bit NGE clients",
+      "era": "nge",
+      "arch": "64-bit, varies (DX12, Vulkan)",
+      "source": "closed",
+      "summary": "Restoration (DX12 experimental), Evolve (Vulkan, Linux/macOS), Secura (DX12, 4K UI) and soon Legends and Beyond each maintain their own modernised client.",
+      "usedBy": ["restoration", "evolve", "secura", "legends", "beyond"]
+    }
+  ]
+}

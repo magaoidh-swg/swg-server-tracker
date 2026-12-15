@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWG Server Tracker</title>
+<meta name="description" content="A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="wrap">
+  <h1>SWG Server Tracker</h1>
+  <p class="lede">Star Wars Galaxies has more private servers than anyone can keep up with. This page lists them side by side: what each one runs on, which client it uses, how open its code is, and where to find it.</p>
+  <p class="meta">Last checked <span id="updated"></span> · <a href="https://github.com/magaoidh-swg/swg-server-tracker">Source and corrections on GitHub</a></p>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="servers-h">
+    <h2 id="servers-h">Servers</h2>
+    <div class="filters" role="group" aria-label="Filters">
+      <input id="q" type="search" placeholder="Search servers" aria-label="Search servers">
+      <select id="f-backend" aria-label="Backend"><option value="">Any backend</option></select>
+      <select id="f-era" aria-label="Era"><option value="">Any era</option></select>
+      <select id="f-status" aria-label="Status"><option value="">Any status</option></select>
+      <select id="f-source" aria-label="Source"><option value="">Any source</option></select>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="table-scroll">
+      <table id="servers">
+        <thead>
+          <tr><th>Server</th><th>Backend</th><th>Era</th><th>Client</th><th>Status</th><th>Source</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="hint">Select a row for details, links, and which claims we checked.</p>
+  </section>
+
+  <section aria-labelledby="clients-h">
+    <h2 id="clients-h">Clients</h2>
+    <p>The protocol splits the scene in two. Core3 servers speak the Pre-CU (or CU) protocol; NGE-source servers speak the NGE one. A client works with one family, not both.</p>
+    <div id="clients" class="cards"></div>
+  </section>
+
+  <section aria-labelledby="legend-h">
+    <h2 id="legend-h">What the labels mean</h2>
+    <div id="legend" class="legend"></div>
+  </section>
+
+  <section aria-labelledby="ours-h">
+    <h2 id="ours-h">Our own work (magaoidh-swg)</h2>
+    <p>Not public servers. We self-host for a small group and publish what we can.</p>
+    <ul>
+      <li>A customised SWGEmu Core3 server (Pre-CU), with server-driven companions. <a href="https://github.com/magaoidh-swg/swgemu-Core3">swgemu-Core3</a></li>
+      <li>A customised SWG-Source NGE server. <a href="https://github.com/magaoidh-swg/swgsource-main">swgsource-main</a></li>
+      <li>NGE client fixes, such as a larger maximum camera zoom, on the 64-bit SWG 2.0 client.</li>
+      <li>An AI dungeon master that runs events on the server. <a href="https://github.com/magaoidh-swg/openclaw-swg">openclaw-swg</a></li>
+    </ul>
+    <p><a href="https://github.com/magaoidh-swg">github.com/magaoidh-swg</a></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Community-maintained and unofficial. Star Wars Galaxies is a trademark of its owners; no server here is affiliated with them. Facts come from each project's own pages and public repos; open an issue if something is wrong.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
