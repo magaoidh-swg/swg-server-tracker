@@ -214,3 +214,7 @@ table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 .l-sys { color: var(--muted); }
 .report { font-size: 0.9rem; }
 header .report { margin: 6px 0 0; }
+.l-thumbs { display: flex; gap: 6px; padding: 8px 12px 0; }
+.l-thumb { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0; border: 1px solid var(--border); border-radius: 4px; background: var(--bg); color: var(--muted); cursor: zoom-in; font: inherit; font-size: 0.72rem; width: 84px; overflow: hidden; }
+.l-thumb img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.l-thumb span { padding: 0 2px 3px; }

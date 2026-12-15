@@ -1,4 +1,21 @@
 {
-  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, captured before login with no account details on screen), note.",
-  "launchers": []
+  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note.",
+  "launchers": [
+    {
+      "server": "legends",
+      "name": "SWG Legends Launcher",
+      "version": "3.1",
+      "tech": "Java (JavaFX)",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "shots": [
+        {
+          "src": "assets/launchers/legends-logged-in.jpg",
+          "caption": "After login"
+        }
+      ],
+      "note": "Ships its own Java runtime. After login it shows server population and news, then patches the game."
+    }
+  ]
 }

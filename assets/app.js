@@ -216,16 +216,29 @@
         const name = byId[l.server] || l.server;
         const cap = name + ' · ' + l.name + (l.version ? ' ' + l.version : '') + (l.tech ? ' · ' + l.tech : '');
         const card = el('figure', { class: 'l-card' });
-        if (l.image) {
-          const img = el('img', { src: l.image, alt: 'The ' + name + ' launcher', loading: 'lazy' });
+        // Screenshots: 'shots' [{src, caption}] or a single 'image' (before login).
+        const shots = l.shots || (l.image ? [{ src: l.image, caption: 'Before login' }] : []);
+        const open = sh => {
+          const big = document.getElementById('l-big');
+          big.src = sh.src; big.alt = 'The ' + name + ' launcher' + (sh.caption ? ', ' + sh.caption.toLowerCase() : '');
+          document.getElementById('l-cap').textContent = cap + (sh.caption ? ' · ' + sh.caption : '');
+          dlg.showModal();
+        };
+        if (shots.length) {
+          const img = el('img', { src: shots[0].src, alt: 'The ' + name + ' launcher', loading: 'lazy' });
           const btn = el('button', { class: 'l-shot', 'aria-label': 'Enlarge ' + name + ' launcher' }, img);
-          btn.addEventListener('click', () => {
-            const big = document.getElementById('l-big');
-            big.src = l.image; big.alt = img.alt;
-            document.getElementById('l-cap').textContent = cap;
-            dlg.showModal();
-          });
+          btn.addEventListener('click', () => open(shots[0]));
           card.append(btn);
+          if (shots.length > 1) {
+            const strip = el('div', { class: 'l-thumbs' });
+            for (const sh of shots) {
+              const t = el('button', { class: 'l-thumb', 'aria-label': name + ': ' + (sh.caption || 'screenshot') },
+                el('img', { src: sh.src, alt: '', loading: 'lazy' }), el('span', {}, sh.caption || ''));
+              t.addEventListener('click', () => open(sh));
+              strip.append(t);
+            }
+            card.append(strip);
+          }
         } else card.append(el('div', { class: 'l-none' }, 'No screenshot'));
         const meta = el('figcaption', {}, el('strong', {}, name), el('span', { class: 'l-meta' }, l.name + (l.version ? ' ' + l.version : '')));
         if (l.tech) meta.append(el('span', { class: 'tag l-tech' }, l.tech));
