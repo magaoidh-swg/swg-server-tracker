@@ -293,7 +293,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "dormant",
-      "client": "Pre-CU client (32-bit) + Electron launcher",
+      "client": "Original SOE 14.1 client (32-bit, unmodified) + Electron launcher",
       "source": "public",
       "summary": "Pre-CU with pre-revamp Jedi, custom FRS, saber TEF and reworked dungeons as end-game content. Site is up; public repos quiet since 2025.",
       "links": {
@@ -362,10 +362,10 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 32-bit SWGEmu-based, stock D3D9 renderers",
-          "Launcher: Electron 1.1.0 (same launcher family as Empire in Flames); downloads the full game"
+          "Client: the original SOE 14.1 exe, unmodified; stock D3D9 renderers",
+          "Full game is 3.1 GB; Electron launcher 1.1.0"
         ]
       }
     },
@@ -375,7 +375,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "client": "swg-ninja rebuilt Pre-CU client (64-bit), bundled with the SOM launcher",
+      "client": "Original SOE 14.1 client (32-bit) by default; a 64-bit swg-ninja preview client is optional + .NET launcher",
       "source": "public",
       "summary": "Pre-CU with custom professions, combat, PvP, Jedi, worlds and crafting. Repo is a public AGPL snapshot of Core3 + Lua + engine3; its CI builds the swg-ninja client. Commits come largely from an automated 'Vlu Core3 Developer' identity on codex/* branches.",
       "links": {
@@ -387,7 +387,8 @@
       "claims": [
         {
           "claim": "Core3 custom server on the swg-ninja Pre-CU client",
-          "verdict": "confirmed"
+          "verdict": "corrected",
+          "note": "Core3 confirmed. The default client is the stock 32-bit 14.1 client; the swg-ninja 64-bit client is an optional preview."
         },
         {
           "claim": "Heavily AI-built",
@@ -481,14 +482,23 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "64-bit display options added Dec 2026",
-          "src": "https://vlusbountyhunters.github.io/updates.html"
+          "note": "Optional 64-bit swg-ninja preview client; default is 32-bit",
+          "src": "https://vlusbountyhunters.github.io/download.html"
         },
         "own-install": {
           "v": "stock",
           "note": "Requires ownership of the original game; SOM launcher updates files",
           "src": "https://shadowofmandalore.com/download.php"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
+        "findings": [
+          "Default client: the original SOE 14.1 exe, unmodified, with 184 Shadow of Mandalore patch archives",
+          "A 64-bit preview client (built from swg-ninja by the repo's CI) is offered as an option",
+          "Full game is 4.1 GB; launcher is a WiX Burn bundle with a self-contained .NET 8 app"
+        ]
       }
     },
     {
@@ -497,7 +507,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "client": "Pre-CU 14.1 client (32-bit, SWGEmu.exe) + Electron launcher; 64-bit launcher in preview",
+      "client": "Original SOE 14.1 client (32-bit, 7 bytes patched) with a repacked data set + Electron launcher; 64-bit preview separate",
       "source": "closed",
       "summary": "Modern Pre-CU with a custom third faction and custom content.",
       "links": {
@@ -618,11 +628,12 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 32-bit SWGEmu.exe, stock D3D9 renderers",
-          "Server-specific mtg_patch_* archives",
-          "Launcher: Electron 0.7.46; downloads the full game"
+          "Client: the original SOE 14.1 exe with 7 bytes changed",
+          "No stock data archives: the whole game is a 4.7 GB repack in 56 files",
+          "A dinput8 shim for quality-of-life changes; DXVK bundled with the launcher",
+          "Full game is 11 GB; Electron launcher 0.7.46"
         ]
       }
     },
@@ -632,7 +643,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "client": "Pre-CU client: 32-bit live; source-built 64-bit tester client with D3D12/Vulkan and DLSS + Electron launcher",
+      "client": "Pre-CU: 32-bit SOE 14.1 client patched in place; 64-bit tester client built from the NGE client code on the 14.1 protocol, with D3D12/Vulkan and DLSS",
       "source": "closed",
       "summary": "Built on SWGEmu: custom PvE, Jedi progression, full Jump to Lightspeed and QoL. Building Geonosis.",
       "links": {
@@ -755,19 +766,21 @@
         },
         "own-install": {
           "v": "no",
-          "note": "Launcher downloads the full game",
+          "note": "Launcher downloads the full game (7.4 GB)",
           "src": "https://outerrim.gg/portal/"
         }
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Live client 32-bit; testers get a source-built 64-bit SwgClient.exe",
-          "Renderers: gl12 (D3D12, with an Outer Rim DX12 world renderer) and gl13 (Vulkan); NVIDIA DLSS/Streamline; Steam Audio",
-          "Launcher: Electron 1.0.57; downloads the full game"
+          "32-bit client: the original SOE 14.1 exe with ~1,500 bytes changed and extra code sections appended",
+          "64-bit tester client: NGE client code (expertise, roadmap, collections classes) speaking the Pre-CU 14.1 protocol, like SWG New Beginnings",
+          "64-bit renderers: D3D12 (gl12) and Vulkan (gl13), NVIDIA DLSS with Streamline; Steam Audio",
+          "Full game is 7.4 GB; Electron launcher 1.0.57 downloads it all"
         ]
-      }
+      },
+      "eraNote": "Pre-CU; 64-bit test client is NGE code"
     },
     {
       "id": "bellum-gero",
@@ -775,7 +788,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "client": "Pre-CU client (32-bit) with DXVK + Electron launcher",
+      "client": "Original SOE 14.1 client (32-bit, unmodified) with DXVK + Electron launcher",
       "source": "closed",
       "summary": "'Classic+' SWGEmu: faster progression (10x XP), custom Jedi content, QoL.",
       "links": {
@@ -894,11 +907,11 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 32-bit SWGEmu-based, DXVK (d3d8/9/10/11, dxgi) for Vulkan rendering",
-          "Server archive bg_mtg_assets.tre",
-          "Launcher: Electron 1.0.7; downloads the full game"
+          "Client: the original SOE 14.1 exe, unmodified",
+          "DXVK (d3d9, dxgi) bundled, so it renders through Vulkan",
+          "Full game is 3.4 GB; Electron launcher 1.0.7"
         ]
       }
     },
@@ -908,7 +921,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "client": "Pre-CU client (32-bit) + Electron launcher",
+      "client": "Original SOE 14.1 client (32-bit, unmodified) + Electron launcher",
       "source": "closed",
       "summary": "Heavily customised SWGEmu server set after the Original Trilogy. Continues the Starsider/Sunrunner lineage; Exar Kun instance added Oct 2026.",
       "links": {
@@ -996,10 +1009,10 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 32-bit SWGEmu-based, stock D3D9 renderers",
-          "Launcher: Electron 0.1.0, the same launcher family as SWG Genesis; downloads the full game"
+          "Client: the original SOE 14.1 exe, unmodified; stock D3D9 renderers",
+          "Full game is 7 GB; Electron launcher 0.1.0"
         ]
       }
     },
@@ -1009,7 +1022,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "unknown",
-      "client": "Pre-CU client (32-bit, from SWGEmu) with optional DXVK + 64-bit launcher",
+      "client": "Original SOE 14.1 client (32-bit, 3 bytes patched); optional DXVK and an opt-in 64-bit Vulkan client + .NET launcher",
       "source": "closed",
       "summary": "Classic Pre-CU built on SWGEmu Core3 with many new systems on top. Its 64-bit client matches swg-ninja's design but the source isn't named.",
       "links": {
@@ -1075,8 +1088,8 @@
           "src": "https://jkursg.com/swgslauncher/features.txt"
         },
         "client-64": {
-          "v": "no",
-          "note": "32-bit game client; 64-bit launcher only",
+          "v": "custom",
+          "note": "Opt-in 64-bit Vulkan client; default is 32-bit",
           "src": "https://jkursg.com/swgslauncher/"
         },
         "renderer": {
@@ -1092,10 +1105,11 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 32-bit SWGEmu client; optional DXVK (Vulkan)",
-          "Launcher is 64-bit; downloads the game"
+          "Client: the original SOE 14.1 exe with 3 bytes changed",
+          "The launcher can add DXVK, and offers an opt-in 64-bit Vulkan client",
+          "Full game is 2.9 GB; .NET 8 launcher 0.3.2"
         ]
       }
     },
@@ -1181,7 +1195,7 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "client": "Pre-CU client (32-bit) + Electron launcher",
+      "client": "Original SOE 14.1 client (32-bit, 2 bytes patched) + Electron launcher",
       "source": "public",
       "launched": "2014",
       "summary": "Long-running Pre-CU 'powered by SWGEmu'. 12th anniversary in 2026.",
@@ -1272,10 +1286,10 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 32-bit SWGEmu-based, stock D3D9 renderers",
-          "Launcher: Electron 1.2.2 with its own mirror; downloads the full game"
+          "Client: the original SOE 14.1 exe with 2 bytes changed; stock D3D9 renderers",
+          "Full game is 3.6 GB; Electron launcher 2.0.0"
         ]
       }
     },
@@ -1392,7 +1406,8 @@
         "findings": [
           "Client: 32-bit SWGEmu-based; DXVK",
           "Launcher: Tauri 0.2.101; installs an anti-cheat component",
-          "Downloads the full game"
+          "Downloads the full game",
+          "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
         ]
       }
     },
@@ -1562,6 +1577,13 @@
           "note": "PayPal donations; rewards not stated",
           "src": "https://swgsunfire.com/"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Tried the official launcher without an account.",
+        "findings": [
+          "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
+        ]
       }
     },
     {
@@ -2237,6 +2259,13 @@
           "note": "New client with UI scaling announced Jul 2026 for a server reset",
           "src": "https://swgbeyond.com/threads/new-client-ui-scaling.1644/"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Tried the official launcher without an account.",
+        "findings": [
+          "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
+        ]
       }
     },
     {
@@ -2535,7 +2564,7 @@
       "era": "hybrid",
       "eraNote": "NGE base, Pre-CU skill system",
       "status": "live",
-      "client": "Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher",
+      "client": "Own 64-bit client built from the NGE client code with the Pre-CU skills window added back; DX12 with DLSS, XeSS and FSR + Kotlin launcher (needs Java 17)",
       "source": "closed",
       "launched": "2024",
       "summary": "NGE content with the Pre-CU skill system (150 skill points, skill boxes, no expertise). Two galaxies (Horizon, Origins). Chiss, Nal Hutta, atmospheric flight, Merchant profession.",
@@ -2636,12 +2665,12 @@
         },
         "client-64": {
           "v": "custom",
-          "note": "Own 64-bit client, requires 64-bit Windows",
+          "note": "64-bit NGE-code client",
           "src": "https://swgsecura.bmcstudios.org/"
         },
         "renderer": {
           "v": "custom",
-          "note": "DirectX 12 by default, automatic DX9 fallback; render scale, HDR",
+          "note": "D3D12 with DLSS, XeSS and FSR frame generation",
           "src": "https://swgsecura.bmcstudios.org/"
         },
         "ui-scale": {
@@ -2657,11 +2686,13 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: 64-bit; DX12 stated by the server",
-          "Launcher: Kotlin/Compose with update4j 4.4.0; delivers the game through a bundled Git client from GitLab",
-          "Downloads the full game"
+          "Client: 64-bit, network version 20100225-17:43 (NGE)",
+          "Codebase: NGE client code with the Pre-CU skills window re-added; TCG and beast master interfaces removed",
+          "Renderers: D3D9 (gl07) and D3D12 (gl12), with DLSS, XeSS and FSR frame generation",
+          "Full game is 9.9 GB, synced from GitLab through a bundled Git client",
+          "Launcher: Kotlin/Compose 4.4.0; needs Java 17, which it installs system-wide"
         ]
       }
     },
@@ -2705,6 +2736,13 @@
           "note": "States no pay-to-win; donation model not stated",
           "src": "https://discord.me/swgplus"
         }
+      },
+      "inspected": {
+        "date": "2026-12-15",
+        "method": "Tried the official site.",
+        "findings": [
+          "The site refused access from our location (\"Country not allowed\"), so no launcher could be downloaded."
+        ]
       }
     },
     {
@@ -2790,7 +2828,8 @@
         "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
         "findings": [
           "Client: 64-bit SwgClient_r.exe from the SWG-Source line",
-          "Launcher: Tauri 1.3.22 with signed updates; downloads the full game"
+          "Launcher: Tauri 1.3.22 with signed updates; downloads the full game",
+          "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
         ]
       }
     },
@@ -2800,7 +2839,7 @@
       "backend": "nge-source",
       "era": "nge",
       "status": "beta",
-      "client": "SWG-Source 3.0 NGE client (64-bit build) + .NET launcher",
+      "client": "SWG-Source NGE client (32-bit as installed; a 64-bit DX12 beta is offered separately) + .NET launcher",
       "source": "partial",
       "summary": "SWG-Source NGE server from the same GitHub owner that published SWG 2.0 64-bit. The only named server found shipping that client.",
       "links": {
@@ -2868,8 +2907,8 @@
           "src": "https://github.com/edgewoodnm/SWG-2.0-64-bit-Source"
         },
         "client-64": {
-          "v": "custom",
-          "note": "Beta x64 client and launcher; classic 32-bit client kept",
+          "v": "planned",
+          "note": "Installed client is 32-bit; a 64-bit DX12 beta is offered separately",
           "src": "https://github.com/edgewoodnm/SWG-Old-Flurry-64bit"
         },
         "renderer": {
@@ -2885,10 +2924,12 @@
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Inspected the official launcher and its public patch manifest (file list, sizes, client exe), without an account. The game wasn't installed.",
+        "method": "Installed with the official launcher (no account) and inspected the client files read-only: exe headers, network version, a byte comparison with the stock 14.1 client, archives and renderer DLLs.",
         "findings": [
-          "Client: SWG-Source 3.0 line, sku0-3 .toc layout; 64-bit build",
-          "Launcher: .NET 2.1.2; downloads the full game (6 GB in 8 parts)"
+          "Installed client: 32-bit SWG-Source NGE build (network version 20100225-17:43), sku0-3 .toc layout",
+          "Renderers: stock gl05-07",
+          "The repo also offers an experimental 64-bit DirectX 12 client (SWG 2.0 line) as a beta",
+          "Full game is 13 GB; .NET 8 launcher 2.1.2 downloads it all"
         ]
       }
     }
@@ -2900,14 +2941,20 @@
       "era": "pre-cu",
       "arch": "32-bit, D3D9",
       "source": "closed",
-      "summary": "The retail client from an An Empire Divided / Total Experience install. Most Core3 servers wrap it in their own launcher.",
+      "summary": "The retail client from an An Empire Divided / Total Experience install. Most Core3 servers still ship it, unmodified or with a few bytes patched, inside their own launcher.",
       "usedBy": [
         "swgemu",
         "reckoning",
         "genesis",
         "awakening",
         "infinity",
-        "swg-rebellion"
+        "swg-rebellion",
+        "uprising",
+        "empire-in-flames",
+        "shadow-of-mandalore",
+        "bellum-gero",
+        "rebirth",
+        "outer-rim"
       ]
     },
     {
@@ -2916,7 +2963,7 @@
       "era": "pre-cu",
       "arch": "64-bit (and 32-bit), D3D9 with optional Vulkan via DXVK",
       "source": "public",
-      "summary": "Rebuilt April 2005 Pre-CU client in C++17, MIT. UI scaling 50-200%. Connects to Core3-compatible servers. Ships no game assets: bring your own install. Not DX12.",
+      "summary": "Rebuilt April 2005 Pre-CU client in C++17, MIT. UI scaling 50-200%. Connects to Core3-compatible servers. Ships no game assets: bring your own install. Not DX12. Shadow of Mandalore offers a 64-bit build of it as an optional preview.",
       "links": {
         "source": "https://gitlab.com/swgninja/swg-ninja-client"
       },
@@ -2952,11 +2999,13 @@
       "era": "nge",
       "arch": "64-bit, native DX12 (fallback D3D9On12 / Vulkan)",
       "source": "public",
-      "summary": "Patch package on SWG-Source client-tools: DX12 renderer, HD textures, volumetric clouds, UI scaling, plus server modules (atmospheric flight, Hoth, buff keeper). Published Oct 2026, built with Claude.",
+      "summary": "Patch package on SWG-Source client-tools: DX12 renderer, HD textures, volumetric clouds, UI scaling, plus server modules (atmospheric flight, Hoth, buff keeper). Published Oct 2026, built with Claude. Evolve and New Beginnings ship builds of it marked \"Compiled for Stella Bellum Testing\"; New Beginnings reconfigured it for the Pre-CU protocol.",
       "links": {
         "source": "https://github.com/edgewoodnm/SWG-2.0-64-bit-Source"
       },
       "usedBy": [
+        "evolve",
+        "new-beginnings",
         "old-flurry"
       ]
     },
@@ -2973,6 +3022,18 @@
         "secura",
         "legends",
         "beyond"
+      ]
+    },
+    {
+      "id": "nge-on-precu",
+      "name": "NGE client code on Pre-CU servers",
+      "era": "pre-cu",
+      "arch": "64-bit, D3D12/Vulkan",
+      "source": "closed",
+      "summary": "A newer trend: 64-bit clients built from the NGE client code (which has modern renderers and 64-bit support) but set to the Pre-CU 14.1 protocol and data, with Pre-CU windows such as the skill tree put back.",
+      "usedBy": [
+        "new-beginnings",
+        "outer-rim"
       ]
     }
   ]
