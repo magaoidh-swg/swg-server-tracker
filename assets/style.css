@@ -289,3 +289,15 @@ main section { display: flow-root; }
 #servers td.tagline { min-width: 170px; }
 #servers td.client { min-width: 120px; }
 #servers thead th { white-space: normal; vertical-align: bottom; }
+
+/* Matrix cell popover */
+.m-pop { position: absolute; z-index: 50; width: min(340px, calc(100vw - 16px)); background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px 10px; box-shadow: 0 8px 28px rgba(0,0,0,0.22); font-size: 0.92rem; line-height: 1.45; }
+.m-pop p { margin: 0 0 6px; }
+.m-pop-h { display: flex; flex-direction: column; padding-right: 24px; }
+.m-pop-h span { color: var(--muted); font-size: 0.85rem; }
+.m-pop-v { display: flex; align-items: center; gap: 6px; font-weight: 600; }
+.m-pop-sub { color: var(--muted); font-size: 0.82rem; }
+.m-pop-x { position: absolute; top: 6px; right: 6px; width: 28px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 0.95rem; cursor: pointer; }
+.m-pop-x:hover, .m-pop-x:focus-visible { background: var(--row-hover); color: var(--text); }
+.m-pop.sheet { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: auto; border-radius: 12px 12px 0 0; max-height: 60vh; overflow: auto; padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+.matrix td.cell.sel { outline: 2px solid var(--accent); outline-offset: -2px; background: var(--row-hover); }

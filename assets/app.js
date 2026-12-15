@@ -154,6 +154,51 @@
     ' In ' + yesnoNames.join(' and ') + ' rows: simply yes or no'));
   const info = document.getElementById('m-info');
 
+  // Cell detail as a popover next to the selected cell (a bottom sheet on narrow screens).
+  const pop = el('div', { class: 'm-pop', role: 'dialog', 'aria-modal': 'false', hidden: '' });
+  document.body.append(pop);
+  let popCell = null;
+  function closeCellPop(refocus) {
+    if (pop.hidden) return;
+    pop.hidden = true;
+    if (popCell) { popCell.classList.remove('sel'); if (refocus) popCell.focus(); }
+    popCell = null;
+  }
+  function openCellPop(td, s, f, c) {
+    if (popCell) popCell.classList.remove('sel');
+    popCell = td; td.classList.add('sel');
+    const close = el('button', { class: 'm-pop-x', 'aria-label': 'Close' }, '✕');
+    close.addEventListener('click', () => closeCellPop(true));
+    const body = [
+      close,
+      el('p', { class: 'm-pop-h' }, el('strong', {}, f.name), el('span', {}, s.name)),
+      el('p', { class: 'm-pop-v' }, el('span', { class: 'mk mk-' + c.v + (c.base ? ' base' : '') }, mark[c.v]), ' ' + vLabel[c.v] + (c.base ? ' (assumed from base code)' : ''))
+    ];
+    if (c.note) body.push(el('p', {}, c.note));
+    if (c.src) body.push(el('p', {}, el('a', { href: c.src, rel: 'noopener' }, 'Source')));
+    if (f.introduced) body.push(el('p', { class: 'm-pop-sub' }, 'Official since ' + f.introduced));
+    pop.replaceChildren(...body);
+    pop.setAttribute('aria-label', f.name + ', ' + s.name);
+    pop.hidden = false;
+    if (window.matchMedia('(max-width: 560px)').matches) { pop.style.left = pop.style.top = ''; pop.classList.add('sheet'); }
+    else {
+      pop.classList.remove('sheet');
+      const r = td.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight, m = 8;
+      let left = r.right + m;
+      if (left + pw > window.innerWidth - m) left = r.left - pw - m;
+      left = Math.max(m, Math.min(left, window.innerWidth - pw - m));
+      let top = r.top + r.height / 2 - ph / 2;
+      top = Math.max(m, Math.min(top, window.innerHeight - ph - m));
+      pop.style.left = (left + window.scrollX) + 'px';
+      pop.style.top = (top + window.scrollY) + 'px';
+    }
+    close.focus({ preventScroll: true });
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCellPop(true); });
+  document.addEventListener('click', e => { if (!pop.hidden && !pop.contains(e.target) && !(popCell && popCell.contains(e.target))) closeCellPop(false); });
+  window.addEventListener('resize', () => closeCellPop(false));
+  document.querySelector('.matrix-scroll')?.addEventListener('scroll', () => closeCellPop(false), { passive: true });
+
   // Features down the side (grouped), servers across the top (grouped by backend family).
   // One column group per server architecture: name on top, team underneath.
   const colGroups = [
@@ -165,6 +210,7 @@
   ];
   const MIN_GROUP_PX = 84; // wide enough for the two-line group label
   function renderMatrix(list) {
+    closeCellPop(false);
     const groups = feat.groups.filter(g => !groupSel.value || g.id === groupSel.value);
     const cols = colGroups.flatMap(g => list.filter(s => s.backend === g.id));
     const firsts = new Set(colGroups.map(g => cols.find(s => s.backend === g.id)).filter(Boolean));
@@ -199,6 +245,7 @@
               if (c.src) kids.push(' ', el('a', { href: c.src, rel: 'noopener' }, 'source'));
               if (f.introduced) kids.push(el('span', { class: 'sub-inline' }, ' · Official since ' + f.introduced));
               info.replaceChildren(...kids);
+              openCellPop(td, s, f, c);
             };
             td.addEventListener('click', show);
             td.addEventListener('keydown', e => { if (e.key === 'Enter') show(); });
