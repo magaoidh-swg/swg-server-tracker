@@ -2,8 +2,8 @@
 import '@/styles/global.css';
 import { data, url, issueUrl } from '@/lib/site';
 
-interface Props { title?: string; description?: string; wide?: boolean }
-const { title, description = 'A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.', wide = false } = Astro.props;
+interface Props { title?: string; description?: string }
+const { title, description = 'A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.'} = Astro.props;
 const nav = [
   ['', 'Servers'],
   ['matrix/', 'Features'],
@@ -35,9 +35,9 @@ const isActive = (p: string) => p === '' ? here === url('') || here.startsWith(u
 <body class="min-h-screen antialiased">
 <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-background focus:px-3 focus:py-2">Skip to content</a>
 <header class="sticky top-0 z-40 border-b bg-background/85 backdrop-blur supports-[backdrop-filter]:bg-background/70">
-  <div class="mx-auto flex h-14 max-w-7xl items-center gap-4 px-4">
+  <div class="wrap flex h-14 items-center gap-4">
     <a href={url('')} class="shrink-0 font-semibold tracking-tight">SWG Server Tracker</a>
-    <nav aria-label="Main" class="-mx-1 flex min-w-0 flex-1 gap-1 overflow-x-auto">
+    <nav aria-label="Main" class="-mx-1 flex min-w-0 flex-1 gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       {nav.map(([p, name]) => (
         <a href={url(p)} aria-current={isActive(p) ? 'page' : undefined}
           class="shrink-0 rounded-md px-2.5 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground aria-[current=page]:bg-muted aria-[current=page]:font-medium aria-[current=page]:text-foreground">{name}</a>
@@ -50,12 +50,12 @@ const isActive = (p: string) => p === '' ? here === url('') || here.startsWith(u
   </div>
 </header>
 
-<main id="main" class={(wide ? 'max-w-[100rem]' : 'max-w-7xl') + ' mx-auto px-4 py-8'}>
+<main id="main" class="wrap py-8">
   <slot />
 </main>
 
 <footer class="mt-16 border-t">
-  <div class="mx-auto max-w-7xl space-y-2 px-4 py-8 text-sm text-muted-foreground">
+  <div class="wrap space-y-2 py-8 text-sm text-muted-foreground">
     <p><strong class="text-foreground">Corrections and additions:</strong> please <a class="tlink" href={issueUrl()}>open an issue</a>. Evidence such as links and screenshots helps us check it quickly. <a class="tlink" href="https://github.com/magaoidh-swg/swg-server-tracker/issues">See open issues</a>.</p>
     <p>Last checked {data.updated} · <a class="tlink" href="https://github.com/magaoidh-swg/swg-server-tracker">Source on GitHub</a></p>
     <p>The film stills are satire and belong to their owners; the data next to them is checked and sourced.</p>

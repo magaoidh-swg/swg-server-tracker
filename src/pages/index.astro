@@ -40,15 +40,15 @@ const stats = [
     ))}
   </section>
 
-  <section class="mt-12" aria-labelledby="servers-h">
-    <div class="mb-4 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+  <section class="mt-8" aria-labelledby="servers-h">
+    <div class="mb-6 grid items-end gap-6 sm:grid-cols-[1fr_auto]">
       <div>
         <h2 id="servers-h" class="text-2xl font-semibold tracking-tight">Servers</h2>
         <p class="mt-1 text-muted-foreground">What each one runs on, which client it uses, how open its code is, what it costs, and where to find it.</p>
       </div>
-      <figure class="w-32 shrink-0 self-start sm:self-auto">
+      <figure class="w-full max-w-sm sm:w-60 lg:w-72">
         <img class="rounded-lg border" src={url('assets/came-across-my-desk.jpg')} width="600" height="541" loading="lazy" alt="Jordan Belfort on the phone in The Wolf of Wall Street, captioned: something just came across my desk, John.">
-        <figcaption class="mt-1 text-xs italic text-muted-foreground">Another new server, announced on r/swg.</figcaption>
+        <figcaption class="mt-1.5 text-sm italic text-muted-foreground">Another new server, announced on r/swg.</figcaption>
       </figure>
     </div>
     <ServerTable client:load servers={servers} base={url('')} />
