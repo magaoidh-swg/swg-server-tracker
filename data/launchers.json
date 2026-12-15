@@ -272,12 +272,15 @@
     },
     {
       "server": "projectswg",
-      "status": "pending",
-      "reason": "Public launcher on GitHub (ProjectSWGCore/launcher, Kotlin). Screenshot to follow.",
       "name": "ProjectSWG Launcher",
       "version": "2.1.2",
-      "tech": "Kotlin",
-      "family": "Kotlin (JVM)"
+      "tech": "Kotlin (JavaFX / TornadoFX)",
+      "family": "Kotlin (JVM)",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/projectswg.webp",
+      "note": "jpackage installer with a bundled Azul Zulu 18.0.2 runtime and OpenJFX 18, so no system Java is needed; the Visual C++ runtime DLLs ship inside the runtime folder. The launcher also contains the ProjectSWG packet forwarder that the retail client connects through."
     }
   ]
 }
