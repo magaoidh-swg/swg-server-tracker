@@ -142,3 +142,6 @@ table.matrix { width: auto; font-size: 0.85rem; }
 .m-info { min-height: 1.5em; font-size: 0.92rem; }
 .highlights { margin: 0 0 10px; padding-left: 20px; }
 #servers .sub { display: block; color: var(--muted); font-size: 0.8rem; }
+.matrix th.feat { height: 170px; }
+.matrix tr.grprow th, .matrix tr.grprow td { background: var(--bg); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding-top: 10px; }
+.matrix tbody th.stick { min-width: 170px; }

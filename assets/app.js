@@ -117,36 +117,45 @@
     mlegend.append(el('span', { class: 'mk-item' }, el('span', { class: 'mk mk-' + v }, mark[v] || '·'), ' ' + vLabel[v], el('span', { class: 'sr' }, ': ' + text)));
   const info = document.getElementById('m-info');
 
+  // Features down the side (grouped), servers across the top (grouped by backend family).
+  const families = ['core3', 'mmoserver', 'holocore', 'unknown', 'nge-source'];
   function renderMatrix(list) {
     const groups = feat.groups.filter(g => !groupSel.value || g.id === groupSel.value);
+    const cols = families.flatMap(fam => list.filter(s => s.backend === fam));
     const table = document.getElementById('matrix');
-    const head1 = el('tr', {}, el('th', { class: 'stick', rowspan: '2', scope: 'col' }, 'Server'));
+    const head1 = el('tr', {}, el('th', { class: 'stick', rowspan: '2', scope: 'col' }, 'Feature'));
     const head2 = el('tr');
-    for (const g of groups) {
-      head1.append(el('th', { colspan: String(g.features.length), class: 'grp', scope: 'colgroup' }, g.name));
-      for (const f of g.features) head2.append(el('th', { class: 'feat', scope: 'col', title: f.desc }, el('span', {}, f.name)));
+    for (const fam of families) {
+      const n = cols.filter(s => s.backend === fam).length;
+      if (n) head1.append(el('th', { colspan: String(n), class: 'grp', scope: 'colgroup' }, label.backend[fam]));
     }
+    for (const s of cols)
+      head2.append(el('th', { class: 'feat', scope: 'col', title: s.name + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
+        el('span', {}, s.name)));
     const body = el('tbody');
-    for (const s of list) {
-      const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row' }, s.name,
-        el('span', { class: 'sub' }, label.era[s.era] + ' · ' + label.backend[s.backend])));
-      for (const g of groups) for (const f of g.features) {
-        const c = (s.features || {})[f.id] || { v: 'unknown' };
-        const td = el('td', { class: 'cell', title: vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v }, mark[c.v]));
-        if (c.v !== 'unknown') {
-          td.tabIndex = 0;
-          const show = () => {
-            const kids = [el('strong', {}, s.name + ' · ' + f.name + ': '), vLabel[c.v]];
-            if (c.note) kids.push(' — ' + c.note);
-            if (c.src) kids.push(' ', el('a', { href: c.src, rel: 'noopener' }, 'source'));
-            info.replaceChildren(...kids);
-          };
-          td.addEventListener('click', show);
-          td.addEventListener('keydown', e => { if (e.key === 'Enter') show(); });
+    for (const g of groups) {
+      body.append(el('tr', { class: 'grprow' }, el('th', { class: 'stick', scope: 'rowgroup' }, g.name),
+        el('td', { colspan: String(cols.length) })));
+      for (const f of g.features) {
+        const tr = el('tr', {}, el('th', { class: 'stick', scope: 'row', title: f.desc }, f.name));
+        for (const s of cols) {
+          const c = (s.features || {})[f.id] || { v: 'unknown' };
+          const td = el('td', { class: 'cell', title: s.name + ' · ' + vLabel[c.v] + (c.note ? ': ' + c.note : '') }, el('span', { class: 'mk mk-' + c.v }, mark[c.v]));
+          if (c.v !== 'unknown') {
+            td.tabIndex = 0;
+            const show = () => {
+              const kids = [el('strong', {}, s.name + ' · ' + f.name + ': '), vLabel[c.v]];
+              if (c.note) kids.push(' — ' + c.note);
+              if (c.src) kids.push(' ', el('a', { href: c.src, rel: 'noopener' }, 'source'));
+              info.replaceChildren(...kids);
+            };
+            td.addEventListener('click', show);
+            td.addEventListener('keydown', e => { if (e.key === 'Enter') show(); });
+          }
+          tr.append(td);
         }
-        tr.append(td);
+        body.append(tr);
       }
-      body.append(tr);
     }
     table.replaceChildren(el('thead', {}, head1, head2), body);
   }
