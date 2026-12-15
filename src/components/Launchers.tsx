@@ -5,6 +5,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/compone
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { cn } from '@/lib/utils';
+import { Info } from 'lucide-react';
 
 type L = any;
 const FAMILY_ORDER = ['Qt (C++)', 'Tauri', '.NET', 'Java', 'Kotlin (JVM)', 'Electron'];
@@ -17,6 +18,36 @@ function YesNo({ v, why }: { v?: boolean | null; why?: string | null }) {
     <Tooltip>
       <TooltipTrigger className="cursor-help">{mark}<span className="sr-only">{text}</span></TooltipTrigger>
       <TooltipContent className="max-w-64">{why}</TooltipContent>
+    </Tooltip>
+  );
+}
+
+// "Until Jan 2027 (Electron 43)" -> "Until Jan 2027"; "Ended 2013 (...)" -> "Ended 2013". Anything else keeps the plain status.
+function supportDate(s?: string) {
+  const m = s && /^(Until|Ended) ([^(;,]+)/.exec(s);
+  return m ? m[1] + ' ' + m[2].trim() : null;
+}
+
+// One badge per launcher: in or out of support, with the date when known. The full remarks open on hover or focus.
+function SupportBadge({ f }: { f: any }) {
+  if (f.runtimeSupported == null) return <span className="text-muted-foreground">–</span>;
+  const ok = !!f.runtimeSupported;
+  const text = supportDate(f.support) || (ok ? 'In support' : 'Out of support');
+  const remarks = [f.support, f.runtimeSupportNote].filter(Boolean);
+  const badge = (
+    <Badge variant="outline" className={cn('gap-1', ok ? 'border-st-live/40 bg-st-live/10 text-st-live' : 'border-st-closing/40 bg-st-closing/10 text-st-closing')}>
+      <span aria-hidden="true">{ok ? '✓' : '✕'}</span>{text}
+      {remarks.length > 0 && <Info className="opacity-70" aria-hidden="true" />}
+    </Badge>
+  );
+  if (!remarks.length) return badge;
+  return (
+    <Tooltip>
+      <TooltipTrigger className="cursor-help rounded-4xl outline-none focus-visible:ring-2 focus-visible:ring-ring" aria-label={(ok ? 'In support' : 'Out of support') + ': ' + remarks.join(' ')}>{badge}</TooltipTrigger>
+      <TooltipContent className="max-w-72 space-y-1 text-left">
+        <p className="font-medium">{ok ? 'In support' : 'Out of support'}{f.support ? ': ' + f.support : ''}</p>
+        {f.runtimeSupportNote && <p className="opacity-80">{f.runtimeSupportNote}</p>}
+      </TooltipContent>
     </Tooltip>
   );
 }
@@ -56,14 +87,7 @@ export function LauncherTable({ launchers, names }: { launchers: L[]; names: Rec
                   <TableCell className="whitespace-normal">{l.name}{l.version && <span className="block text-xs text-muted-foreground">v{l.version}</span>}</TableCell>
                   <TableCell>{l.family || ''}</TableCell>
                   <TableCell className="whitespace-normal">{f.runtime || l.tech || ''}{f.runtimeReleased && <span className="block text-xs text-muted-foreground">released {f.runtimeReleased}</span>}</TableCell>
-                  <TableCell className="min-w-44 whitespace-normal" title={f.runtimeSupportNote || ''}>
-                    {f.runtimeSupported != null && (
-                      <Badge variant="outline" className={f.runtimeSupported ? 'border-st-live/40 text-st-live' : 'border-st-closing/40 bg-st-closing/10 text-st-closing'}>
-                        {f.runtimeSupported ? 'In support' : 'Out of support'}
-                      </Badge>
-                    )}
-                    {f.support && <span className="mt-1 block text-xs text-muted-foreground">{f.support}</span>}
-                  </TableCell>
+                  <TableCell><SupportBadge f={f} /></TableCell>
                   <TableCell className="text-center"><YesNo v={l.selfContained} why={deps.length ? 'Needs ' + deps.join(', ') : null} /></TableCell>
                   <TableCell className="text-center"><YesNo v={f.native} why={f.nativeNote} /></TableCell>
                   <TableCell className="text-center"><YesNo v={f.arch ? f.arch === 'x64' || f.arch === 'arm64' : null} why={f.arch} /></TableCell>
