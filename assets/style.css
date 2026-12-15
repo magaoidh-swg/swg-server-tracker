@@ -50,7 +50,7 @@ body {
   color: var(--text);
   font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-.wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.wrap { width: 100%; margin: 0; padding: 0 clamp(16px, 3vw, 48px); }
 header { padding-top: 40px; }
 h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.01em; }
 h2 { font-size: 1.3rem; margin: 48px 0 12px; }
@@ -113,7 +113,7 @@ td.quick a { margin-right: 6px; }
 footer { color: var(--muted); font-size: 0.85rem; padding-top: 32px; padding-bottom: 40px; border-top: 1px solid var(--border); margin-top: 48px; }
 
 /* Feature matrix */
-.matrix-scroll { max-height: 75vh; }
+.matrix-scroll { max-height: 80vh; }
 table.matrix { width: auto; font-size: 0.85rem; }
 .matrix th, .matrix td { border-bottom: 1px solid var(--border); padding: 6px 8px; }
 .matrix thead th { position: sticky; background: var(--surface); z-index: 2; }
@@ -145,3 +145,27 @@ table.matrix { width: auto; font-size: 0.85rem; }
 .matrix th.feat { height: 170px; }
 .matrix tr.grprow th, .matrix tr.grprow td { background: var(--bg); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding-top: 10px; }
 .matrix tbody th.stick { min-width: 170px; }
+
+/* Full-width layout: prose stays readable, tables use the whole width */
+main section > p, main section > ul { max-width: 90ch; }
+.matrix-scroll .matrix { width: 100%; }
+.matrix td.cell { width: auto; }
+
+@media (max-width: 900px) {
+  h1 { font-size: 1.6rem; }
+  h2 { margin-top: 36px; }
+  table { font-size: 0.86rem; }
+  th, td { padding: 7px 8px; }
+  td.client { min-width: 160px; }
+  .matrix th.stick, .matrix tbody th.stick { min-width: 120px; font-size: 0.8rem; }
+  .matrix th.feat { height: 140px; font-size: 0.78rem; }
+  .matrix td.cell { min-width: 26px; padding: 4px; }
+  .mk { width: 20px; height: 20px; line-height: 20px; font-size: 0.8rem; }
+}
+@media (max-width: 560px) {
+  header { padding-top: 24px; }
+  .lede { font-size: 1rem; }
+  .filters input, .filters select { flex: 1 1 100%; }
+  .cards, .legend { grid-template-columns: 1fr; }
+  .matrix th.stick, .matrix tbody th.stick { min-width: 96px; max-width: 120px; white-space: normal; }
+}
