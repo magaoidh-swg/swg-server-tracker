@@ -1,6 +1,6 @@
 (async function () {
   const [data, feat] = await Promise.all(
-    ['data/servers.json', 'data/features.json'].map(async u => (await fetch(u)).json()));
+    ['data/servers.json', 'data/features.json'].map(async u => (await fetch(u, { cache: 'no-cache' })).json()));
   const L = data.legend;
   const label = {
     backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (ANH)', 'nge-source': 'SWG-Source (SOE)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
@@ -252,7 +252,7 @@
 
   // Launcher gallery
   try {
-    const lj = await (await fetch('data/launchers.json')).json();
+    const lj = await (await fetch('data/launchers.json', { cache: 'no-cache' })).json();
     const all = lj.launchers || [];
     const items = all.filter(l => !l.status);
     const missing = all.filter(l => l.status);
