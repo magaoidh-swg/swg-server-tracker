@@ -4,7 +4,7 @@
     "backend": {
       "core3": "Core3: the SWGEmu team's clean-room Pre-CU emulator (C++ engine3 + Lua), AGPL-3.0.",
       "mmoserver": "MMOServer: the SWG:ANH team's clean-room Pre-CU emulator (C++ and Lua, from 2009), GPL-3.0.",
-      "nge-source": "Built from SOE's leaked NGE server source, usually via the SWG-Source project.",
+      "nge-source": "SWG-Source: built from SOE's leaked NGE server source, maintained by the SWG-Source project.",
       "holocore": "Holocore: the ProjectSWG team's clean-room CU emulator (Kotlin/Java on the JVM), AGPL-3.0.",
       "unknown": "Not stated by the project."
     },
@@ -1567,12 +1567,12 @@
     {
       "id": "new-beginnings",
       "name": "SWG New Beginnings (SWGNB)",
-      "backend": "unknown",
+      "backend": "core3",
       "era": "pre-cu",
       "status": "dev",
       "client": "Own 64-bit Pre-CU 14.1 client with native DX12 (SWGNB64.exe, \"SwgClient_r 2.0b\"), DLSS/XeSS + SWGNB launcher",
       "source": "partial",
-      "summary": "Pre-CU with custom content (Hoth, Gungan zone, familiars, podracer and other vehicles, structure management UI). Ships a modern 64-bit Pre-CU 14.1 client with a native DX12 renderer and ~16 GB of its own archives. The protocol means a Pre-CU emulator server (most likely Core3: Lua hiring, port 44453), but the backend isn't stated.",
+      "summary": "Pre-CU with custom content (Hoth, Gungan zone, familiars, podracer and other vehicles, structure management UI). Ships a modern 64-bit Pre-CU 14.1 client with a native DX12 renderer and ~16 GB of its own archives. Runs on a Pre-CU emulator, almost certainly Core3 (inferred: the 14.1 client protocol, Lua hiring and port 44453), though the team does not name it.",
       "links": {
         "site": "https://swgnb.com/",
         "github": "https://github.com/SWGNB",
@@ -1588,6 +1588,11 @@
           "claim": "Can't find GitHub",
           "verdict": "corrected",
           "note": "github.com/SWGNB exists with one installer repo."
+        },
+        {
+          "claim": "Backend",
+          "verdict": "confirmed",
+          "note": "Inferred as Core3: its 14.1 client needs a Pre-CU emulator, the team hires Lua scripters, and it uses port 44453. Not stated by the team."
         }
       ],
       "highlights": [

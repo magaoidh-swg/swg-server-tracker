@@ -173,7 +173,7 @@ main section > p, main section > ul { max-width: 90ch; }
 /* Matrix: fixed column widths so it fits ~27 servers at 1280px */
 table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 .matrix col.c-feat { width: 180px; }
-.matrix col.c-srv { width: 36px; }
+.matrix col.c-srv { width: 34px; }
 .matrix th.grp { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.75rem; padding: 6px 4px; }
 .matrix td.cell { min-width: 0; padding: 4px 2px; }
 .matrix th.feat { overflow: hidden; }
@@ -187,3 +187,7 @@ table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 
 .matrix .gstart { border-left: 2px solid var(--border); }
 .m-key { font-size: 0.85rem; color: var(--muted); }
+.matrix th.grp { white-space: normal; line-height: 1.2; padding: 6px 4px; }
+.matrix th.grp .g-arch { display: block; font-weight: 700; font-size: 0.8rem; }
+.matrix th.grp .g-team { display: block; font-weight: 400; font-size: 0.72rem; color: var(--muted); }
+.matrix thead tr:nth-child(2) th { top: 46px; }

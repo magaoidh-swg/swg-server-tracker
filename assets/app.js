@@ -3,7 +3,7 @@
     ['data/servers.json', 'data/features.json'].map(async u => (await fetch(u)).json()));
   const L = data.legend;
   const label = {
-    backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (SWG:ANH)', 'nge-source': 'NGE source (SWG-Source)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
+    backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (ANH)', 'nge-source': 'SWG-Source (SOE)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
     era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
     status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
     source: { public: 'Public', partial: 'Partial', closed: 'Closed' }
@@ -123,15 +123,15 @@
   const info = document.getElementById('m-info');
 
   // Features down the side (grouped), servers across the top (grouped by backend family).
-  // One column group per server architecture. Narrow groups use their short label; the full
-  // name is in the tooltip and the key below the matrix.
+  // One column group per server architecture: name on top, team underneath.
   const colGroups = [
-    { id: 'core3', full: 'Core3 · SWGEmu team', short: 'Core3' },
-    { id: 'mmoserver', full: 'MMOServer · SWG:ANH team', short: 'ANH' },
-    { id: 'holocore', full: 'Holocore · ProjectSWG team', short: 'PSWG' },
-    { id: 'unknown', full: 'Backend unknown', short: '?' },
-    { id: 'nge-source', full: 'NGE source · SWG-Source', short: 'NGE' }
+    { id: 'core3', arch: 'Core3', team: 'SWGEmu' },
+    { id: 'mmoserver', arch: 'MMOServer', team: 'ANH' },
+    { id: 'holocore', arch: 'Holocore', team: 'ProjectSWG' },
+    { id: 'nge-source', arch: 'SWG-Source', team: 'SOE' },
+    { id: 'unknown', arch: 'Unknown', team: 'not stated' }
   ];
+  const MIN_GROUP_PX = 84; // wide enough for the two-line group label
   function renderMatrix(list) {
     const groups = feat.groups.filter(g => !groupSel.value || g.id === groupSel.value);
     const cols = colGroups.flatMap(g => list.filter(s => s.backend === g.id));
@@ -142,7 +142,8 @@
     const head2 = el('tr');
     for (const g of colGroups) {
       const n = cols.filter(s => s.backend === g.id).length;
-      if (n) head1.append(el('th', { colspan: String(n), class: 'grp gstart', scope: 'colgroup', title: g.full }, n >= 4 ? g.full : g.short));
+      if (n) head1.append(el('th', { colspan: String(n), class: 'grp gstart', scope: 'colgroup', title: g.arch + ' (' + g.team + ')' },
+        el('span', { class: 'g-arch' }, g.arch), el('span', { class: 'g-team' }, '(' + g.team + ')')));
     }
     for (const s of cols)
       head2.append(el('th', { class: 'feat' + gs(s), scope: 'col', title: s.name + ' · ' + label.backend[s.backend] + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
@@ -172,7 +173,12 @@
         body.append(tr);
       }
     }
-    const colgroup = el('colgroup', {}, el('col', { class: 'c-feat' }), ...cols.map(() => el('col', { class: 'c-srv' })));
+    // Groups with only one or two servers get wider columns so their label fits.
+    const groupSize = id => cols.filter(s => s.backend === id).length;
+    const colgroup = el('colgroup', {}, el('col', { class: 'c-feat' }), ...cols.map(s => {
+      const n = groupSize(s.backend);
+      return el('col', n * 34 < MIN_GROUP_PX ? { class: 'c-srv', style: 'width:' + Math.ceil(MIN_GROUP_PX / n) + 'px' } : { class: 'c-srv' });
+    }));
     table.replaceChildren(colgroup, el('thead', {}, head1, head2), body);
   }
 

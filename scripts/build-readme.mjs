@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const data = JSON.parse(readFileSync('data/servers.json', 'utf8'));
 const label = {
-  backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (SWG:ANH)', 'nge-source': 'NGE source (SWG-Source)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
+  backend: { core3: 'Core3 (SWGEmu)', mmoserver: 'MMOServer (ANH)', 'nge-source': 'SWG-Source (SOE)', holocore: 'Holocore (ProjectSWG)', unknown: 'Unknown' },
   era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
   status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
   source: { public: '🟢 Public', partial: '🟡 Partial', closed: '🔴 Closed' }
@@ -12,10 +12,10 @@ const label = {
 const cell = s => String(s ?? '').replace(/\|/g, '\\|');
 const groups = [
   ['core3', 'Core3 (SWGEmu team)'],
-  ['mmoserver', 'MMOServer (SWG:ANH team)'],
+  ['mmoserver', 'MMOServer (ANH team)'],
   ['holocore', 'Holocore (ProjectSWG team)'],
   ['unknown', 'Backend not stated'],
-  ['nge-source', 'NGE source based (SWG-Source and the leaked NGE code)']
+  ['nge-source', "SWG-Source (built from SOE's leaked NGE code)"]
 ];
 
 let out = '';
@@ -52,7 +52,7 @@ const feat = JSON.parse(readFileSync('data/features.json', 'utf8'));
 const mk = { stock: '✅', custom: '⭐', no: '➖', planned: '🕒' };
 let m = `# Feature matrix\n\nWhat each server has changed or added compared to the original game of its era.\nGenerated from \`data/servers.json\` and \`data/features.json\` (checked ${data.updated}).\nThe [website](https://magaoidh-swg.github.io/swg-server-tracker/#matrix-h) shows the notes and sources for every cell.\n\n`;
 m += Object.entries(feat.values).map(([v, t]) => `${mk[v] || '(blank)'} **${v}**: ${t}`).join('  \n') + '\n';
-const fams = ['core3', 'mmoserver', 'holocore', 'unknown', 'nge-source'];
+const fams = ['core3', 'mmoserver', 'holocore', 'nge-source', 'unknown'];
 const order = fams.flatMap(f => data.servers.filter(s => s.backend === f));
 m += '\nServers are grouped by backend: ' + fams.map(f => label.backend[f]).join(', ') + '.\n';
 for (const g of feat.groups) {
