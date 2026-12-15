@@ -83,6 +83,11 @@ td.client { color: var(--muted); min-width: 220px; }
 .st-dev, .st-dormant { color: var(--dev); }
 .st-closing { color: var(--closing); }
 .st-offline, .st-unknown { color: var(--off); }
+.src-public { color: var(--confirmed); }
+.src-partial { color: var(--dev); }
+.src-closed { color: var(--closing); }
+td.quick { white-space: nowrap; font-size: 0.88rem; }
+td.quick a { margin-right: 6px; }
 
 .detail p { margin: 0 0 10px; max-width: 80ch; }
 .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 10px; padding: 0; list-style: none; }

@@ -2,7 +2,7 @@
   const data = await (await fetch('data/servers.json')).json();
   const L = data.legend;
   const label = {
-    backend: { core3: 'Core3', 'nge-source': 'NGE source', holocore: 'Holocore', unknown: 'Unknown' },
+    backend: { core3: 'Core3', mmoserver: 'MMOServer (ANH)', 'nge-source': 'NGE source', holocore: 'Holocore', unknown: 'Unknown' },
     era: { 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE', hybrid: 'Hybrid' },
     status: { live: 'Live', beta: 'Beta', dev: 'In development', closing: 'Closing', dormant: 'Dormant', offline: 'Offline', unknown: 'Unknown' },
     source: { public: 'Public', partial: 'Partial', closed: 'Closed' }
@@ -30,8 +30,27 @@
     statusOrder.indexOf(a.status) - statusOrder.indexOf(b.status) || a.name.localeCompare(b.name));
   const tbody = document.querySelector('#servers tbody');
 
+  // The main ways in: website, wiki, Discord, and code (source repo or GitHub/GitLab org).
+  function quickLinks(s) {
+    const l = s.links || {};
+    const picks = [
+      ['Site', l.site || l.site2],
+      ['Wiki', l.wiki],
+      ['Discord', l.discord],
+      ['Code', l.source || l.github || l.gitlab]
+    ];
+    const td = el('td', { class: 'quick' });
+    for (const [name, url] of picks) {
+      if (!url) continue;
+      const a = el('a', { href: url, rel: 'noopener' }, name);
+      a.addEventListener('click', e => e.stopPropagation());
+      td.append(a, ' ');
+    }
+    return td;
+  }
+
   function detail(s) {
-    const td = el('td', { colspan: '6' });
+    const td = el('td', { colspan: '7' });
     td.append(el('p', {}, s.summary));
     if (s.launched) td.append(el('p', {}, el('strong', {}, 'Launched: '), s.launched));
     const links = el('ul', { class: 'links' });
@@ -64,7 +83,8 @@
         el('td', {}, label.era[s.era]),
         el('td', { class: 'client' }, s.client),
         el('td', {}, el('span', { class: 'tag st-' + s.status }, label.status[s.status])),
-        el('td', {}, label.source[s.source]));
+        el('td', {}, el('span', { class: 'tag src-' + s.source }, label.source[s.source])),
+        quickLinks(s));
       const d = detail(s);
       const toggle = () => {
         d.hidden = !d.hidden;
@@ -83,7 +103,8 @@
   for (const c of data.clients) {
     const card = el('article', { class: 'card' },
       el('h3', {}, c.name),
-      el('p', { class: 'arch' }, `${label.era[c.era]} · ${c.arch} · ${label.source[c.source]} source`),
+      el('p', { class: 'arch' }, `${label.era[c.era]} · ${c.arch} · `,
+        el('span', { class: 'tag src-' + c.source }, label.source[c.source] + ' source')),
       el('p', {}, c.summary));
     if (c.usedBy) card.append(el('p', {}, el('strong', {}, 'Used by: '), c.usedBy.map(id => byId[id]).join(', ')));
     for (const [k, url] of Object.entries(c.links || {})) card.append(el('a', { href: url, rel: 'noopener' }, k));
