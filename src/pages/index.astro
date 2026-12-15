@@ -1,0 +1,56 @@
+---
+import Base from '@/layouts/Base.astro';
+import ServerTable from '@/components/ServerTable';
+import { Card, CardContent } from '@/components/ui/card';
+import { servers, data, launchers, url, issueUrl } from '@/lib/site';
+
+const live = servers.filter(s => s.status === 'live').length;
+const captured = launchers.filter(l => !l.status);
+const techs = new Set(captured.map(l => l.family || l.tech).filter(Boolean)).size;
+const stats = [
+  [String(servers.length), 'servers tracked', url('')],
+  [String(live), 'live right now', url('')],
+  [String(captured.length), 'different launchers', url('launchers/')],
+  [String(techs), 'launcher technologies', url('launchers/')]
+];
+---
+<Base>
+  <section class="grid items-center gap-8 lg:grid-cols-[1fr_minmax(0,26rem)]">
+    <div class="space-y-4">
+      <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Every Star Wars Galaxies server, side by side</h1>
+      <p class="max-w-2xl text-lg leading-relaxed text-muted-foreground">So you'd like to play Star Wars Galaxies again. Easy. Pick an era: Pre-CU, CU or NGE. Pick one of {servers.length} servers. Check its client speaks that era's protocol, because none of them speak both. Install its launcher (each one has its own), join its Discord, read its wiki, and hope it's still running next year. Then do it all again, because your friends picked a different server.</p>
+      <p class="max-w-2xl leading-relaxed text-muted-foreground">Nobody planned it this way. Every team started with good intentions, its own code, its own launcher and its own donation page, and twenty years on there are dozens of them. This is the map we wished we'd had.</p>
+      <p class="text-sm text-muted-foreground">Last checked {data.updated} · Spotted something wrong? <a class="tlink" href={issueUrl()}>Open an issue</a> with links or screenshots.</p>
+    </div>
+    <figure class="mx-auto w-full max-w-md">
+      <img class="w-full rounded-xl border shadow-sm" src={url('assets/fun-begins.jpg')} width="720" height="534" alt="Anakin Skywalker grinning in his starfighter cockpit, captioned: This is where the fun begins.">
+    </figure>
+  </section>
+
+  <section class="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4" aria-label="At a glance">
+    {stats.map(([n, t, href]) => (
+      <a href={href} class="group">
+        <Card className="h-full py-4 transition-colors group-hover:bg-muted/50">
+          <CardContent className="px-4">
+            <div class="text-3xl font-semibold tabular-nums">{n}</div>
+            <div class="text-sm text-muted-foreground">{t}</div>
+          </CardContent>
+        </Card>
+      </a>
+    ))}
+  </section>
+
+  <section class="mt-12" aria-labelledby="servers-h">
+    <div class="mb-4 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <h2 id="servers-h" class="text-2xl font-semibold tracking-tight">Servers</h2>
+        <p class="mt-1 text-muted-foreground">What each one runs on, which client it uses, how open its code is, what it costs, and where to find it.</p>
+      </div>
+      <figure class="w-32 shrink-0 self-start sm:self-auto">
+        <img class="rounded-lg border" src={url('assets/came-across-my-desk.jpg')} width="600" height="541" loading="lazy" alt="Jordan Belfort on the phone in The Wolf of Wall Street, captioned: something just came across my desk, John.">
+        <figcaption class="mt-1 text-xs italic text-muted-foreground">Another new server, announced on r/swg.</figcaption>
+      </figure>
+    </div>
+    <ServerTable client:load servers={servers} base={url('')} />
+  </section>
+</Base>

@@ -1,0 +1,44 @@
+---
+import Base from '@/layouts/Base.astro';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { data, label, issueUrl } from '@/lib/site';
+
+const keys = ['backend', 'era', 'status', 'source'];
+---
+<Base title="About">
+  <div class="max-w-3xl space-y-3">
+    <h1 class="text-3xl font-semibold tracking-tight">About this tracker</h1>
+    <p class="leading-relaxed text-muted-foreground">A community-maintained, unofficial comparison of Star Wars Galaxies private servers. Facts come from each project's own pages, public repositories and, where we could, the installed launcher and client files. Each claim we checked is marked on the server's page as confirmed, corrected or unverified.</p>
+    <p class="leading-relaxed text-muted-foreground">Spotted something wrong, or a server we've missed? <a class="tlink" href={issueUrl()}>Open an issue</a> with links or screenshots as evidence.</p>
+  </div>
+
+  <section class="mt-10" aria-labelledby="legend-h">
+    <h2 id="legend-h" class="mb-4 text-xl font-semibold tracking-tight">What the labels mean</h2>
+    <div class="grid gap-4 md:grid-cols-2">
+      {keys.map(key => (
+        <Card>
+          <CardHeader><CardTitle className="capitalize">{key}</CardTitle></CardHeader>
+          <CardContent>
+            <dl class="space-y-3 text-sm">
+              {Object.entries(data.legend[key]).map(([v, text]) => (
+                <div><dt class="font-medium">{label[key][v]}</dt><dd class="leading-relaxed text-muted-foreground">{text}</dd></div>
+              ))}
+            </dl>
+          </CardContent>
+        </Card>
+      ))}
+    </div>
+  </section>
+
+  <section class="mt-10 max-w-3xl" aria-labelledby="ours-h">
+    <h2 id="ours-h" class="text-xl font-semibold tracking-tight">Our own work (magaoidh-swg)</h2>
+    <p class="mt-2 text-muted-foreground">Not public servers. We self-host for a small group and publish what we can.</p>
+    <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed">
+      <li>A customised SWGEmu Core3 server (Pre-CU), with server-driven companions. <a class="tlink" href="https://github.com/magaoidh-swg/swgemu-Core3">swgemu-Core3</a></li>
+      <li>A customised SWG-Source NGE server. <a class="tlink" href="https://github.com/magaoidh-swg/swgsource-main">swgsource-main</a></li>
+      <li>NGE client fixes, such as a larger maximum camera zoom, on the 64-bit SWG 2.0 client.</li>
+      <li>An AI dungeon master that runs events on the server. <a class="tlink" href="https://github.com/magaoidh-swg/openclaw-swg">openclaw-swg</a></li>
+    </ul>
+    <p class="mt-3 text-sm"><a class="tlink" href="https://github.com/magaoidh-swg">github.com/magaoidh-swg</a></p>
+  </section>
+</Base>

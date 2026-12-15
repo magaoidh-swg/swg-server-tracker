@@ -1,0 +1,159 @@
+import { useState } from 'react';
+import { Badge } from '@/components/ui/badge';
+import { Card } from '@/components/ui/card';
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
+import { cn } from '@/lib/utils';
+
+type L = any;
+const FAMILY_ORDER = ['Qt (C++)', 'Tauri', '.NET', 'Java', 'Kotlin (JVM)', 'Electron'];
+
+function YesNo({ v, why }: { v?: boolean | null; why?: string | null }) {
+  const text = v === true ? 'Yes' : v === false ? 'No' : 'Not checked';
+  const mark = v === true ? <span className="mk mk-yes">✓</span> : v === false ? <span className="mk mk-nope">✕</span> : <span className="text-muted-foreground">–</span>;
+  if (!why) return <>{mark}<span className="sr-only">{text}</span></>;
+  return (
+    <Tooltip>
+      <TooltipTrigger className="cursor-help">{mark}<span className="sr-only">{text}</span></TooltipTrigger>
+      <TooltipContent className="max-w-64">{why}</TooltipContent>
+    </Tooltip>
+  );
+}
+
+export function LauncherTable({ launchers, names }: { launchers: L[]; names: Record<string, string> }) {
+  const rank = (l: L) => { const i = FAMILY_ORDER.indexOf(l.family); return i < 0 ? FAMILY_ORDER.length : i; };
+  const rows = launchers.filter(l => !l.status).sort((a, b) => rank(a) - rank(b) || (names[a.server] || a.server).localeCompare(names[b.server] || b.server));
+  const cols: [string, string][] = [
+    ['Self-contained', 'Runs without installing anything first'],
+    ['Native', 'No bundled browser engine and no virtual machine'],
+    ['64-bit', 'The launcher program is 64-bit'],
+    ['Signed', 'The program carries a valid code-signing signature'],
+    ['Auto-updates', 'Updates itself']
+  ];
+  return (
+    <TooltipProvider delayDuration={150}>
+      <div className="overflow-hidden rounded-lg border bg-card">
+        <Table className="min-w-[1000px]">
+          <TableHeader className="bg-muted/50">
+            <TableRow>
+              <TableHead>Server</TableHead>
+              <TableHead>Launcher</TableHead>
+              <TableHead>Built with</TableHead>
+              <TableHead>Runtime</TableHead>
+              <TableHead title="Whether the runtime version is still supported by its makers">Runtime support</TableHead>
+              {cols.map(([n, t]) => <TableHead key={n} title={t} className="text-center">{n}</TableHead>)}
+              <TableHead title="Systems the server offers a launcher for">Platforms</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {rows.map(l => {
+              const f = l.facts || {};
+              const deps: string[] = l.dependencies || [];
+              return (
+                <TableRow key={l.server + l.name}>
+                  <TableCell className="font-medium">{names[l.server] || l.server}</TableCell>
+                  <TableCell className="whitespace-normal">{l.name}{l.version && <span className="block text-xs text-muted-foreground">v{l.version}</span>}</TableCell>
+                  <TableCell>{l.family || ''}</TableCell>
+                  <TableCell className="whitespace-normal">{f.runtime || l.tech || ''}{f.runtimeReleased && <span className="block text-xs text-muted-foreground">released {f.runtimeReleased}</span>}</TableCell>
+                  <TableCell className="min-w-44 whitespace-normal" title={f.runtimeSupportNote || ''}>
+                    {f.runtimeSupported != null && (
+                      <Badge variant="outline" className={f.runtimeSupported ? 'border-st-live/40 text-st-live' : 'border-st-closing/40 bg-st-closing/10 text-st-closing'}>
+                        {f.runtimeSupported ? 'In support' : 'Out of support'}
+                      </Badge>
+                    )}
+                    {f.support && <span className="mt-1 block text-xs text-muted-foreground">{f.support}</span>}
+                  </TableCell>
+                  <TableCell className="text-center"><YesNo v={l.selfContained} why={deps.length ? 'Needs ' + deps.join(', ') : null} /></TableCell>
+                  <TableCell className="text-center"><YesNo v={f.native} why={f.nativeNote} /></TableCell>
+                  <TableCell className="text-center"><YesNo v={f.arch ? f.arch === 'x64' || f.arch === 'arm64' : null} why={f.arch} /></TableCell>
+                  <TableCell className="text-center"><YesNo v={f.signed} why={f.signer} /></TableCell>
+                  <TableCell className="text-center"><YesNo v={f.autoUpdate} why={f.autoUpdateHow} /></TableCell>
+                  <TableCell>
+                    {f.platforms && (
+                      <span className="flex gap-1">
+                        {([['windows', 'W', 'Windows'], ['macos', 'M', 'macOS'], ['linux', 'L', 'Linux']] as const).map(([k, n, full]) => {
+                          const has = f.platforms.includes(k);
+                          return <span key={k} title={(has ? '' : 'No ') + full}
+                            className={cn('inline-flex size-6 items-center justify-center rounded border text-xs font-medium', has ? 'border-foreground/30 bg-muted text-foreground' : 'border-dashed text-muted-foreground/50')}>{n}</span>;
+                        })}
+                      </span>
+                    )}
+                  </TableCell>
+                </TableRow>
+              );
+            })}
+          </TableBody>
+        </Table>
+      </div>
+    </TooltipProvider>
+  );
+}
+
+const WHY: Record<string, string> = { 'no-launcher': 'No launcher', 'not-public': 'Not publicly downloadable', unreachable: "Couldn't download", pending: 'Screenshot to follow' };
+
+export default function LauncherGallery({ launchers, names, base }: { launchers: L[]; names: Record<string, string>; base: string }) {
+  const [open, setOpen] = useState<{ src: string; alt: string; cap: string } | null>(null);
+  const items = launchers.filter(l => !l.status);
+  const missing = launchers.filter(l => l.status);
+  const src = (p: string) => base + p.replace(/^\//, '');
+  return (
+    <>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map(l => {
+          const name = names[l.server] || l.server;
+          const shots: { src: string; caption?: string }[] = l.shots || (l.image ? [{ src: l.image, caption: 'Before login' }] : []);
+          const cap = name + ' · ' + l.name + (l.version ? ' ' + l.version : '') + (l.tech ? ' · ' + l.tech : '');
+          const deps: string[] = l.dependencies || [];
+          const show = (sh: { src: string; caption?: string }) => setOpen({ src: src(sh.src), alt: 'The ' + name + ' launcher' + (sh.caption ? ', ' + sh.caption.toLowerCase() : ''), cap: cap + (sh.caption ? ' · ' + sh.caption : '') });
+          return (
+            <Card key={l.server + l.name} className="gap-0 overflow-hidden py-0">
+              {shots.length ? (
+                <button type="button" onClick={() => show(shots[0])} aria-label={'Enlarge ' + name + ' launcher'} className="block aspect-video overflow-hidden bg-muted outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                  <img src={src(shots[0].src)} alt={'The ' + name + ' launcher'} loading="lazy" className="size-full object-cover object-top transition-transform duration-300 hover:scale-[1.02]" />
+                </button>
+              ) : <div className="flex aspect-video items-center justify-center bg-muted text-sm text-muted-foreground">No screenshot</div>}
+              {shots.length > 1 && (
+                <div className="flex gap-2 overflow-x-auto border-t p-2">
+                  {shots.map(sh => (
+                    <button key={sh.src} type="button" onClick={() => show(sh)} className="w-24 shrink-0 text-left text-xs text-muted-foreground" aria-label={name + ': ' + (sh.caption || 'screenshot')}>
+                      <img src={src(sh.src)} alt="" loading="lazy" className="aspect-video w-full rounded border object-cover" />
+                      <span className="line-clamp-1">{sh.caption}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+              <div className="space-y-2 p-4">
+                <div><div className="font-medium">{name}</div><div className="text-sm text-muted-foreground">{l.name}{l.version ? ' ' + l.version : ''}</div></div>
+                <div className="flex flex-wrap gap-1.5">
+                  {l.tech && <Badge variant="secondary">{l.tech}</Badge>}
+                  {deps.length > 0 ? <Badge variant="outline" className="border-st-closing/40 text-st-closing" title="You must install this yourself first">Needs: {deps.join(', ')}</Badge>
+                    : l.selfContained ? <Badge variant="outline" className="border-st-live/40 text-st-live" title="Runs without installing anything first">Self-contained</Badge> : null}
+                  {(l.systemComponents || []).map((c: string) => <Badge key={c} variant="outline" title="Usually already present on Windows 10/11">{c}</Badge>)}
+                </div>
+                {l.note && <p className="text-sm leading-relaxed text-muted-foreground">{l.note}</p>}
+              </div>
+            </Card>
+          );
+        })}
+        {missing.map(l => (
+          <Card key={l.server} className="gap-0 overflow-hidden border-dashed py-0">
+            <div className="flex aspect-video items-center justify-center bg-muted/40 text-sm text-muted-foreground">{WHY[l.status] || 'Not captured'}</div>
+            <div className="space-y-1 p-4">
+              <div className="font-medium">{names[l.server] || l.server}</div>
+              {l.name && <div className="text-sm text-muted-foreground">{l.name}{l.version ? ' ' + l.version : ''}</div>}
+              <p className="text-sm leading-relaxed text-muted-foreground">{l.reason}</p>
+            </div>
+          </Card>
+        ))}
+      </div>
+      <Dialog open={!!open} onOpenChange={o => !o && setOpen(null)}>
+        <DialogContent className="max-w-[min(96vw,1400px)] sm:max-w-[min(96vw,1400px)]">
+          <DialogTitle className="pr-8 text-sm font-medium">{open?.cap}</DialogTitle>
+          <DialogDescription className="sr-only">Full-size launcher screenshot</DialogDescription>
+          {open && <img src={open.src} alt={open.alt} className="max-h-[80vh] w-full rounded-md object-contain" />}
+        </DialogContent>
+      </Dialog>
+    </>
+  );
+}

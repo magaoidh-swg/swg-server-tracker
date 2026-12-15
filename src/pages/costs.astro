@@ -1,0 +1,112 @@
+---
+import Base from '@/layouts/Base.astro';
+import { Card, CardContent } from '@/components/ui/card';
+import { Table, TableBody, TableCell, TableFooter, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+import { data, url } from '@/lib/site';
+import { fmtMoney, perMonthUSD, projection } from '@/lib/money.js';
+
+const rows = [...data.servers].sort((a, b) => {
+  const k = (s: any) => (perMonthUSD((s.funding || {}).cost) ?? -1);
+  return k(b) - k(a) || a.name.localeCompare(b.name);
+});
+const t = { cost: 0, goal: 0, raised: 0, nCost: 0, nGoal: 0, nRaised: 0, any: 0 };
+const table = rows.map(s => {
+  const f: any = s.funding || {};
+  if (f.cost || f.goal || f.raised) t.any++;
+  const c = perMonthUSD(f.cost), g = perMonthUSD(f.goal), r = perMonthUSD(f.raised);
+  if (c != null) { t.cost += c; t.nCost++; }
+  if (g != null) { t.goal += g; t.nGoal++; }
+  if (r != null) { t.raised += r; t.nRaised++; }
+  const pct = f.raised && f.raised.percent != null ? f.raised.percent
+    : (f.raised && f.goal && f.raised.amount != null && f.goal.amount && f.raised.currency === f.goal.currency
+      ? Math.round(100 * f.raised.amount / f.goal.amount) : null);
+  return { s, f, pct };
+});
+const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US') + ' / month';
+const yr = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
+const p = projection(data.servers);
+const tiles = [
+  ['Published running costs', yr(p.costYear) + ' / year', p.costServers + ' servers state what they cost; monthly costs × 12', false],
+  ['Published donation goals', yr(p.goalYear) + ' / year', p.goalServers + ' servers in US dollars' + (p.goalServersGBP ? ', plus £' + Math.round(p.goalYearGBP).toLocaleString('en-GB') + ' / year from ' + p.goalServersGBP + ' in pounds' : ''), false],
+  ['Raised in 2026 so far', yr(p.raised2026), 'only the ' + p.raised2026Servers + ' servers that publish a yearly total', false],
+  ['Rough scene-wide estimate', '~' + yr(p.estimateYear) + ' / year', 'All ' + p.live + ' live servers: their published cost or goal where given (' + p.estPublished + '), otherwise the median published cost of ' + yr(p.median) + ' / month. An estimate, not a measurement', true]
+] as const;
+---
+<Base title="Running costs">
+  <div class="grid gap-6 md:grid-cols-[1fr_18rem] md:items-end">
+    <div class="space-y-3">
+      <h1 class="text-3xl font-semibold tracking-tight">Running costs and donations</h1>
+      <p class="leading-relaxed text-muted-foreground">What each server says it costs to run, the donation goal it shows, and how much it has raised so far. A <strong class="text-foreground">?</strong> means the server doesn't publish that figure. Each number links to where it was shown, with the date it was checked.</p>
+      <p class="text-sm text-muted-foreground">{t.any} of {data.servers.length} servers publish at least one figure. Together the published running costs come to about {usd(t.cost)} ({t.nCost} servers).</p>
+    </div>
+    <figure>
+      <img class="rounded-lg border" src={url('assets/buy-more.jpg')} width="720" height="301" loading="lazy" alt="Jordan Belfort on the phone in The Wolf of Wall Street, captioned: The only problem you're gonna have is that you didn't buy more.">
+      <figcaption class="mt-1 text-xs italic text-muted-foreground">Every donation page, give or take.</figcaption>
+    </figure>
+  </div>
+
+  <section class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-label="Annual cost projection">
+    {tiles.map(([l, v, sub, est]) => (
+      <Card className={'gap-1 py-4 ' + (est ? 'border-dashed bg-muted/30' : '')}>
+        <CardContent className="space-y-1 px-4">
+          <div class="text-xs font-medium uppercase tracking-wide text-muted-foreground">{l}</div>
+          <div class="text-2xl font-semibold tabular-nums">{v}</div>
+          <div class="text-xs leading-relaxed text-muted-foreground">{sub}</div>
+        </CardContent>
+      </Card>
+    ))}
+  </section>
+
+  <aside class="mt-8 rounded-lg border-l-4 border-st-beta bg-muted/40 p-5">
+    <h2 class="font-semibold">Why this matters <span class="font-normal text-muted-foreground">(the tracker maintainers' view)</span></h2>
+    <div class="prose-tracker mt-2 max-w-3xl text-sm text-muted-foreground">
+      <p>Every team on this page pays separately for the same things: servers and databases, domains, a launcher (20 different ones, in 6 technologies), client modernisation, and content such as space, new planets or Jedi systems that several teams rebuild in parallel. When a server closes, the content it paid for usually closes with it.</p>
+      <p>The same money, pooled behind shared and open foundations (a maintained server core, one modern client, shared hosting and tooling), would pay fewer duplicate bills and fund work that every community can use. That is the case made in <a href="https://www.reddit.com/r/swg/comments/1yhqrlo/an_open_letter_to_the_swg_community/">An open letter to the SWG community</a>. The figures here are only what servers choose to publish; the real total is higher.</p>
+    </div>
+  </aside>
+
+  <section class="mt-8 space-y-3">
+    <div class="overflow-hidden rounded-lg border bg-card">
+      <Table className="min-w-[760px]">
+        <TableHeader className="bg-muted/50">
+          <TableRow>
+            <TableHead>Server</TableHead><TableHead>Running cost</TableHead><TableHead>Donation goal</TableHead>
+            <TableHead>Donated so far</TableHead><TableHead className="w-44">Progress</TableHead><TableHead>Checked</TableHead>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {table.map(({ s, f, pct }) => (
+            <TableRow>
+              <TableCell className="font-medium"><a class="hover:underline underline-offset-4" href={url('servers/' + s.id + '/')}>{s.name}</a></TableCell>
+              {[f.cost, f.goal, f.raised].map((m: any) => (
+                <TableCell className="whitespace-normal">
+                  {m ? (m.src ? <a class="tlink tabular-nums" href={m.src} rel="noopener">{fmtMoney(m)}</a> : <span class="tabular-nums">{fmtMoney(m)}</span>) : <span class="text-muted-foreground">?</span>}
+                  {m?.note && <span class="block text-xs text-muted-foreground">{m.note}</span>}
+                </TableCell>
+              ))}
+              <TableCell>
+                {pct == null ? <span class="text-muted-foreground">?</span> : (
+                  <span class="flex items-center gap-2">
+                    <span class="h-2 w-24 overflow-hidden rounded-full bg-muted"><span class="block h-full rounded-full bg-st-live" style={'width:' + Math.min(100, pct) + '%'}></span></span>
+                    <span class="text-xs tabular-nums">{pct}%</span>
+                  </span>
+                )}
+              </TableCell>
+              <TableCell className="text-xs text-muted-foreground">{f.asOf || ''}</TableCell>
+            </TableRow>
+          ))}
+        </TableBody>
+        <TableFooter>
+          <TableRow>
+            <TableCell className="font-medium">Total (USD per month)</TableCell>
+            <TableCell>{usd(t.cost)}<span class="block text-xs text-muted-foreground">{t.nCost} servers</span></TableCell>
+            <TableCell>{usd(t.goal)}<span class="block text-xs text-muted-foreground">{t.nGoal} servers</span></TableCell>
+            <TableCell>{usd(t.raised)}<span class="block text-xs text-muted-foreground">{t.nRaised} servers</span></TableCell>
+            <TableCell /><TableCell />
+          </TableRow>
+        </TableFooter>
+      </Table>
+    </div>
+    <p class="text-sm text-muted-foreground">Totals add only amounts published in US dollars per month or per year (yearly figures divided by 12). Other currencies and one-off goals are listed but left out of the totals.</p>
+  </section>
+</Base>

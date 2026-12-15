@@ -1,6 +1,6 @@
 // Money: amounts are stored as published (currency + period). Totals only add USD amounts with a
 // month or year period, converted to per month; everything else is shown but left out of totals.
-function fmtMoney(m) {
+export function fmtMoney(m) {
   if (!m) return '?';
   const sym = { USD: '$', EUR: '€', GBP: '£' }[m.currency] || (m.currency ? m.currency + ' ' : '');
   let s = m.amount != null ? sym + Number(m.amount).toLocaleString('en-US') : '';
@@ -8,14 +8,14 @@ function fmtMoney(m) {
   const per = { month: ' / month', year: ' / year', 'one-off': ' one-off' }[m.period] || '';
   return (s || '?') + (s ? per : '');
 }
-function perMonthUSD(m) {
+export function perMonthUSD(m) {
   if (!m || m.amount == null || m.currency !== 'USD') return null;
   if (m.period === 'month') return m.amount;
   if (m.period === 'year') return m.amount / 12;
   return null;
 }
 // Annual projection from published figures. Everything is labelled by how solid it is.
-function projection(servers) {
+export function projection(servers) {
   const costs = [], goalsUSD = [], gbp = [];
   for (const s of servers) {
     const f = s.funding || {};
@@ -44,4 +44,3 @@ function projection(servers) {
     raised2026: sum(year2026.map(r => r.amount)), raised2026Servers: year2026.length
   };
 }
-if (typeof module !== 'undefined') module.exports = { fmtMoney, perMonthUSD, projection };

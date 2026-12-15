@@ -1,0 +1,138 @@
+---
+import Base from '@/layouts/Base.astro';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { Separator } from '@/components/ui/separator';
+import { StatusBadge, SourceBadge, VerdictBadge } from '@/components/tags';
+import { servers, features, launchers, label, url, linkLabel, issueUrl, type Server } from '@/lib/site';
+import { resolveCell, displayCell, mark, vLabel } from '@/lib/matrix.js';
+import { fmtMoney } from '@/lib/money.js';
+
+export function getStaticPaths() {
+  return servers.map(s => ({ params: { id: s.id }, props: { s } }));
+}
+const { s } = Astro.props as { s: Server };
+const f: any = s.funding || {};
+const d = s.domain;
+const launcher = launchers.find(l => l.server === s.id && !l.status);
+const shot = launcher && (launcher.shots?.[0]?.src || launcher.image);
+const facts: [string, any][] = [
+  ['Backend', label.backend[s.backend]],
+  ['Era', label.era[s.era]],
+  ['Client', s.clientShort],
+  ['Launched', s.launched],
+  ['Domain', d?.name ? d.name + (d.registered ? ', registered ' + d.registered : '') + (d.expires ? ', paid up to ' + d.expires : '') : null],
+  ['Running cost', f.cost ? fmtMoney(f.cost) : null],
+  ['Donation goal', f.goal ? fmtMoney(f.goal) : null],
+  ['Launcher', launcher ? launcher.name + (launcher.version ? ' ' + launcher.version : '') + (launcher.family ? ' (' + launcher.family + ')' : '') : null]
+];
+// This server's column of the matrix, without the rows that don't apply to its era.
+const groups = features.groups.map(g => ({
+  g,
+  rows: g.features.map(ft => ({ ft, c: displayCell(g, resolveCell(s, ft, features)) })).filter(r => r.c.v !== 'na')
+})).filter(x => x.rows.length);
+---
+<Base title={s.name} description={s.tagline}>
+  <nav class="mb-4 text-sm text-muted-foreground"><a class="hover:underline" href={url('')}>Servers</a> / {s.name}</nav>
+  <div class="grid gap-8 lg:grid-cols-[1fr_22rem]">
+    <div class="min-w-0 space-y-8">
+      <header class="space-y-3">
+        <div class="flex flex-wrap items-center gap-3">
+          <h1 class="text-3xl font-semibold tracking-tight">{s.name}</h1>
+          <StatusBadge status={s.status} />
+          <SourceBadge source={s.source} suffix=" source" />
+        </div>
+        <p class="text-lg text-muted-foreground">{s.tagline}</p>
+        <p class="leading-relaxed">{s.summary}</p>
+      </header>
+
+      {s.highlights?.length ? (
+        <section>
+          <h2 class="mb-2 text-lg font-semibold">What stands out</h2>
+          <ul class="list-disc space-y-1.5 pl-5 leading-relaxed">{s.highlights.map(h => <li>{h}</li>)}</ul>
+        </section>
+      ) : null}
+
+      <section>
+        <h2 class="mb-2 text-lg font-semibold">Client</h2>
+        <p class="leading-relaxed">{s.client}</p>
+        {s.inspected && (
+          <div class="mt-3 rounded-lg border bg-muted/30 p-4 text-sm">
+            <p class="font-medium">Client files inspected ({s.inspected.date})</p>
+            <p class="text-xs text-muted-foreground">{s.inspected.method}</p>
+            <ul class="mt-2 list-disc space-y-1 pl-5 leading-relaxed">{s.inspected.findings.map(x => <li>{x}</li>)}</ul>
+          </div>
+        )}
+      </section>
+
+      {s.claims?.length ? (
+        <section>
+          <h2 class="mb-3 text-lg font-semibold">Claims checked</h2>
+          <ul class="space-y-3">
+            {s.claims.map(c => (
+              <li class="flex gap-3 text-sm leading-relaxed">
+                <span class="w-24 shrink-0"><VerdictBadge verdict={c.verdict} /></span>
+                <span>{c.claim}{c.note && <span class="text-muted-foreground"> — {c.note}</span>}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      <section>
+        <div class="mb-3 flex items-baseline justify-between gap-4">
+          <h2 class="text-lg font-semibold">Features</h2>
+          <a class="tlink text-sm" href={url('matrix/')}>Compare in the matrix</a>
+        </div>
+        <p class="mb-4 text-sm text-muted-foreground">Rows that don't apply to {label.era[s.era]} are left out. Faded marks are assumed from the server's base code.</p>
+        <div class="grid gap-4 md:grid-cols-2">
+          {groups.map(({ g, rows }) => (
+            <Card className="gap-3 py-4">
+              <CardHeader className="px-4"><CardTitle className="text-sm">{g.name}</CardTitle></CardHeader>
+              <CardContent className="px-4">
+                <ul class="divide-y text-sm">
+                  {rows.map(({ ft, c }) => (
+                    <li class="flex items-start gap-2 py-1.5" title={c.note || ft.desc}>
+                      <span class={'mk mk-' + c.v + (c.base ? ' base' : '') + ' mt-0.5 w-4'}>{mark[c.v as keyof typeof mark] || '?'}</span>
+                      <span class="min-w-0 flex-1">
+                        {ft.name}
+                        {c.note && !c.base && <span class="block text-xs leading-relaxed text-muted-foreground">{c.note}{c.src && <> · <a class="tlink" href={c.src} rel="noopener">source</a></>}</span>}
+                      </span>
+                      <span class="shrink-0 text-xs text-muted-foreground">{c.v === 'unknown' ? 'Unknown' : vLabel[c.v as keyof typeof vLabel]}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+    </div>
+
+    <aside class="space-y-4 lg:sticky lg:top-20 lg:self-start">
+      {shot && (
+        <a href={url('launchers/')} class="block overflow-hidden rounded-lg border">
+          <img src={url(shot)} alt={'The ' + s.name + ' launcher'} loading="lazy" class="aspect-video w-full object-cover object-top">
+        </a>
+      )}
+      <Card className="gap-3 py-4">
+        <CardContent className="px-4">
+          <dl class="space-y-2.5 text-sm">
+            {facts.filter(([, v]) => v).map(([k, v]) => (
+              <div class="grid grid-cols-[7rem_1fr] gap-2"><dt class="text-muted-foreground">{k}</dt><dd>{v}</dd></div>
+            ))}
+          </dl>
+          {s.links && Object.keys(s.links).length > 0 && (
+            <>
+              <Separator className="my-4" />
+              <div class="flex flex-wrap gap-1.5">
+                {Object.entries(s.links).map(([k, u]) => <Badge asChild variant="outline"><a href={u} rel="noopener">{linkLabel(k)}</a></Badge>)}
+              </div>
+            </>
+          )}
+        </CardContent>
+      </Card>
+      <p class="text-sm text-muted-foreground">Something wrong or missing here? <a class="tlink" href={issueUrl(s.name)}>Report a correction</a> with links or screenshots.</p>
+    </aside>
+  </div>
+</Base>

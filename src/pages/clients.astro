@@ -1,0 +1,43 @@
+---
+import Base from '@/layouts/Base.astro';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { SourceBadge } from '@/components/tags';
+import { data, label, serverName, url, linkLabel } from '@/lib/site';
+
+const eras = ['pre-cu', 'cu', 'nge', 'hybrid'].map(e => ({ e, list: data.clients.filter((c: any) => c.era === e) })).filter(x => x.list.length);
+---
+<Base title="Clients">
+  <div class="max-w-3xl space-y-3">
+    <h1 class="text-3xl font-semibold tracking-tight">Clients</h1>
+    <p class="leading-relaxed text-muted-foreground">The protocol splits the scene in two. Pre-CU and CU emulators (Core3, MMOServer, Holocore) speak the original protocol; NGE-source servers speak the NGE one. A client works with one family, not both.</p>
+  </div>
+  {eras.map(({ e, list }) => (
+    <section class="mt-10">
+      <h2 class="mb-4 text-xl font-semibold tracking-tight">{label.era[e]} clients</h2>
+      <div class="grid gap-4 md:grid-cols-2">
+        {list.map((c: any) => (
+          <Card>
+            <CardHeader>
+              <CardTitle>{c.name}</CardTitle>
+              <CardDescription className="flex flex-wrap items-center gap-2">
+                <Badge variant="secondary">{label.era[c.era]}</Badge>
+                <span>{c.arch}</span>
+                <SourceBadge source={c.source} suffix=" source" />
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-3 text-sm">
+              <p class="leading-relaxed">{c.summary}</p>
+              {c.usedBy && (
+                <p><span class="font-medium">Used by: </span>
+                  {c.usedBy.map((id: string, i: number) => <>{i > 0 && ', '}<a class="tlink" href={url('servers/' + id + '/')}>{serverName[id] || id}</a></>)}
+                </p>
+              )}
+              {c.links && <p class="flex flex-wrap gap-3">{Object.entries(c.links).map(([k, u]) => <a class="tlink" href={u as string} rel="noopener">{linkLabel(k)}</a>)}</p>}
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>

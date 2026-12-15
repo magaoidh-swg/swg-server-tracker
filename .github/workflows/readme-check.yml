@@ -8,8 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: node -e "JSON.parse(require('fs').readFileSync('data/servers.json','utf8'))"
-      - run: node scripts/build-readme.mjs --check
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun scripts/build-readme.mjs --check
+      - run: bun run build
