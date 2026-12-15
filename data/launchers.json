@@ -708,6 +708,12 @@
         ".NET 9 Desktop Runtime"
       ],
       "systemComponents": [],
+      "shots": [
+        {
+          "src": "assets/launchers/swgplus.webp",
+          "caption": "First run, before login (2026-12-15): the self-update check fails and the news image is cropped wrongly."
+        }
+      ],
       "note": "Framework-dependent .NET 9 build installed from an MSI. On 2026-12-15 its client download failed (Swg+Client_r.exe did not match its expected size and was discarded), so the game could not be installed; the server's own status panel showed the login and game services offline at the time.",
       "facts": {
         "runtime": ".NET 9.0 (system-wide)",
