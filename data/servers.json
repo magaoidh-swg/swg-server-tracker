@@ -101,6 +101,10 @@
           "v": "stock",
           "note": "Original Pre-CU client files from a retail install required",
           "src": "https://lutris.net/games/install/908/view"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "The Launchpad patches your own original SOE install."
         }
       },
       "funding": {
@@ -235,6 +239,10 @@
           "v": "custom",
           "note": "Lost & Found: destroyed items kept for a time, /destroyeditems recovers them for a fee",
           "src": "https://swgnfs.com/updates/dynamic-weather-lost-found-and-customization-kits"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships NFS's own upgraded 14.1 client."
         }
       },
       "funding": {
@@ -479,6 +487,10 @@
           "v": "custom",
           "note": "Create up to 6 characters, up to 3 online at once",
           "src": "https://swggenesis.com/play/"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client (checked on the installed copy, 2026-12-15)."
         }
       },
       "inspected": {
@@ -638,6 +650,11 @@
           "v": "custom",
           "note": "Naboo terminals add Choose Mission Target for a dedicated contract",
           "src": "https://vlusbountyhunters.github.io/updates-2026-10-27.html"
+        },
+        "ships-ninja": {
+          "v": "custom",
+          "note": "Its launcher installs a 64-bit client with swg-ninja's graphics plugin (recon_s207_r.dll), built by the repo's CI; it is becoming the required client.",
+          "src": "https://github.com/VluDagoth/SWG-Shadow-of-Mandalore"
         }
       },
       "inspected": {
@@ -851,6 +868,10 @@
           "v": "custom",
           "note": "Galaxy chat relays both ways with a Discord channel; guild channel links",
           "src": "https://swguprising.com/#whats-different"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client (checked on the installed copy, 2026-12-15). Its separate 64-bit preview was not checked."
         }
       },
       "inspected": {
@@ -1075,6 +1096,10 @@
           "v": "custom",
           "note": "Items on removed or decayed vendors go to buyer's bank instead of being lost",
           "src": "https://outerrim.gg/portal/patch-notes"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client, modified; its 64-bit tester client is built from the NGE client code, not swg-ninja."
         }
       },
       "inspected": {
@@ -1273,6 +1298,10 @@
           "v": "custom",
           "note": "/waypoint organize command and new custom UI palettes",
           "src": "https://www.bellumgero.net/index.html"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client (checked on the installed copy, 2026-12-15)."
         }
       },
       "inspected": {
@@ -1403,6 +1432,10 @@
           "v": "custom",
           "note": "Bazaar terminals in player cities; vendor listings persist 90 days",
           "src": "https://sites.google.com/view/solcomining/eif-changes"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client (checked on the installed copy, 2026-12-15)."
         }
       },
       "inspected": {
@@ -1532,6 +1565,10 @@
           "v": "custom",
           "note": "Server-wide General chat channel linked with Discord",
           "src": "https://jkursg.com/swgslauncher/features.txt"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client by default (checked 2026-12-15). Its opt-in 64-bit Vulkan client resembles swg-ninja, but its source is not named."
         }
       },
       "inspected": {
@@ -1766,6 +1803,10 @@
           "v": "custom",
           "note": "Enhancement Droids in starter zones give minor buffs to new players",
           "src": "https://swgawakening.com/about"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships the original SOE 14.1 client (checked on the installed copy, 2026-12-15)."
         }
       },
       "inspected": {
@@ -2302,6 +2343,10 @@
           "v": "custom",
           "note": "Native DX12 with DLSS and XeSS",
           "src": "https://swgnb.com/"
+        },
+        "ships-ninja": {
+          "v": "no",
+          "note": "Ships its own 64-bit client built from the NGE client code, set to the Pre-CU protocol."
         }
       },
       "inspected": {
@@ -2555,6 +2600,10 @@
         "cu-combat": {
           "v": "stock",
           "note": "Recreates CU as it was live (Publish 23)."
+        },
+        "ships-ninja": {
+          "v": "na",
+          "note": "A CU server: swg-ninja speaks the Pre-CU 14.1 protocol only."
         }
       },
       "inspected": {
@@ -2652,6 +2701,10 @@
           "v": "custom",
           "note": "Donations for hosting, currently on hold",
           "src": "https://projectswg.com/"
+        },
+        "ships-ninja": {
+          "v": "na",
+          "note": "A CU server: swg-ninja speaks the Pre-CU 14.1 protocol only."
         }
       },
       "funding": {
@@ -4032,7 +4085,7 @@
       "era": "pre-cu",
       "arch": "64-bit (and 32-bit), D3D9 with optional Vulkan via DXVK",
       "source": "public",
-      "summary": "Rebuilt April 2005 Pre-CU client in C++17, MIT. UI scaling 50-200%. Connects to Core3-compatible servers. Ships no game assets: bring your own install. Not DX12. Shadow of Mandalore offers a 64-bit build of it as an optional preview.",
+      "summary": "Open-source (MIT) rebuild of the April 2005 Pre-CU client in C++17: 64-bit, Direct3D 9 with optional Vulkan (DXVK), UI scaling 50-200%, performance options. It reads the data files of your own install and connects to any Core3-compatible server, so in principle it can replace the original SOE client on every Pre-CU server. In practice: there are no published builds yet (you build it yourself), some rarely used code paths of the original are still missing (they log UNIMPLEMENTED), and servers that patch their client or data may need those changes. Shadow of Mandalore is the one server that ships it, as its upcoming 64-bit client.",
       "links": {
         "source": "https://gitlab.com/swgninja/swg-ninja-client"
       },
