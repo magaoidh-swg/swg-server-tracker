@@ -207,7 +207,9 @@
       gal.append(el('p', { class: 'hint' }, 'Screenshots coming soon.'));
     } else {
       const techs = new Set(items.map(l => l.tech).filter(Boolean));
-      document.getElementById('l-count').textContent = items.length + ' launchers, ' + techs.size + ' different technologies.';
+      const needy = items.filter(l => (l.dependencies || []).length).length;
+      document.getElementById('l-count').textContent = items.length + ' launchers, ' + techs.size + ' different technologies. ' +
+        needy + ' of them need something installed first.';
       for (const l of items) {
         const name = byId[l.server] || l.server;
         const cap = name + ' · ' + l.name + (l.version ? ' ' + l.version : '') + (l.tech ? ' · ' + l.tech : '');
@@ -225,6 +227,10 @@
         } else card.append(el('div', { class: 'l-none' }, 'No screenshot'));
         const meta = el('figcaption', {}, el('strong', {}, name), el('span', { class: 'l-meta' }, l.name + (l.version ? ' ' + l.version : '')));
         if (l.tech) meta.append(el('span', { class: 'tag l-tech' }, l.tech));
+        const deps = l.dependencies || [];
+        if (deps.length) meta.append(el('span', { class: 'tag l-deps', title: 'You must install this yourself first' }, 'Needs: ' + deps.join(', ')));
+        else if (l.selfContained) meta.append(el('span', { class: 'tag l-self', title: 'Runs without installing anything first' }, 'Self-contained'));
+        for (const c of l.systemComponents || []) meta.append(el('span', { class: 'tag l-sys', title: 'Usually already present on Windows 10/11' }, c));
         if (l.note) meta.append(el('span', { class: 'l-note' }, l.note));
         card.append(meta);
         gal.append(card);

@@ -1,4 +1,4 @@
 {
-  "note": "One entry per server launcher. Screenshots live in assets/launchers/<id>.png, captured before login with no account details on screen.",
+  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, captured before login with no account details on screen), note.",
   "launchers": []
 }

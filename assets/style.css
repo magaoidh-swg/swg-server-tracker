@@ -209,3 +209,6 @@ table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 .l-dialog p { margin: 8px 0 0; text-align: center; }
 .l-close { float: right; font: inherit; background: none; border: 0; color: var(--text); cursor: pointer; font-size: 1.2rem; }
 @media (max-width: 560px) { .gallery { grid-template-columns: 1fr; } }
+.l-deps { color: var(--closing); }
+.l-self { color: var(--confirmed); }
+.l-sys { color: var(--muted); }
