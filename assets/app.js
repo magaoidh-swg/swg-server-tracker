@@ -208,7 +208,7 @@
     if (!items.length) {
       gal.append(el('p', { class: 'hint' }, 'Screenshots coming soon.'));
     } else {
-      const techs = new Set(items.map(l => l.tech).filter(Boolean));
+      const techs = new Set(items.map(l => l.family || l.tech).filter(Boolean));
       const needy = items.filter(l => (l.dependencies || []).length).length;
       document.getElementById('l-count').textContent = items.length + ' launchers, ' + techs.size + ' different technologies. ' +
         needy + ' of them need something installed first.';

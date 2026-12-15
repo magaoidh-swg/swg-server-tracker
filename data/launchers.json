@@ -1,21 +1,234 @@
 {
-  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note.",
+  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, family (technology family for counting), selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note.",
   "launchers": [
+    {
+      "server": "swgemu",
+      "name": "SWGEmu Launchpad",
+      "version": "0.23",
+      "tech": "Native C++ (Qt 5)",
+      "family": "Native C++",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/swgemu.webp",
+      "note": "Ships its own Qt 5 libraries next to the executable. Patches an existing retail install rather than downloading the full game."
+    },
+    {
+      "server": "cuemu",
+      "name": "CUEmu Launcher",
+      "version": "1.0.16",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/cuemu.webp",
+      "note": "Asks for an existing SWG installation on first run and maintains its own working copy."
+    },
     {
       "server": "legends",
       "name": "SWG Legends Launcher",
       "version": "3.1",
       "tech": "Java (JavaFX)",
+      "family": "Java",
       "selfContained": true,
       "dependencies": [],
       "systemComponents": [],
+      "note": "Bundles its own Java 8 runtime with JavaFX, so no system Java install is needed. Updates itself (2.91 on install, 3.1 after first run). After login it shows server population and news, then patches the game.",
       "shots": [
         {
           "src": "assets/launchers/legends-logged-in.jpg",
           "caption": "After login"
         }
+      ]
+    },
+    {
+      "server": "restoration",
+      "name": "SWG Restoration Launcher",
+      "version": "4.1.2",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/restoration.webp",
+      "note": "Uses electron-updater to update itself. Downloads the full client."
+    },
+    {
+      "server": "evolve",
+      "name": "SWG Evolve Launcher",
+      "version": "0.7.2",
+      "tech": "Tauri (Rust + WebView2)",
+      "family": "Tauri",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [
+        "WebView2"
       ],
-      "note": "Ships its own Java runtime. After login it shows server population and news, then patches the game."
+      "image": "assets/launchers/evolve.webp",
+      "note": "Begins patching as soon as it opens. A separate command-line patcher, evolve-patcher.exe 0.1.0, is installed alongside it."
+    },
+    {
+      "server": "uprising",
+      "name": "Uprising Launcher",
+      "version": "0.7.46",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/uprising.webp",
+      "note": "Verifies the installed release on start and can switch between Live and Test Center. A separate 64-bit preview client ships as its own install."
+    },
+    {
+      "server": "outer-rim",
+      "name": "Outer Rim Launcher",
+      "version": "1.0.57",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/outer-rim.webp",
+      "note": "Built-in patcher verifies the game files and shows patch notes. Downloads the full client."
+    },
+    {
+      "server": "bellum-gero",
+      "name": "Bellum Gero Launcher",
+      "version": "1.0.7",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/bellum-gero.webp",
+      "note": "Stores saved account names through the Windows credential store and can switch between Live and Test Center."
+    },
+    {
+      "server": "awakening",
+      "name": "SWG Awakening Launcher",
+      "version": "2.0.0",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/awakening.webp",
+      "note": "One-click installer; downloads the full client and exposes the in-game graphics options from the launcher."
+    },
+    {
+      "server": "genesis",
+      "name": "Genesis Launcher",
+      "version": "1.1.0",
+      "tech": "Electron",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/genesis.webp",
+      "note": "Offers optional community mods (music, UI, colour palettes) as checkboxes and can install from an existing SWG copy."
+    },
+    {
+      "server": "empire-in-flames",
+      "name": "EiF Launcher",
+      "version": "0.1.0",
+      "tech": "Electron (32-bit)",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/empire-in-flames.webp",
+      "note": "32-bit Electron build. Can install from an existing SWG folder and exposes an FPS cap setting."
+    },
+    {
+      "server": "secura",
+      "name": "Secura SWGNGE Launcher",
+      "version": "4.4.0",
+      "tech": "Kotlin (Compose Multiplatform)",
+      "family": "Kotlin (JVM)",
+      "selfContained": false,
+      "dependencies": [
+        "Java 17 (JDK 17.0.12)"
+      ],
+      "systemComponents": [],
+      "image": "assets/launchers/secura.webp",
+      "note": "Distributed as an executable JAR with no bundled runtime; it fetches and installs JDK 17 on first run. Uses the update4j framework to update itself and a bundled MinGit to sync client assets. The JDK is installed system-wide, outside the launcher folder."
+    },
+    {
+      "server": "remastered",
+      "name": "SWG Remastered Launcher",
+      "version": "1.3.22",
+      "tech": "Tauri (Rust + WebView2)",
+      "family": "Tauri",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [
+        "WebView2"
+      ],
+      "image": "assets/launchers/remastered.webp",
+      "note": "NSIS installer; updates are signed with the Tauri updater. Opens on a sign-in screen."
+    },
+    {
+      "server": "old-flurry",
+      "name": "OldFlurryLauncher",
+      "version": "2.1.2",
+      "tech": ".NET 8 (WPF)",
+      "family": ".NET",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/old-flurry.webp",
+      "note": "Self-contained single-file build with the .NET 8 runtime included, so no separate .NET install is needed."
+    },
+    {
+      "server": "shadow-of-mandalore",
+      "name": "SWG SOM Launcher",
+      "version": "2026.12.14.2",
+      "tech": "WiX Burn installer + .NET 8 (WPF)",
+      "family": ".NET",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/shadow-of-mandalore.webp",
+      "note": "Delivered as a WiX Burn installer bundle that unpacks a self-contained .NET 8 application; the runtime files sit next to the executable. Points at an existing pre-CU game folder and ships a 64-bit client."
+    },
+    {
+      "server": "rebirth",
+      "name": "SWGLauncher",
+      "version": "0.3.2",
+      "tech": ".NET 8 (WPF)",
+      "family": ".NET",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/rebirth.webp",
+      "note": "Distributed as a zip with no installer. Self-contained single-file build; ships DXVK alongside it."
+    },
+    {
+      "server": "infinity",
+      "name": "Infinity Launcher",
+      "version": "0.2.101",
+      "tech": "Tauri (Rust + WebView2)",
+      "family": "Tauri",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [
+        "WebView2"
+      ],
+      "image": "assets/launchers/infinity.webp",
+      "note": "NSIS installer. Ships an anti-cheat component (a driver-less DLL and an injector) alongside the launcher."
+    },
+    {
+      "server": "new-beginnings",
+      "name": "SWG New Beginnings Launcher",
+      "version": "2.8.23",
+      "tech": "Inno Setup + .NET 8 (WPF)",
+      "family": ".NET",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/new-beginnings.webp",
+      "note": "Inno Setup installer wrapping a self-contained single-file .NET 8 build, so no separate .NET install is needed."
     }
   ]
 }
