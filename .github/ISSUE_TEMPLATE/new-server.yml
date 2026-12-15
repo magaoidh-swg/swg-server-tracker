@@ -1,0 +1,52 @@
+name: Add a server
+description: A server, client or launcher that isn't on the tracker yet.
+title: "[New] "
+labels: [new-server]
+body:
+  - type: markdown
+    attributes:
+      value: Fill in what you know. Links and screenshots are welcome; we'll check the rest.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Website
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: Server architecture
+      options:
+        - Core3 (SWGEmu)
+        - MMOServer (SWG:ANH)
+        - Holocore (ProjectSWG)
+        - SWG-Source (SOE NGE code)
+        - Something else
+        - Don't know
+  - type: dropdown
+    id: era
+    attributes:
+      label: Era
+      options: [Pre-CU, CU, NGE, Hybrid, Don't know]
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: [Live, Beta, In development, Closed, Don't know]
+  - type: textarea
+    id: details
+    attributes:
+      label: Client, launcher and custom content
+      description: Which client it uses, its launcher, and what makes it different.
+  - type: textarea
+    id: links
+    attributes:
+      label: Other links and evidence
+      description: Discord, wiki, source code, press coverage, screenshots.

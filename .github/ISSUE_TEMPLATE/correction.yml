@@ -1,0 +1,46 @@
+name: Correct something
+description: Something on the tracker is wrong, out of date or missing.
+title: "[Correction] "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep this accurate. Evidence makes corrections quick: links to the server's own site, wiki, patch notes, repo or Discord announcement, or screenshots (drag them into the box below).
+        Please don't post account details, private server addresses or anything that isn't already public.
+  - type: input
+    id: server
+    attributes:
+      label: Server, client or launcher
+      placeholder: e.g. SWG Legends
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or missing?
+      placeholder: e.g. The matrix says Kashyyyk is "unknown", but it was added in the March patch.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links and screenshots. Anything public that backs it up.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Are you involved with this server?
+      options:
+        - "No, I'm a player or observer"
+        - "Yes, I'm on the team"
+        - "Prefer not to say"

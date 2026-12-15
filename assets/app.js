@@ -75,6 +75,8 @@
         ul.append(el('li', {}, el('span', { class: 'v v-' + c.verdict }, c.verdict), c.claim, c.note ? ' — ' + c.note : ''));
       td.append(ul);
     }
+    const issue = 'https://github.com/magaoidh-swg/swg-server-tracker/issues/new?template=correction.yml&title=' + encodeURIComponent('[Correction] ' + s.name) + '&server=' + encodeURIComponent(s.name);
+    td.append(el('p', { class: 'report' }, 'Something wrong or missing here? ', el('a', { href: issue, rel: 'noopener' }, 'Report a correction'), ' with links or screenshots.'));
     return el('tr', { class: 'detail', hidden: '' }, td);
   }
 

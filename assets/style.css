@@ -212,3 +212,5 @@ table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 .l-deps { color: var(--closing); }
 .l-self { color: var(--confirmed); }
 .l-sys { color: var(--muted); }
+.report { font-size: 0.9rem; }
+header .report { margin: 6px 0 0; }

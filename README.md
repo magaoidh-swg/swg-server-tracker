@@ -1,6 +1,6 @@
 # SWG Server Tracker
 
-**Website: https://magaoidh-swg.github.io/swg-server-tracker/**
+**Website: https://magaoidh-swg.github.io/swg-server-tracker/** · **Corrections: [open an issue](https://github.com/magaoidh-swg/swg-server-tracker/issues/new/choose)**
 
 A plain list of Star Wars Galaxies private servers: what each one runs on, which client it
 needs, how open its code is, and where to find it.
@@ -169,16 +169,23 @@ group and publish what we can:
 
 ## Corrections and additions
 
-All data lives in [`data/servers.json`](data/servers.json). The website reads it directly, and
-the tables above are generated from it.
-
-1. Edit `data/servers.json` (server facts and feature cells) or `data/features.json` (the feature list). Link to a public source for anything you add (the server's own
-   site, a repo, or press coverage).
-2. Run `node scripts/build-readme.mjs` to refresh the README tables and MATRIX.md.
-3. Open a pull request, or open an issue if you'd rather we make the change.
+Found something wrong, out of date or missing? **[Open an issue](https://github.com/magaoidh-swg/swg-server-tracker/issues/new/choose).**
+There are forms for correcting an entry and for adding a server. Evidence makes it quick to
+check: links to the server's own site, wiki, patch notes, repo or Discord announcement, and
+screenshots. Every server on the [website](https://magaoidh-swg.github.io/swg-server-tracker/)
+also has a "Report a correction" link that fills in the server name for you.
 
 Only public facts go here: what a project says about itself, what its public repos show, and
-what has been reported. No rumours, leaks or private information.
+what has been reported. No rumours, leaks, private addresses or account details.
+
+### Editing the data yourself
+
+Pull requests are welcome too. All data lives in [`data/servers.json`](data/servers.json),
+[`data/features.json`](data/features.json) and [`data/launchers.json`](data/launchers.json).
+
+1. Edit the data, linking to a public source for anything you add.
+2. Run `node scripts/build-readme.mjs` to refresh the README tables and MATRIX.md.
+3. Open a pull request.
 
 To preview the site locally, serve the folder (`npx serve .` or `python -m http.server`) and
 open it in a browser; opening `index.html` as a file won't load the data.
