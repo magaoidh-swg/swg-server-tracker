@@ -191,3 +191,21 @@ table.matrix, .matrix-scroll .matrix { table-layout: fixed; width: auto; }
 .matrix th.grp .g-arch { display: block; font-weight: 700; font-size: 0.8rem; }
 .matrix th.grp .g-team { display: block; font-weight: 400; font-size: 0.72rem; color: var(--muted); }
 .matrix thead tr:nth-child(2) th { top: 46px; }
+
+/* Launcher gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.l-card { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+.l-shot { display: block; padding: 0; border: 0; background: #000; cursor: zoom-in; aspect-ratio: 16 / 10; width: 100%; }
+.l-shot img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.l-none { aspect-ratio: 16 / 10; display: grid; place-items: center; color: var(--muted); background: var(--bg); }
+.l-card figcaption { padding: 10px 12px 12px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; font-size: 0.9rem; }
+.l-card figcaption strong { flex-basis: 100%; }
+.l-meta { color: var(--muted); }
+.l-tech { color: var(--accent); }
+.l-note { flex-basis: 100%; color: var(--muted); font-size: 0.82rem; }
+.l-dialog { max-width: min(1400px, 95vw); padding: 12px; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 8px; }
+.l-dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+.l-dialog img { max-width: 100%; max-height: 80vh; display: block; margin: 0 auto; }
+.l-dialog p { margin: 8px 0 0; text-align: center; }
+.l-close { float: right; font: inherit; background: none; border: 0; color: var(--text); cursor: pointer; font-size: 1.2rem; }
+@media (max-width: 560px) { .gallery { grid-template-columns: 1fr; } }

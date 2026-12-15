@@ -197,6 +197,42 @@
     clients.append(card);
   }
 
+  // Launcher gallery
+  try {
+    const lj = await (await fetch('data/launchers.json')).json();
+    const items = lj.launchers || [];
+    const gal = document.getElementById('launchers');
+    const dlg = document.getElementById('l-dialog');
+    if (!items.length) {
+      gal.append(el('p', { class: 'hint' }, 'Screenshots coming soon.'));
+    } else {
+      const techs = new Set(items.map(l => l.tech).filter(Boolean));
+      document.getElementById('l-count').textContent = items.length + ' launchers, ' + techs.size + ' different technologies.';
+      for (const l of items) {
+        const name = byId[l.server] || l.server;
+        const cap = name + ' · ' + l.name + (l.version ? ' ' + l.version : '') + (l.tech ? ' · ' + l.tech : '');
+        const card = el('figure', { class: 'l-card' });
+        if (l.image) {
+          const img = el('img', { src: l.image, alt: 'The ' + name + ' launcher', loading: 'lazy' });
+          const btn = el('button', { class: 'l-shot', 'aria-label': 'Enlarge ' + name + ' launcher' }, img);
+          btn.addEventListener('click', () => {
+            const big = document.getElementById('l-big');
+            big.src = l.image; big.alt = img.alt;
+            document.getElementById('l-cap').textContent = cap;
+            dlg.showModal();
+          });
+          card.append(btn);
+        } else card.append(el('div', { class: 'l-none' }, 'No screenshot'));
+        const meta = el('figcaption', {}, el('strong', {}, name), el('span', { class: 'l-meta' }, l.name + (l.version ? ' ' + l.version : '')));
+        if (l.tech) meta.append(el('span', { class: 'tag l-tech' }, l.tech));
+        if (l.note) meta.append(el('span', { class: 'l-note' }, l.note));
+        card.append(meta);
+        gal.append(card);
+      }
+      dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    }
+  } catch (e) { /* gallery is optional */ }
+
   const legend = document.getElementById('legend');
   for (const key of ['backend', 'era', 'status', 'source']) {
     const dl = el('dl');

@@ -1,0 +1,4 @@
+{
+  "note": "One entry per server launcher. Screenshots live in assets/launchers/<id>.png, captured before login with no account details on screen.",
+  "launchers": []
+}
