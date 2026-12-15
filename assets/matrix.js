@@ -4,6 +4,8 @@ function resolveCell(server, feature, feat) {
   const own = (server.features || {})[feature.id];
   if (own) return own;
   const era = server.era, fe = feature.era;
+  if (feature.onlyEra && era !== feature.onlyEra)
+    return { v: 'na', note: 'Only applies to ' + ({ 'pre-cu': 'Pre-CU', cu: 'CU', nge: 'NGE' }[feature.onlyEra]) + ' servers.', inferred: true };
   if (fe) {
     if (era === 'pre-cu' && fe !== 'pre-cu')
       return { v: 'na', note: 'From the ' + (fe === 'cu' ? 'CU' : 'NGE') + ' era; this server recreates Pre-CU.', inferred: true };

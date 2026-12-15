@@ -730,7 +730,7 @@
       "era": "pre-cu",
       "status": "live",
       "clientShort": "SOE 14.1 (32-bit, patched); 64-bit preview",
-      "client": "Original SOE 14.1 client (32-bit, 7 bytes patched) with a repacked data set + Electron launcher; 64-bit preview separate",
+      "client": "Original SOE 14.1 client (32-bit, 7 bytes patched) with a repacked data set and an optional Vulkan (DXVK) renderer + Electron launcher; a 64-bit client preview is offered separately",
       "source": "closed",
       "summary": "Modern Pre-CU with a custom third faction and custom content.",
       "links": {
@@ -941,8 +941,8 @@
       "backend": "core3",
       "era": "pre-cu",
       "status": "live",
-      "clientShort": "SOE 14.1 (32-bit, patched); 64-bit in testing",
-      "client": "Pre-CU: 32-bit SOE 14.1 client patched in place; 64-bit tester client built from the NGE client code on the 14.1 protocol, with D3D12/Vulkan and DLSS",
+      "clientShort": "SOE 14.1 (32-bit, patched); 64-bit open beta",
+      "client": "Pre-CU: 32-bit SOE 14.1 client patched in place; a 64-bit client built from the NGE client code on the 14.1 protocol (Direct3D 12 or Vulkan) is an open beta for every player since 9 Nov 2026, with a native Linux build",
       "source": "closed",
       "summary": "Built on SWGEmu: custom PvE, Jedi progression, full Jump to Lightspeed and QoL. Building Geonosis.",
       "links": {
@@ -2704,10 +2704,6 @@
           "v": "stock",
           "note": "Recreates CU as it was live (Publish 23)."
         },
-        "ships-ninja": {
-          "v": "na",
-          "note": "A CU server: swg-ninja speaks the Pre-CU 14.1 protocol only."
-        },
         "corvette": {
           "v": "stock",
           "note": "Corvette listed on the status page",
@@ -2811,10 +2807,6 @@
           "v": "custom",
           "note": "Donations for hosting, currently on hold",
           "src": "https://projectswg.com/"
-        },
-        "ships-ninja": {
-          "v": "na",
-          "note": "A CU server: swg-ninja speaks the Pre-CU 14.1 protocol only."
         }
       },
       "funding": {
@@ -4051,8 +4043,8 @@
       "backend": "nge-source",
       "era": "nge",
       "status": "live",
-      "clientShort": "SWG-Source NGE (64-bit)",
-      "client": "SwgClient_r.exe (64-bit, SWG-Source NGE) + Tauri launcher",
+      "clientShort": "SWG-Source NGE; 64-bit in progress",
+      "client": "SWG-Source NGE client; the site says it is moving to a 64-bit core, not fully complete yet (not inspected: the launcher only downloads after login) + Tauri launcher",
       "source": "closed",
       "summary": "Built on SWG-Source, moving to a 64-bit core. NGE with a custom ruleset.",
       "links": {
@@ -4300,6 +4292,17 @@
       ]
     },
     {
+      "id": "official-cu",
+      "name": "Official CU client (SOE, Oct 2005)",
+      "era": "cu",
+      "arch": "32-bit, D3D9",
+      "source": "closed",
+      "usedBy": [
+        "cuemu"
+      ],
+      "summary": "The last retail client before the NGE (network version 20051010-17:00). CUEmu ships it unmodified, with its own patch archive on top."
+    },
+    {
       "id": "swg-ninja",
       "name": "swg-ninja client",
       "era": "pre-cu",
@@ -4330,10 +4333,14 @@
       "era": "nge",
       "arch": "32-bit (VS2013); x64 build merged Nov 2026",
       "source": "public",
-      "summary": "The NGE client from the leaked source, maintained by SWG-Source. Base for most NGE servers' clients.",
+      "summary": "The NGE client from the leaked source, maintained by SWG-Source. Base for most NGE servers' clients; Old Flurry ships it as its default 32-bit client, and Remastered builds on it.",
       "links": {
         "source": "https://github.com/SWG-Source/client-tools"
-      }
+      },
+      "usedBy": [
+        "remastered",
+        "old-flurry"
+      ]
     },
     {
       "id": "swg2-64",
@@ -4341,7 +4348,7 @@
       "era": "nge",
       "arch": "64-bit, native DX12 (fallback D3D9On12 / Vulkan)",
       "source": "public",
-      "summary": "Patch package on SWG-Source client-tools: DX12 renderer, HD textures, volumetric clouds, UI scaling, plus server modules (atmospheric flight, Hoth, buff keeper). Published Oct 2026, built with Claude. Evolve and New Beginnings ship builds of it marked \"Compiled for Stella Bellum Testing\"; New Beginnings reconfigured it for the Pre-CU protocol.",
+      "summary": "Patch package on SWG-Source client-tools: DX12 renderer, HD textures, volumetric clouds, UI scaling, plus server modules (atmospheric flight, Hoth, buff keeper). Published Oct 2026, built with Claude. Evolve and New Beginnings ship builds of it marked \"Compiled for Stella Bellum Testing\"; New Beginnings reconfigured it for the Pre-CU protocol. Old Flurry, from the same author, offers it as a separate 64-bit beta.",
       "links": {
         "source": "https://github.com/edgewoodnm/SWG-2.0-64-bit-Source"
       },

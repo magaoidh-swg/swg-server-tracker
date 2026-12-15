@@ -571,9 +571,8 @@
         {
           "id": "ships-ninja",
           "name": "Ships the swg-ninja client",
-          "era": "pre-cu",
-          "ngeRemoved": true,
-          "desc": "The server's launcher gives players swg-ninja, the open-source rebuild of the Pre-CU 14.1 client (64-bit, optional Vulkan, UI scaling), by default or as an option. Cross: it ships the original 2005 SOE client. Pre-CU servers only."
+          "desc": "The server's launcher gives players swg-ninja, the open-source rebuild of the Pre-CU 14.1 client (64-bit, optional Vulkan, UI scaling), by default or as an option. Cross: it ships the original 2005 SOE client. Pre-CU servers only.",
+          "onlyEra": "pre-cu"
         },
         {
           "id": "client-64",
