@@ -118,19 +118,24 @@
   const info = document.getElementById('m-info');
 
   // Features down the side (grouped), servers across the top (grouped by backend family).
-  const families = ['core3', 'mmoserver', 'holocore', 'unknown', 'nge-source'];
+  // Column groups across the top. Small families share one group so headers don't stretch columns.
+  const colGroups = [
+    { name: 'Core3', has: ['core3'] },
+    { name: 'Other / unknown', has: ['mmoserver', 'holocore', 'unknown'] },
+    { name: 'NGE source', has: ['nge-source'] }
+  ];
   function renderMatrix(list) {
     const groups = feat.groups.filter(g => !groupSel.value || g.id === groupSel.value);
-    const cols = families.flatMap(fam => list.filter(s => s.backend === fam));
+    const cols = colGroups.flatMap(g => list.filter(s => g.has.includes(s.backend)));
     const table = document.getElementById('matrix');
     const head1 = el('tr', {}, el('th', { class: 'stick', rowspan: '2', scope: 'col' }, 'Feature'));
     const head2 = el('tr');
-    for (const fam of families) {
-      const n = cols.filter(s => s.backend === fam).length;
-      if (n) head1.append(el('th', { colspan: String(n), class: 'grp', scope: 'colgroup' }, label.backend[fam]));
+    for (const g of colGroups) {
+      const n = cols.filter(s => g.has.includes(s.backend)).length;
+      if (n) head1.append(el('th', { colspan: String(n), class: 'grp', scope: 'colgroup', title: g.name }, g.name));
     }
     for (const s of cols)
-      head2.append(el('th', { class: 'feat', scope: 'col', title: s.name + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
+      head2.append(el('th', { class: 'feat', scope: 'col', title: s.name + ' · ' + label.backend[s.backend] + ' · ' + label.era[s.era] + (s.eraNote ? ' (' + s.eraNote + ')' : '') },
         el('span', {}, s.name)));
     const body = el('tbody');
     for (const g of groups) {
@@ -157,7 +162,8 @@
         body.append(tr);
       }
     }
-    table.replaceChildren(el('thead', {}, head1, head2), body);
+    const colgroup = el('colgroup', {}, el('col', { class: 'c-feat' }), ...cols.map(() => el('col', { class: 'c-srv' })));
+    table.replaceChildren(colgroup, el('thead', {}, head1, head2), body);
   }
 
   render();
