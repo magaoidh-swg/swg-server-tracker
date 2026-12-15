@@ -29,20 +29,23 @@ before speed. Setup and commands are in `AGENTS.md`.
 - When a fact can't be confirmed, say so in the note ("not inspected: the launcher only
   downloads after login") rather than guessing.
 - If you installed a launcher or client to check something, record that it was a read-only
-  inspection, and record what version you looked at. A stale install is not the current state:
-  check the server's announcements for anything newer before writing it down.
+  inspection, whether you logged in, and what version you looked at. A stale install is not the
+  current state: check the server's announcements for anything newer before writing it down.
+- Logging in to a launcher with the owner's own account is fine when that is the only way to
+  download the game or see the launcher as players see it. What the launcher and client show
+  (version, files, renderer, interface) can then be published, with account details blurred.
 
 ## 3. Never publish
 
-- Credentials, tokens, API keys, account names, email addresses or anything from a logged-in
-  session. Redact account names in screenshots.
+- Credentials, tokens, API keys, account names, character names or email addresses. Blur them
+  in screenshots. Nothing private to the account either (billing, mail, account settings).
 - Private or LAN IP addresses, internal hostnames, docker-compose or config contents.
 - Security weaknesses found in a server's launcher, client or infrastructure (exposed tokens,
   unsafe deserialisation, plain-HTTP downloads, renderer settings). Report those privately to
   the server's team instead. Runtime support status is fine to publish: it comes from the
   runtime maker's public policy.
 - Rumours, leaks, or claims about people.
-- Never register, log in or create accounts on anyone's behalf.
+- Never create accounts on anyone's behalf, and never log in with anyone else's account.
 
 ## 4. Check it in the browser
 

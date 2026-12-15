@@ -699,8 +699,38 @@
     },
     {
       "server": "swgplus",
-      "status": "unreachable",
-      "reason": "The site refused access from our location, so the launcher could not be downloaded."
+      "name": "SWG+ Launcher",
+      "version": "1.1.8",
+      "tech": ".NET 9 (WPF)",
+      "family": ".NET",
+      "selfContained": false,
+      "dependencies": [
+        ".NET 9 Desktop Runtime"
+      ],
+      "systemComponents": [],
+      "note": "Framework-dependent .NET 9 build installed from an MSI. On 2026-12-15 its client download failed (Swg+Client_r.exe did not match its expected size and was discarded), so the game could not be installed; the server's own status panel showed the login and game services offline at the time.",
+      "facts": {
+        "runtime": ".NET 9.0 (system-wide)",
+        "runtimeReleased": "2024",
+        "runtimeSupported": false,
+        "runtimeSupportNote": ".NET 9 is a standard-term release; Microsoft ended its support on 2026-11-10.",
+        "arch": "x64",
+        "native": false,
+        "nativeNote": "Managed VM: .NET 9 WPF running on CoreCLR.",
+        "signed": false,
+        "signer": "Not signed",
+        "autoUpdate": true,
+        "autoUpdateHow": "Checks its own update feed at start (the check failed on 2026-12-15)",
+        "installer": "MSI (1.18 MB)",
+        "installNeedsAdmin": null,
+        "platforms": [
+          "windows"
+        ],
+        "platformsUrl": "https://swgplus.com/",
+        "diskMB": null,
+        "checked": "2026-12-15",
+        "support": "Ended 10 Nov 2026 (.NET 9)"
+      }
     },
     {
       "server": "projectswg",

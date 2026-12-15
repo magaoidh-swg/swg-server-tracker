@@ -462,39 +462,256 @@
       ]
     },
     {
-      "id": "qol",
-      "name": "Quality of life",
+      "id": "qol-travel",
+      "name": "Quality of life: travel and vehicles",
       "yesno": true,
       "features": [
         {
-          "id": "qol-travel",
-          "name": "Faster travel",
-          "desc": "Direct interplanetary flights, all starports connected, short shuttle waits, more travel points or instant in-city travel. Counts only when the server added it beyond the original game."
+          "id": "qol-instant-call",
+          "name": "Faster vehicle and pet calls",
+          "desc": "Vehicles, pets and droids are called faster or instantly, or while mounted or in combat. Counts only when the server added it beyond the original game."
         },
+        {
+          "id": "qol-travel-shuttle-wait",
+          "name": "Shorter shuttle waits",
+          "desc": "Shuttle and starport waits shortened or removed. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-direct",
+          "name": "Direct interplanetary travel",
+          "desc": "All public starports and shuttleports connect, or one ticket flies straight to any planet. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vehicle-restore",
+          "name": "Vehicle repair and restore",
+          "desc": "Disabled vehicles restored, or vehicles repaired at garages or camps. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-speed",
+          "name": "Faster movement or vehicles",
+          "desc": "Faster vehicles, mounts or running. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-itv",
+          "name": "Instant travel vehicle changes",
+          "desc": "ITV made cheaper, more widely usable, or added where retail had none. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-city-shuttleports",
+          "name": "Interplanetary player-city shuttles",
+          "desc": "Player-city shuttleports fly off-planet, or are available at a lower city rank. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-paid-quick",
+          "name": "Paid quick travel",
+          "desc": "Pay to fly straight to a starport, planet, dungeon or POI (ship quick travel, travel vendors). Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-starter-vehicle",
+          "name": "Free or reclaimable starter vehicle",
+          "desc": "A free speeder by command or faction vendor, or reclaim a lost one. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ship-any-starport",
+          "name": "Ships from any starport",
+          "desc": "Launch or redeed your ship from any starport or starship terminal. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-double-click",
+          "name": "Double-click to travel",
+          "desc": "Double-click a destination or ticket to buy and board in one step. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-board-range",
+          "name": "Longer boarding range",
+          "desc": "Board a shuttle from further away than retail. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vehicle-store-combat",
+          "name": "Store vehicles in combat",
+          "desc": "Store vehicles and droids while in combat. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ship-call",
+          "name": "Call your ship to you",
+          "desc": "Pay to bring your ship to your location. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-cost-reduced",
+          "name": "Cheaper travel to quest hubs",
+          "desc": "Fees or prerequisites for travel to quest hubs reduced. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-city-landing-fee",
+          "name": "City ITV landing fee",
+          "desc": "Mayors charge a fee for ITV landings at their shuttleport. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-house-teleporter",
+          "name": "House teleporter",
+          "desc": "In-house teleporter with programmable destinations. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-city-instant",
+          "name": "Instant in-city travel",
+          "desc": "Instant travel between points inside a city. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-event-instant",
+          "name": "Instant travel to faction camp",
+          "desc": "Instant travel to your faction's event camp. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-homing-beacon",
+          "name": "Land ship at your house",
+          "desc": "Homing beacon that lands your ship at your house. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-location-devices",
+          "name": "Location travel devices",
+          "desc": "Devices that fly you to a fixed location (e.g. Nym's, world bosses). Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vehicle-garage-size",
+          "name": "More garage and hangar slots",
+          "desc": "Larger vehicle garages and starship hangars. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-mount-after-instance",
+          "name": "Mount right after an instance",
+          "desc": "No delay before mounting after leaving an instance. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-no-loadscreen-travel",
+          "name": "No load screen on-planet",
+          "desc": "On-planet travel and cloning without a loading screen. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-random-arrival",
+          "name": "Optional off-pad arrival",
+          "desc": "Choose to arrive away from the landing pad. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-multi-passenger-vehicles",
+          "name": "Passenger seats on vehicles",
+          "desc": "Passenger seats on vehicles that had none. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-poi-network",
+          "name": "POI fast-travel networks",
+          "desc": "Fast-travel networks between points of interest on a planet. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-itv-multipass",
+          "name": "Prepaid travel passes",
+          "desc": "Buy travel uses in bulk. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-recall",
+          "name": "Return-home abilities",
+          "desc": "Abilities that send you back to your residence, a hub city or an enclave. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-faction-base-shuttle",
+          "name": "Shuttles to faction bases",
+          "desc": "Player faction bases are shuttle destinations. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-speedometer",
+          "name": "Speedometer",
+          "desc": "Live speed display when mounted. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-to-group",
+          "name": "Teleport to group member",
+          "desc": "Travel straight to a group member. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-quick-station-travel",
+          "name": "Teleport to space station",
+          "desc": "Teleport from a starport to a deep-space station. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-travel-ui",
+          "name": "Travel window improvements",
+          "desc": "Better galaxy travel map; ticket collector skips the choice when only one ticket fits. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vehicle-qol",
+          "name": "Vehicle handling conveniences",
+          "desc": "Exit with passengers aboard, customise while mounted, no jetpack delay. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vehicle-zone-access",
+          "name": "Vehicles in more areas",
+          "desc": "Vehicles allowed where retail blocked them. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-social",
+      "name": "Quality of life: groups, guilds and chat",
+      "yesno": true,
+      "features": [
         {
           "id": "qol-group-size",
           "name": "Bigger groups",
           "desc": "Groups larger than the retail limit of 20. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-area-loot",
-          "name": "Area loot",
-          "desc": "Loot several corpses at once (/loot area, auto-loot). Counts only when the server added it beyond the original game."
+          "id": "qol-discord-galaxy-relay",
+          "name": "Discord galaxy chat relay",
+          "desc": "Galaxy chat bridged with a Discord channel. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-area-harvest",
-          "name": "Area harvest",
-          "desc": "Harvest several corpses at once. Counts only when the server added it beyond the original game."
+          "id": "qol-guild-remote-management",
+          "name": "Remote guild management",
+          "desc": "Manage the guild and see its roster from anywhere (command or device). Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-inventory",
-          "name": "Bigger inventory",
-          "desc": "More inventory, backpack or container space than retail. Counts only when the server added it beyond the original game."
+          "id": "qol-group-remote-invite",
+          "name": "Remote group invites",
+          "desc": "Invite, kick or make leader from anywhere in the galaxy. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-bank",
-          "name": "Easier banking",
-          "desc": "Bank access anywhere, or a shared or account-wide bank or deposit box. Counts only when the server added it beyond the original game."
+          "id": "qol-galaxy-chat-channel",
+          "name": "Auto-joined galaxy chat",
+          "desc": "A galaxy-wide chat channel everyone joins automatically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-pvp-queue",
+          "name": "Battlefield queue",
+          "desc": "Queue for battlefields and be moved there automatically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-discord-activity-feed",
+          "name": "Game events posted to Discord",
+          "desc": "PvP kills, GCW, instance or resource events posted to Discord. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-message-filter",
+          "name": "Group message filter",
+          "desc": "Filter group loot, harvest and ability spam. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-readycheck",
+          "name": "Ready check",
+          "desc": "/readycheck for group leaders. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-autoinvite",
+          "name": "Auto-invite",
+          "desc": "Auto-invite on a tell or keyword, or auto-accept invites. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-discord-guild-relay",
+          "name": "Discord guild chat relay",
+          "desc": "Guild chat bridged with a guild's Discord. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-coleader",
+          "name": "Group co-leaders",
+          "desc": "More than one group leader. Counts only when the server added it beyond the original game."
         },
         {
           "id": "qol-group-finder",
@@ -502,49 +719,1497 @@
           "desc": "A looking-for-group tool or instance queue. Counts only when the server added it beyond the original game."
         },
         {
+          "id": "qol-group-loot-default",
+          "name": "Group loot defaults to random",
+          "desc": "New groups use random loot instead of free-for-all. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-guild-invite-range",
+          "name": "Rangeless guild invite",
+          "desc": "Sponsor guild members without being next to them. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-recruit-a-friend",
+          "name": "Recruit-a-friend",
+          "desc": "Rewards for bringing in new players. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-guild-roster-sort",
+          "name": "Sorted guild roster",
+          "desc": "Guild roster sorted alphabetically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-account-ignore",
+          "name": "Account-wide ignore",
+          "desc": "Ignore every character on an account. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-friend-appear-offline",
+          "name": "Appear offline",
+          "desc": "Hide your online status from friends. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-area-invite",
+          "name": "Area group invite",
+          "desc": "Invite everyone nearby at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-discord-rich-presence",
+          "name": "Discord rich presence",
+          "desc": "Discord shows that you are playing. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-friend-privacy",
+          "name": "Friend-list privacy",
+          "desc": "Online status shown only to mutual friends. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-galaxy-chat",
+          "name": "Galaxy chat on the web",
+          "desc": "Read galaxy chat on the server website. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-gift-command",
+          "name": "Give items without trading",
+          "desc": "Hand an item to a player without a trade window. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-buff-range",
+          "name": "Group buffs out of range",
+          "desc": "Group buffs apply regardless of member range. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-loot-options",
+          "name": "Group loot settings",
+          "desc": "Separate loot rules for normal, elite and boss kills. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-role-icons",
+          "name": "Group role icons",
+          "desc": "Role icons on the group frame. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-window-layout",
+          "name": "Group window layouts",
+          "desc": "Grid layouts and member ordering in the group window. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-guild-chat-shortcut",
+          "name": "Guild chat shortcut",
+          "desc": "Short command to type in guild chat. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-guild-motd",
+          "name": "Guild message of the day",
+          "desc": "Guild leaders set a message shown at login. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-loot-keep",
+          "name": "Loot rights kept on group change",
+          "desc": "Loot rights kept when the group changes. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-merge",
+          "name": "Merge groups",
+          "desc": "Group leaders can merge two groups. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-single-chat",
+          "name": "One server-wide chat",
+          "desc": "Planet and auction rooms merged into one channel. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-holocomm-call",
+          "name": "Player holocalls",
+          "desc": "Player-to-player holocalls. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-raid-frames",
+          "name": "Raid frames",
+          "desc": "Raid-style group frames. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-returning-player-offer",
+          "name": "Returning player offer",
+          "desc": "Gifts and a free respec for returning players. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-services-channel",
+          "name": "Services chat channel",
+          "desc": "A chat channel for service adverts. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-solo-grouping",
+          "name": "Solo grouping",
+          "desc": "Form a group on your own. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-group-self-in-window",
+          "name": "Yourself in the group window",
+          "desc": "Your own character shown in the group window. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-loot",
+      "name": "Quality of life: loot, inventory and storage",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-bank-anywhere",
+          "name": "Bank from any terminal",
+          "desc": "Bank or safety deposit box opens from any bank terminal in the galaxy. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-inventory-size",
+          "name": "Bigger inventory",
+          "desc": "More inventory slots than retail. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-datapad-size",
+          "name": "Bigger datapad",
+          "desc": "More datapad, pet, vehicle or ship slots. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-multi-select-drag",
+          "name": "Multi-select items",
+          "desc": "Select several items to move or delete. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-area-loot",
+          "name": "Area loot",
+          "desc": "Loot several corpses at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-backpack-size",
+          "name": "Bigger backpacks and containers",
+          "desc": "Backpacks, bandoliers and containers hold more. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-item-lock",
+          "name": "Item lock",
+          "desc": "Lock items against deletion, dropping or trade. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-account-shared-storage",
+          "name": "Account-wide shared storage",
+          "desc": "A bank or container shared by all characters on the account. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bank-size",
+          "name": "Bigger bank",
+          "desc": "Bank holds more items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-inventory-search",
+          "name": "Inventory search",
+          "desc": "Search bar in inventory or containers. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-loot-toggle",
+          "name": "Loot-type toggles",
+          "desc": "Switch off loot types you don't want (e.g. Chronicles, collections). Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-item-stacking",
+          "name": "More items stack",
+          "desc": "Items that did not stack in retail now stack. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-nts-trade-alts",
+          "name": "Move No-Trade items between own characters",
+          "desc": "Transfer No-Trade-Shared items between characters on one account. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-token-storage",
+          "name": "Token and currency box",
+          "desc": "Store tokens and currencies in one container. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-auto-loot",
+          "name": "Auto-loot",
+          "desc": "Loot handed out automatically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-area-harvest",
+          "name": "Area harvest",
+          "desc": "Harvest several corpses at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-space-loot-capacity",
+          "name": "Bigger ship loot box",
+          "desc": "Ships hold more loot. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-stack-combine-split",
+          "name": "Combine and split stacks",
+          "desc": "Combine or split item and resource stacks. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-inventory-to-storage",
+          "name": "Empty inventory into storage",
+          "desc": "Move inventory into a house container with one command. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-junk-box",
+          "name": "Junk loot box",
+          "desc": "Store junk loot in one container. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-corpse-persistence",
+          "name": "Longer corpse time",
+          "desc": "Corpses stay longer to loot. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-loot-all-crate",
+          "name": "Loot-all on reward crates",
+          "desc": "Take everything from a crate at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-mount-storage",
+          "name": "Mount saddlebags",
+          "desc": "Mounts carry items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-no-trade-removed",
+          "name": "No-Trade removed from items",
+          "desc": "No-Trade flag removed from many items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-jewelry-set-swap",
+          "name": "One-click gear set swap",
+          "desc": "Equip a whole jewellery set at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-container-rename",
+          "name": "Rename containers",
+          "desc": "Rename backpacks and storage containers. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-reward-reclaim",
+          "name": "Rewards held when inventory is full",
+          "desc": "Rewards blocked by a full inventory can be collected later. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-boss-rewards-direct",
+          "name": "Rewards straight to inventory or bank",
+          "desc": "Boss or quest rewards go to inventory, or the bank when inventory is full. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-junk-sell-all",
+          "name": "Sell all junk",
+          "desc": "Junk dealers buy nearly everything, with a Sell All button. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-shared-quest-loot",
+          "name": "Shared quest loot",
+          "desc": "Quest loot for every attacker. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-inventory-grid",
+          "name": "Slot-grid inventory",
+          "desc": "Items keep their slot positions. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-account-wide-wb-rewards",
+          "name": "World boss rewards per account",
+          "desc": "Every participating character on the account gets the reward. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-chars",
+      "name": "Quality of life: characters and progression",
+      "yesno": true,
+      "features": [
+        {
           "id": "qol-char-slots",
-          "name": "More characters",
+          "name": "More character slots",
           "desc": "More character slots per account than retail. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-buffs",
-          "name": "Easier buffs",
-          "desc": "Buff terminals or droids, buffs that survive death, zoning or logout, or longer buffs. Counts only when the server added it beyond the original game."
+          "id": "qol-leaderboards",
+          "name": "Leaderboards",
+          "desc": "In-game or website rankings. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-missions",
-          "name": "Better missions",
-          "desc": "More missions at once, mission filters or terminal improvements. Counts only when the server added it beyond the original game."
+          "id": "qol-char-online",
+          "name": "More characters online at once",
+          "desc": "Several characters of one account online at the same time. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-vendors",
-          "name": "Vendor improvements",
-          "desc": "Vendor search or coordinates, longer vendor lifetimes, better bazaar. Counts only when the server added it beyond the original game."
+          "id": "qol-new-player-onboarding",
+          "name": "New-player onboarding",
+          "desc": "A new-player hub, quest, terminal, guide NPCs or reworked tutorial. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-ui",
-          "name": "Interface improvements",
-          "desc": "Resizable windows, raid frames, waypoint commands, better maps, radar text size and similar. Counts only when the server added it beyond the original game."
+          "id": "qol-login-rewards",
+          "name": "Login rewards",
+          "desc": "Daily, login or holiday gifts. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-afk",
+          "id": "qol-cosmetic-hide",
+          "name": "Hide or cosmetic gear",
+          "desc": "Hide headwear, backpacks or capes, or wear cosmetic armour. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-veteran-rewards-custom",
+          "name": "Server veteran rewards",
+          "desc": "The server's own veteran or activity rewards. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-species-change",
+          "name": "Species change",
+          "desc": "Change species or gender. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-stat-migration-anywhere",
+          "name": "Stat migration anywhere",
+          "desc": "Redistribute stats without an Image Designer or salon. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-universal-basics",
+          "name": "Basic skills for everyone",
+          "desc": "Everyone can use camp kits, sprint or basic dances. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-name-change",
+          "name": "Character name change",
+          "desc": "Change a character's name in game. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-start-location-choice",
+          "name": "Choose a starting location",
+          "desc": "Pick a starting planet or player city. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-droid-recharge",
+          "name": "Droid recharge command",
+          "desc": "Recharge droids from batteries in your bags. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-launcher-multi-instance",
+          "name": "Multiple game clients",
+          "desc": "Run more than one client at once from the launcher. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-no-idle-kick",
           "name": "No idle kick",
-          "desc": "The idle (AFK) disconnect is removed or extended. Counts only when the server added it beyond the original game."
+          "desc": "The idle disconnect is removed or extended. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-discord",
-          "name": "Discord chat relay",
-          "desc": "In-game chat is bridged to Discord. Counts only when the server added it beyond the original game."
+          "id": "qol-camp-persist",
+          "name": "Persistent camps",
+          "desc": "Camps stay up when you step away. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol-item-recovery",
-          "name": "Item recovery",
-          "desc": "Lost & found, or recovery of deleted or decayed items. Counts only when the server added it beyond the original game."
+          "id": "qol-regrant-skills",
+          "name": "Regrant skills",
+          "desc": "Reapply skills after changes with a command. Counts only when the server added it beyond the original game."
         },
         {
-          "id": "qol",
-          "name": "Other QoL changes",
-          "desc": "Anything else the server lists as quality of life; the note says what."
+          "id": "qol-pet-rename",
+          "name": "Rename pets and droids",
+          "desc": "Rename pets or droids (and trade pets). Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-build-slots",
+          "name": "Saved builds",
+          "desc": "Save skill or expertise builds (and toolbars) and switch between them. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-starter-gear",
+          "name": "Starter gear",
+          "desc": "Free gear for new characters or accounts. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-remote-skill-training",
+          "name": "Train skills anywhere",
+          "desc": "Buy skills without visiting a trainer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-afk-fishing",
+          "name": "AFK fishing",
+          "desc": "Fish while away. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ranger-track-waypoints",
+          "name": "Area Track waypoints",
+          "desc": "Make waypoints from Area Track results. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-auto-clone",
+          "name": "Auto-clone",
+          "desc": "Dead characters clone automatically after a while. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bf-heal-cantina",
+          "name": "Cantinas heal battle fatigue",
+          "desc": "Battle fatigue heals inside cantinas. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-xp-rate-choice",
+          "name": "Choose your XP rate",
+          "desc": "Players set their own XP rate. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-xp-caps-removed",
+          "name": "Experience caps removed",
+          "desc": "No cap on stored experience. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-faction-status-command",
+          "name": "Faction status by command",
+          "desc": "Go overt or on leave without a recruiter. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-rest-regen",
+          "name": "Faster rest regeneration",
+          "desc": "Sitting heals faster. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-free-respec",
+          "name": "Free respec",
+          "desc": "A free skill respec. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-holster",
+          "name": "Holster weapon",
+          "desc": "Holster or stow weapons by command. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-id-anywhere",
+          "name": "Image design anywhere",
+          "desc": "Image Designer services without a salon. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-instant-level",
+          "name": "Instant level grant",
+          "desc": "Grant a character the top level. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-item-restrictions-removed",
+          "name": "Item restrictions removed",
+          "desc": "Class, faction or species restrictions on items removed. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-no-cloning-sickness",
+          "name": "No cloning sickness",
+          "desc": "Cloning sickness removed. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-escort-no-walkback",
+          "name": "No escort walk-back",
+          "desc": "Escort NPCs don't walk back. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-lair-spawn-buffer",
+          "name": "No respawn at destroyed lairs",
+          "desc": "Creatures don't respawn right after a lair is destroyed. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-id-station",
+          "name": "Offline Image Designer station",
+          "desc": "Image design from a station paid to its owner. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-pet-quality",
+          "name": "Pet conveniences",
+          "desc": "Pet stims auto-target, pet buffs persist through store, no auto-mount on call. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-rested-xp",
+          "name": "Rested XP",
+          "desc": "Bonus XP after resting. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-faction-switch-cooldown",
+          "name": "Shorter faction switch",
+          "desc": "Shorter cooldown to change faction. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-teach-novice",
+          "name": "Teach novice boxes",
+          "desc": "Players can teach novice skill boxes. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-unity-ring-insured",
+          "name": "Unity rings never decay",
+          "desc": "Unity rings insured automatically and never decay. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-hospital-wound-heal",
+          "name": "Wounds heal in hospitals",
+          "desc": "Wounds heal while inside a hospital. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-buffs",
+      "name": "Quality of life: buffs, healing and entertainers",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-buff-terminals",
+          "name": "Buff terminals, droids or buffbots",
+          "desc": "Buffs from terminals, NPCs, droids or player buffbots. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-longer",
+          "name": "Longer buffs",
+          "desc": "Doctor, entertainer or other buffs last longer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-starter",
+          "name": "Starter buffs",
+          "desc": "Free or cheap buffs for new players. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-persist-death",
+          "name": "Buffs survive death",
+          "desc": "Buffs not lost (or lost less) on death or cloning. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-persist-logout",
+          "name": "Buffs survive logout",
+          "desc": "Buffs kept through logout, crash or restart. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-auto-entertain",
+          "name": "Automated entertaining",
+          "desc": "Performances or default buffs run automatically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-cross-faction",
+          "name": "Buffs across factions",
+          "desc": "Buff or heal others regardless of faction status. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-zones",
+          "name": "Buffs in camps or whole cities",
+          "desc": "Buffing or battle-fatigue healing in camps or anywhere in a city. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-persist-other",
+          "name": "Buffs survive travel or respec",
+          "desc": "Buffs kept through travel, pet store, respec or battlefields. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-clear",
+          "name": "Clear buffs and stomach",
+          "desc": "Remove buffs and reset food and drink fill. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ent-buff-no-group",
+          "name": "Entertainer buffs without grouping",
+          "desc": "Watch or listen buffs without joining the group. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ent-paid-buffs",
+          "name": "Paid entertainer buff service",
+          "desc": "Entertainers set prices and get paid on delivery. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-crafted-stims",
+          "name": "Self-applied buff packs",
+          "desc": "Crafted buff items anyone can apply. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-auto-heal-by-tell",
+          "name": "Auto-heal by tell",
+          "desc": "Request a heal from a doctor by tell. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-banners",
+          "name": "Buff banners",
+          "desc": "Banners that give class buffs. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-tools",
+          "name": "Buff info and tipping tools",
+          "desc": "Buff details, ready labels and tipping from the buff window. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-overwrite",
+          "name": "Buffs always overwrite",
+          "desc": "New doctor buffs replace old ones whatever their value. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-listen-range",
+          "name": "Longer watch/listen range",
+          "desc": "Watch and listen from further away. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-buff-groups-split",
+          "name": "Separate buff slots",
+          "desc": "Food, drink and some buffs no longer overwrite each other. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-buff-finder",
+          "name": "Web buffer finder",
+          "desc": "Website lists active doctors and entertainers. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-missions",
+      "name": "Quality of life: missions and instances",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-missions-filters",
+          "name": "Mission filters",
+          "desc": "Filter terminal missions by direction, difficulty or level. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-more",
+          "name": "More missions at once",
+          "desc": "Carry more terminal missions, or more on offer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-target-info",
+          "name": "Mission target info",
+          "desc": "Mission titles show target, level or type. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-daily",
+          "name": "Daily missions",
+          "desc": "Daily or weekly mission boards or challenges. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-accept-one-click",
+          "name": "Accept without confirmation",
+          "desc": "Mission accept skips the confirmation dialog. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-rewards",
+          "name": "Bigger mission rewards",
+          "desc": "Higher payouts or no daily reward cap. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-choose-target",
+          "name": "Choose mission target",
+          "desc": "Pick the creature or target for destroy missions. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-instance-lockout-reset",
+          "name": "Reset instance lockouts",
+          "desc": "Reset a lockout with an item or terminal. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-missions-take-top",
+          "name": "Accept the best missions at once",
+          "desc": "One option accepts the highest-paying missions. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-quest-journal-size",
+          "name": "Bigger quest journal",
+          "desc": "Journal keeps more completed quests. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-dailies-tracker",
+          "name": "Dailies tracker",
+          "desc": "Daily quests listed in one place. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-in-game-encyclopedia",
+          "name": "In-game database",
+          "desc": "Searchable game database in game. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-instance-timer-display",
+          "name": "Instance completion timers",
+          "desc": "Completion times shown for bosses and heroics. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-mission-slice-duration",
+          "name": "Longer terminal slice",
+          "desc": "A sliced terminal stays sliced longer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-mission-reward-owner",
+          "name": "Mission pay to the taker",
+          "desc": "The whole reward goes to the player who took the mission. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-camp-mission-terminal",
+          "name": "Mission terminal in camps",
+          "desc": "Camps can include a mission terminal. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-collection-tracker",
+          "name": "On-screen collection tracker",
+          "desc": "Track collections on the HUD. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-portable-journal",
+          "name": "Portable activity journal",
+          "desc": "A journal item listing activities with waypoints. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-quest-reset",
+          "name": "Repeat finished questlines",
+          "desc": "Reset a completed questline. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-trade",
+      "name": "Quality of life: vendors, bazaar and money",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-vendor-relist",
+          "name": "Relist expired items",
+          "desc": "Relist expired vendor items in bulk. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-customization",
+          "name": "Vendor appearance and name",
+          "desc": "Design, rename or equip vendors without an Image Designer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-search",
+          "name": "Vendor search",
+          "desc": "Search player vendors by name, price or attributes. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bazaar-limits",
+          "name": "Bigger bazaar limits",
+          "desc": "More bazaar listings or a higher price cap. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-duration",
+          "name": "Longer vendor listings",
+          "desc": "Vendor or bazaar listings last longer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-packup",
+          "name": "Pack up a vendor",
+          "desc": "Pack a vendor with its stock and move it. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-offer-mail",
+          "name": "Vendor offer mail",
+          "desc": "Mail when someone offers an item to your vendor. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bazaar-in-cities",
+          "name": "Bazaar terminals in player cities",
+          "desc": "Mayors can place bazaar terminals. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-pay-from-bank",
+          "name": "Pay from bank",
+          "desc": "Purchases and fees draw on the bank when cash runs short. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-private-buildings",
+          "name": "Vendors in private buildings",
+          "desc": "Vendors allowed in private buildings. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bazaar-pickup-anywhere",
+          "name": "Collect purchases elsewhere",
+          "desc": "Pick up purchases from another bazaar terminal. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-guild-discount",
+          "name": "Guild vendor discounts",
+          "desc": "Discounts for chosen guilds. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-waypoint-name",
+          "name": "Named shopping waypoints",
+          "desc": "Waypoints to vendors use the listing name. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-coords",
+          "name": "Vendor location in listings",
+          "desc": "Listings show the vendor's planet and coordinates. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-account-credits-total",
+          "name": "Account credit total",
+          "desc": "See credits across all characters. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-waypoint-cleanup",
+          "name": "Auto-delete bazaar waypoints",
+          "desc": "Shopping waypoints removed automatically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-free-self-tip",
+          "name": "Free transfers to own characters",
+          "desc": "No fee to tip your own characters. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-sale-mail",
+          "name": "Itemised sale mail",
+          "desc": "Sale mail lists price, taxes and net. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-maintenance-reduction",
+          "name": "Lower vendor upkeep",
+          "desc": "Skills or mods lower vendor maintenance. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-mass-list",
+          "name": "Mass-list items",
+          "desc": "List many items at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-item-limit",
+          "name": "More vendor items",
+          "desc": "Vendors hold more items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-merchant-stall",
+          "name": "Outdoor merchant stall",
+          "desc": "An outdoor stall for city vendors. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-remote-maintenance",
+          "name": "Pay vendor upkeep remotely",
+          "desc": "Pay vendor maintenance from its control device. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bazaar-portable",
+          "name": "Portable bazaar terminal",
+          "desc": "A craftable bazaar terminal. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-reserve",
+          "name": "Reserve vendor items",
+          "desc": "Reserve an item for one buyer. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-vendor-items-to-bank",
+          "name": "Vendor items to bank",
+          "desc": "Paid items on a removed vendor go to the buyer's bank. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-marketplace",
+          "name": "Web marketplace",
+          "desc": "Search listings on the website. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-housing",
+      "name": "Quality of life: housing, structures and cities",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-structure-storage",
+          "name": "More structure storage",
+          "desc": "Houses and structures hold more items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-packup",
+          "name": "Pack up structures",
+          "desc": "Pack a house or installation with its contents and place it elsewhere. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-management-ui",
+          "name": "Structure list and management",
+          "desc": "List all your structures with status, waypoints or remote control. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-shared-access",
+          "name": "Account-shared structure admin",
+          "desc": "All characters on the account administer each other's structures. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-furniture-rotation",
+          "name": "Three-axis furniture rotation",
+          "desc": "Rotate furniture in yaw, pitch and roll. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-account-lots",
+          "name": "Account-wide lots",
+          "desc": "Lots shared across an account's characters. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-decoration-mode",
+          "name": "Decoration mode",
+          "desc": "Place furniture with a mouse, gizmo, snapping or undo. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-redeed-no-code",
+          "name": "Easier redeed",
+          "desc": "No or shorter destroy code; cheaper or free redeed. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-lost-and-found",
+          "name": "Lost & found",
+          "desc": "Recover lost, destroyed or misplaced items. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-abandoned-building-cleanup",
+          "name": "Abandoned building cleanup",
+          "desc": "Abandoned structures marked and removed. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-city-rank-easier",
+          "name": "Easier city ranks",
+          "desc": "Fewer citizens needed, or city services at lower ranks. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-housing-any-planet",
+          "name": "Housing on any planet",
+          "desc": "Structures and styles allowed on any planet. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-decor-rename",
+          "name": "Rename decorations",
+          "desc": "Rename furniture and decorations. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-city-info-map",
+          "name": "City info on the map",
+          "desc": "Map lists player cities by specialisation. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-permission-groups",
+          "name": "Group permission lists",
+          "desc": "Entry and ban lists accept factions, citizens or other groups. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-maintenance-droid-runs",
+          "name": "Maintenance droid runs",
+          "desc": "Droids pay upkeep and collect resources in one trip. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-deed-maintenance",
+          "name": "Maintenance while deeded",
+          "desc": "Add maintenance to a structure in deed form. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-mannequins",
+          "name": "Mannequins",
+          "desc": "Display gear on mannequins. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-mayor-pack-structure",
+          "name": "Mayors pack up structures",
+          "desc": "Mayors pack up any structure in city limits. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-lot-cap",
+          "name": "More lots",
+          "desc": "A higher lot allowance. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-no-profession",
+          "name": "No profession needed to place",
+          "desc": "Civic structures placeable without the profession. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-no-maintenance",
+          "name": "Optional maintenance removal",
+          "desc": "Remove maintenance from a structure. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-structure-remote-maintenance",
+          "name": "Pay structure upkeep remotely",
+          "desc": "Pay maintenance without visiting the structure. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-place-deed-mounted",
+          "name": "Place deeds while mounted",
+          "desc": "Start placement from a vehicle. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-placement-tools",
+          "name": "Placement helpers",
+          "desc": "Zoom out, translucent trees and no-build borders while placing. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-tent-privacy",
+          "name": "Private tents",
+          "desc": "Set tents to private or public. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-furniture-recolor",
+          "name": "Recolour furniture",
+          "desc": "Change furniture colours. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-architect-retrofit",
+          "name": "Structure upgrades",
+          "desc": "Upgrade storage or maintenance on houses. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-training-dummies",
+          "name": "Training dummies",
+          "desc": "Training dummies for player cities. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-maintenance-withdraw",
+          "name": "Withdraw maintenance",
+          "desc": "Take unused maintenance back out. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-crafting",
+      "name": "Quality of life: crafting, resources and space",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-customization-kits",
+          "name": "Recolour gear",
+          "desc": "Recolour clothing, armour or vehicles with kits or a radial. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-crate-size",
+          "name": "Bigger factory crates",
+          "desc": "Factory runs and crates hold more. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-resource-names",
+          "name": "Resource class in names",
+          "desc": "Resources show their class and name. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-item-name-stats",
+          "name": "Stats in attachment names",
+          "desc": "Attachments show their stats in the name. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-stack-sizes",
+          "name": "Bigger resource stacks",
+          "desc": "Resource stacks hold more. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-craft-speed",
+          "name": "Faster crafting",
+          "desc": "Faster prototypes or factory runs. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-resource-board-ingame",
+          "name": "In-game resource board",
+          "desc": "Find current resource spawns in game. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-survey-range",
+          "name": "Longer survey range",
+          "desc": "Survey further than retail. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-sea-removal",
+          "name": "Attachment removal",
+          "desc": "Remove skill attachments for reuse. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-bulk-slice",
+          "name": "Bulk slicing",
+          "desc": "Slice many items at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-crafting-search",
+          "name": "Crafting window search",
+          "desc": "Search schematics in the crafting tool. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-factory-qol",
+          "name": "Factory conveniences",
+          "desc": "Factories show more schematics or accept dragged schematics. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-factory-queue",
+          "name": "Factory queue",
+          "desc": "Queue several schematics in a factory. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-harvester-mail",
+          "name": "Harvester mail",
+          "desc": "Mail when a harvester stops or runs out of power. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-space-launch-from-pob",
+          "name": "Launch from a group ship",
+          "desc": "Launch a fighter from a POB, or dock with group ships. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-remote-harvester",
+          "name": "Remote harvester management",
+          "desc": "Collect output or service harvesters remotely. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-crafted-rename",
+          "name": "Rename crafted items",
+          "desc": "Crafters rename the items they make. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-rename-droids-computers",
+          "name": "Rename flight computers",
+          "desc": "Rename droids and flight computers. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-survey-tool-combined",
+          "name": "All-in-one survey tool",
+          "desc": "One tool surveys every resource. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-auto-gather-droid",
+          "name": "Auto-gathering droid",
+          "desc": "A droid that gathers resources into inventory. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-resource-container-size",
+          "name": "Bigger resource containers",
+          "desc": "Resource containers and hopper retrieval hold more. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-craft-recovery",
+          "name": "Craft recovery on disconnect",
+          "desc": "Resources returned if you disconnect mid-craft. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-harvester-capacity",
+          "name": "More harvesters",
+          "desc": "More harvesters per character. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-offline-sampling",
+          "name": "Offline sampling",
+          "desc": "Sampling carries on after logout. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-space-part-protect",
+          "name": "Protect space parts",
+          "desc": "Protect parts from being sold. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-schematic-uses",
+          "name": "Schematic uses shown",
+          "desc": "Limited schematics show remaining uses. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-space-group-ui",
+          "name": "Space group window",
+          "desc": "Space group window shows every member. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-space-part-evaluation",
+          "name": "Space part ratings",
+          "desc": "Looted parts show a quality rating. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-space-station-services",
+          "name": "Space station services",
+          "desc": "Refill, manage or buy ships at stations. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-ui",
+      "name": "Quality of life: interface",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-ui-extra-toolbars",
+          "name": "Extra toolbars",
+          "desc": "More toolbar rows or vertical toolbars. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-waypoint-commands",
+          "name": "Waypoint commands",
+          "desc": "/waypoint by coordinates and name, paste or clear waypoints. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-cooldown-timers",
+          "name": "Cooldown timers",
+          "desc": "Ability cooldowns shown on the toolbar. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-fps-cap",
+          "name": "Higher frame-rate cap",
+          "desc": "Frame-rate limit raised or adjustable. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-toolbar-lock",
+          "name": "Lockable toolbars",
+          "desc": "Lock toolbars, or set their colour and opacity. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-waypoint-group",
+          "name": "Share waypoints with group",
+          "desc": "Send a waypoint to the group. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-keybinds",
+          "name": "Keybinding improvements",
+          "desc": "Better default keymaps or more bindable actions. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-waypoint-limit",
+          "name": "More waypoints",
+          "desc": "Higher waypoint limit. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-health-numbers",
+          "name": "Numbers on health bars",
+          "desc": "Health and action values on bars. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-palettes",
+          "name": "UI colour palettes",
+          "desc": "New UI colour themes. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-borderless",
+          "name": "Borderless fullscreen",
+          "desc": "Borderless or desktop fullscreen mode. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-layout-copy",
+          "name": "Copy UI layouts",
+          "desc": "Copy UI layout and keybinds between characters. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-dps-meter",
+          "name": "DPS meter",
+          "desc": "Damage meter. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-food-display",
+          "name": "Food and drink fill display",
+          "desc": "A window for food and drink fill. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-motd",
+          "name": "Message of the day window",
+          "desc": "A message-of-the-day popup. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-classic-skin",
+          "name": "Pre-NGE UI skins",
+          "desc": "Swap NGE windows for their Pre-CU look. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-fov",
+          "name": "Widescreen field of view",
+          "desc": "Field of view corrected for widescreen. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-xp-monitor",
+          "name": "Better XP monitor",
+          "desc": "Track several skills, mini XP bars. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-camera-zoom",
+          "name": "Camera zoom range",
+          "desc": "Zoom the camera further out. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-chat-options",
+          "name": "Chat options",
+          "desc": "Collapsible chat, NPC filter, copy and paste. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-number-commas",
+          "name": "Comma-grouped numbers",
+          "desc": "Large numbers grouped with commas. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-controller",
+          "name": "Controller support",
+          "desc": "Gamepads, joysticks or head tracking. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-display-ingame",
+          "name": "Display settings in game",
+          "desc": "Change resolution and UI scale in game without a restart. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-droid-battery-ui",
+          "name": "Droid battery indicator",
+          "desc": "Droid battery shown on nameplates and windows. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-multi-examine",
+          "name": "Examine several items",
+          "desc": "Examine multiple objects at once. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-stat-page",
+          "name": "Expanded stat page",
+          "desc": "Calculated stats on the character sheet. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-hide-weather",
+          "name": "Hide weather visuals",
+          "desc": "Turn off rain and sandstorms. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-hit-chance-indicator",
+          "name": "Hit chance indicator",
+          "desc": "Crosshair coloured by chance to hit. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-improved-maps",
+          "name": "Improved maps",
+          "desc": "Better planet maps. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-in-game-bug-report",
+          "name": "In-game bug report",
+          "desc": "Report bugs with a command. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-in-game-browser",
+          "name": "In-game web browser",
+          "desc": "A working in-game browser. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-larger-text",
+          "name": "Larger UI text",
+          "desc": "Bigger text in windows. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-newsnet",
+          "name": "Live news terminals",
+          "desc": "Terminals show live server news. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-examine-info",
+          "name": "More examine info",
+          "desc": "Examine shows more details. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-no-auto-toolbar",
+          "name": "No auto-placed abilities",
+          "desc": "New abilities don't fill the toolbar. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-waypoint-organize",
+          "name": "Organise and colour waypoints",
+          "desc": "Sort or colour waypoints. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-range-indicator",
+          "name": "Out-of-range indicator",
+          "desc": "Toolbar slots marked when the target is out of range. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-radar-text",
+          "name": "Radar text size",
+          "desc": "Readable radar text at every size. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-recenter",
+          "name": "Recenter windows",
+          "desc": "Bring off-screen windows back. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-expertise-layout",
+          "name": "Redesigned expertise window",
+          "desc": "Expertise window reorganised. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-char-select-reorder",
+          "name": "Reorder characters",
+          "desc": "Reorder characters on the select screen. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-command-browser-tabs",
+          "name": "Reorganised command browser",
+          "desc": "New tabs in the command browser. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-resizable-windows",
+          "name": "Resizable windows",
+          "desc": "Windows that retail fixed in size can be resized. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-char-select-info",
+          "name": "Richer character select",
+          "desc": "Character select shows profession, level and planet. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-macro-sort",
+          "name": "Sorted macros",
+          "desc": "Macros listed alphabetically. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-macro-stop",
+          "name": "Stop a single macro",
+          "desc": "Stop one macro by name. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-target-of-target",
+          "name": "Target of target",
+          "desc": "See who your target is fighting. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-ui-waypoint-from-target",
+          "name": "Waypoint from target",
+          "desc": "Make a waypoint from your target. Counts only when the server added it beyond the original game."
+        }
+      ]
+    },
+    {
+      "id": "qol-web",
+      "name": "Quality of life: launcher and web tools",
+      "yesno": true,
+      "features": [
+        {
+          "id": "qol-web-character-builder",
+          "name": "Web skill planner",
+          "desc": "Plan a profession or expertise build on the website. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-resource-tracker",
+          "name": "Web resource tracker",
+          "desc": "Current resource spawns on the website. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-server-population",
+          "name": "Online count shown",
+          "desc": "Players online shown in the launcher or at login. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-auto-login",
+          "name": "Remember me and auto-login",
+          "desc": "Skip the login screen. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-buff-calculator",
+          "name": "Web calculators",
+          "desc": "Buff, GCW or city calculators on the website. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-game-database",
+          "name": "Web game database",
+          "desc": "Schematics, items or quests on the website. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-live-map",
+          "name": "Web live map",
+          "desc": "Live map of players and cities. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-launcher-settings",
+          "name": "Game settings in the launcher",
+          "desc": "Resolution, graphics and renderer chosen in the launcher. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-launcher-repair",
+          "name": "Launcher file repair",
+          "desc": "Launcher repairs game files. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-launcher-multi-account",
+          "name": "Several accounts in the launcher",
+          "desc": "Keep an account list in the launcher. Counts only when the server added it beyond the original game."
+        },
+        {
+          "id": "qol-web-account-portal",
+          "name": "Web account portal",
+          "desc": "Manage account and characters on the website. Counts only when the server added it beyond the original game."
         }
       ]
     },
@@ -573,6 +2238,21 @@
           "name": "Ships the swg-ninja client",
           "desc": "The server's launcher gives players swg-ninja, the open-source rebuild of the Pre-CU 14.1 client (64-bit, optional Vulkan, UI scaling), by default or as an option. Cross: it ships the original 2005 SOE client. Pre-CU servers only.",
           "onlyEra": "pre-cu"
+        },
+        {
+          "id": "client-soe",
+          "name": "Ships the original SOE client",
+          "desc": "Players run SOE's own retail client program (Pre-CU 14.1 or CU), unmodified or with a few bytes patched, by default or as one option."
+        },
+        {
+          "id": "client-tools",
+          "name": "Client built from the NGE source",
+          "desc": "The client is compiled from the NGE client source that SWG-Source maintains (client-tools), as is or modified. On Pre-CU servers this means an NGE-code client set to the Pre-CU protocol."
+        },
+        {
+          "id": "client-swg2",
+          "name": "Uses the SWG 2.0 64-bit package",
+          "desc": "The client is a build of the SWG 2.0 64-bit patch package (Oct 2026) on top of client-tools."
         },
         {
           "id": "client-64",
