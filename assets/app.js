@@ -51,7 +51,7 @@
   }
 
   function detail(s) {
-    const td = el('td', { colspan: '7' });
+    const td = el('td', { colspan: '8' });
     td.append(el('p', {}, s.summary));
     if (s.highlights && s.highlights.length) {
       const hl = el('ul', { class: 'highlights' });
@@ -99,6 +99,7 @@
         el('td', { class: 'client' }, s.client),
         el('td', {}, el('span', { class: 'tag st-' + s.status }, label.status[s.status])),
         el('td', {}, el('span', { class: 'tag src-' + s.source }, label.source[s.source])),
+        el('td', { class: 'cost' + ((s.funding || {}).cost ? '' : ' unknown') }, fmtMoney((s.funding || {}).cost)),
         quickLinks(s));
       const d = detail(s);
       const toggle = () => {
@@ -185,6 +186,46 @@
   }
 
   render();
+
+  // Running costs and donations
+  (function renderMoney() {
+    const tbody = document.querySelector('#money tbody');
+    const cell = (m) => {
+      if (!m) return el('td', { class: 'unknown' }, '?');
+      const td = el('td', {}, m.src ? el('a', { href: m.src, rel: 'noopener' }, fmtMoney(m)) : fmtMoney(m));
+      if (m.note) td.append(el('span', { class: 'sub' }, m.note));
+      return td;
+    };
+    const rows = [...data.servers].sort((a, b) => {
+      const k = s => (perMonthUSD((s.funding || {}).cost) ?? -1);
+      return k(b) - k(a) || a.name.localeCompare(b.name);
+    });
+    const t = { cost: 0, goal: 0, raised: 0, nCost: 0, nGoal: 0, nRaised: 0, any: 0 };
+    for (const s of rows) {
+      const f = s.funding || {};
+      if (f.cost || f.goal || f.raised) t.any++;
+      const c = perMonthUSD(f.cost), g = perMonthUSD(f.goal), r = perMonthUSD(f.raised);
+      if (c != null) { t.cost += c; t.nCost++; }
+      if (g != null) { t.goal += g; t.nGoal++; }
+      if (r != null) { t.raised += r; t.nRaised++; }
+      const pct = f.raised && f.raised.percent != null ? f.raised.percent
+        : (f.raised && f.goal && f.raised.amount != null && f.goal.amount && f.raised.currency === f.goal.currency
+          ? Math.round(100 * f.raised.amount / f.goal.amount) : null);
+      const bar = pct == null ? el('td', { class: 'unknown' }, '?')
+        : el('td', {}, el('span', { class: 'bar' }, el('span', { style: 'width:' + Math.min(100, pct) + '%' })), ' ' + pct + '%');
+      tbody.append(el('tr', {}, el('th', { scope: 'row' }, s.name), cell(f.cost), cell(f.goal), cell(f.raised), bar,
+        el('td', { class: 'sub-cell' }, f.asOf || '')));
+    }
+    const usd = n => '$' + Math.round(n).toLocaleString('en-US') + ' / month';
+    document.querySelector('#money tfoot').append(el('tr', {},
+      el('th', { scope: 'row' }, 'Total (USD per month)'),
+      el('td', {}, usd(t.cost), el('span', { class: 'sub' }, t.nCost + ' servers')),
+      el('td', {}, usd(t.goal), el('span', { class: 'sub' }, t.nGoal + ' servers')),
+      el('td', {}, usd(t.raised), el('span', { class: 'sub' }, t.nRaised + ' servers')),
+      el('td', {}, ''), el('td', {}, '')));
+    document.getElementById('m-total').textContent = t.any + ' of ' + data.servers.length +
+      ' servers publish at least one figure. Together the published running costs come to about ' + usd(t.cost) + ' (' + t.nCost + ' servers).';
+  })();
 
   const byId = Object.fromEntries(data.servers.map(s => [s.id, s.name]));
   const clients = document.getElementById('clients');

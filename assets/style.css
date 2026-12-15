@@ -220,3 +220,13 @@ header .report { margin: 6px 0 0; }
 .l-thumb span { padding: 0 2px 3px; }
 .l-missing .l-none { font-weight: 600; }
 .l-missing { opacity: 0.85; }
+
+/* Running costs */
+#money td, #money th { white-space: nowrap; }
+#money td .sub { display: block; color: var(--muted); font-size: 0.78rem; white-space: normal; max-width: 28ch; }
+#money tfoot th, #money tfoot td { font-weight: 700; border-top: 2px solid var(--border); border-bottom: 0; }
+#money td.unknown, #servers td.cost.unknown { color: var(--muted); }
+#money .sub-cell { color: var(--muted); font-size: 0.85rem; }
+#servers td.cost { white-space: nowrap; }
+.bar { display: inline-block; width: 80px; height: 8px; border-radius: 4px; background: var(--border); vertical-align: middle; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--confirmed); }

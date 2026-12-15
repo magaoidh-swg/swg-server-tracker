@@ -112,6 +112,43 @@ verified.
 | **SWG Remastered** | NGE | SwgClient_r.exe (64-bit, SWG-Source NGE) + Tauri launcher | Live | 🔴 Closed | [site](https://swgremastered.com/) · [github](https://github.com/swgremastered) |
 | **SWG Old Flurry** | NGE | SWG-Source NGE client (32-bit as installed; a 64-bit DX12 beta is offered separately) + .NET launcher | Beta | 🟡 Partial | [github](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit) · [launcher](https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher) · [assets](https://github.com/edgewoodnm/SWG-Old-Flurry-Assets) |
 
+### Running costs and donations
+
+What each server publishes. `?` means it doesn't say.
+
+| Server | Running cost | Donation goal | Donated so far |
+|---|---|---|---|
+| SWGEmu (Finalizer) | ? | ? | [$628 (42%)](https://www.swgemu.com/forums/forum.php) |
+| SWG New Foundations (SWGNFS) | ? | ? | ? |
+| SWG Reckoning | [$202 / month](https://swgreckoning.com/donate/) | [$202](https://swgreckoning.com/donate/) | [$70 (35%)](https://swgreckoning.com/donate/) |
+| SWG Genesis | ? | ? | ? |
+| Shadow of Mandalore | ? | [£149.86 / month](https://shadowofmandalore.com/donate.php) | [£0 (0%) / month](https://shadowofmandalore.com/donate.php) |
+| SWG Uprising | [$300 / month](https://swguprising.com/#support-us) | ? | ? |
+| Outer Rim | ? | ? | ? |
+| Bellum Gero | ? | ? | ? |
+| Empire in Flames | ? | ? | ? |
+| SWG: Rebirth | ? | ? | ? |
+| SWG Lost Era | ? | ? | ? |
+| SWG Awakening | [$320.65 / month](https://swgawakening.com/portal) | [$320 / month](https://swgawakening.com/donations-portal.php?donate_link=true) | [$214.16 (66.93%) / month](https://swgawakening.com/donations-portal.php?donate_link=true) |
+| SWG Infinity | ? | [£520 / month](https://www.swginfinity.com/api/donations/summary) | [£70 (13%) / month](https://www.swginfinity.com/api/donations/summary) |
+| Stardust 3 - An Empire United | ? | ? | ? |
+| SWG Sunfire | ? | ? | ? |
+| SWG New Beginnings (SWGNB) | ? | ? | ? |
+| SWG Rebellion (SWG:ANH revival) | ? | ? | ? |
+| CUEmu | ? | ? | ? |
+| ProjectSWG (Holocore) | ? | [$300 / year](https://projectswg.com/) | [$90 (30%) / year](https://projectswg.com/) |
+| SWG Restoration III | ? | [$2,500 / month](https://swgr.org/donate) | [37% / month](https://swgr.org/donate) |
+| SWG Beyond | [$703.82 / month](https://swgbeyond.com/donate/) | [$703.82 / month](https://swgbeyond.com/donate/) | [$800 (114%) / month](https://swgbeyond.com/donate/) |
+| SWG Evolve | ? | [$200 / month](https://swgevolve.com/donate/) | [$0 (0%) / month](https://swgevolve.com/api/donations) |
+| SWG Legends | [$1,420 / month](https://swglegends.com/donate) | [$1,500 / month](https://swglegends.com/) | [$1,350 (90%) / month](https://swglegends.com/) |
+| SWG Secura (BMC Studios) | ? | ? | ? |
+| SWG Plus (formerly Havelon) | ? | ? | ? |
+| SWG Remastered | ? | ? | ? |
+| SWG Old Flurry | ? | ? | ? |
+| **Total (USD per month)** | **$2,946 / month** | **$5,249 / month** | **$2,372 / month** |
+
+Totals add only US-dollar amounts given per month or per year.
+
 ### Clients
 
 | Client | Era | Build | Source | Used by |

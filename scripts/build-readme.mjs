@@ -1,6 +1,8 @@
 // Regenerates the server and client tables in README.md from data/servers.json.
 // Usage: node scripts/build-readme.mjs [--check]
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+const { fmtMoney, perMonthUSD } = createRequire(import.meta.url)('../assets/money.js');
 
 const data = JSON.parse(readFileSync('data/servers.json', 'utf8'));
 const label = {
@@ -27,6 +29,20 @@ for (const [backend, title] of groups) {
     const links = Object.entries(s.links || {}).map(([k, u]) => `[${k}](${u})`).join(' · ');
     out += `| **${cell(s.name)}** | ${label.era[s.era]}${s.eraNote ? ': ' + cell(s.eraNote) : ''} | ${cell(s.client)} | ${label.status[s.status]} | ${label.source[s.source]} | ${links} |\n`;
   }
+}
+{
+  out += '\n### Running costs and donations\n\nWhat each server publishes. `?` means it doesn\'t say.\n\n' +
+    '| Server | Running cost | Donation goal | Donated so far |\n|---|---|---|---|\n';
+  const tot = { c: 0, g: 0, r: 0 };
+  const v = m => (m && m.src ? `[${cell(fmtMoney(m))}](${m.src})` : cell(fmtMoney(m)));
+  for (const s of data.servers) {
+    const f = s.funding || {};
+    out += `| ${cell(s.name)} | ${v(f.cost)} | ${v(f.goal)} | ${v(f.raised)} |\n`;
+    tot.c += perMonthUSD(f.cost) || 0; tot.g += perMonthUSD(f.goal) || 0; tot.r += perMonthUSD(f.raised) || 0;
+  }
+  const u = n => '$' + Math.round(n).toLocaleString('en-US') + ' / month';
+  out += `| **Total (USD per month)** | **${u(tot.c)}** | **${u(tot.g)}** | **${u(tot.r)}** |\n\n` +
+    'Totals add only US-dollar amounts given per month or per year.\n';
 }
 out += `\n### Clients\n\n| Client | Era | Build | Source | Used by |\n|---|---|---|---|---|\n`;
 const byId = Object.fromEntries(data.servers.map(s => [s.id, s.name]));

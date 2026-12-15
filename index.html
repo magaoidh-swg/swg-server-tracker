@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SWG Server Tracker</title>
 <meta name="description" content="A side-by-side comparison of Star Wars Galaxies private servers: what each one runs on, which client it uses, and where to find it.">
-<link rel="stylesheet" href="assets/style.css?v=18">
+<link rel="stylesheet" href="assets/style.css?v=19">
 </head>
 <body>
 <header class="wrap">
@@ -29,12 +29,26 @@
     <div class="table-scroll">
       <table id="servers">
         <thead>
-          <tr><th>Server</th><th>Backend</th><th>Era</th><th>Client</th><th>Status</th><th>Source</th><th>Links</th></tr>
+          <tr><th>Server</th><th>Backend</th><th>Era</th><th>Client</th><th>Status</th><th>Source</th><th>Cost</th><th>Links</th></tr>
         </thead>
         <tbody></tbody>
       </table>
     </div>
     <p class="hint">Select a row for details, links, and which claims we checked.</p>
+  </section>
+
+  <section aria-labelledby="money-h">
+    <h2 id="money-h">Running costs and donations</h2>
+    <p>What each server says it costs to run, the donation goal it shows, and how much it has raised so far. A <strong>?</strong> means the server doesn't publish that figure. Each number links to where it was shown, and the date it was checked.</p>
+    <p class="count" id="m-total"></p>
+    <div class="table-scroll">
+      <table id="money">
+        <thead><tr><th>Server</th><th>Running cost</th><th>Donation goal</th><th>Donated so far</th><th>Progress</th><th>Checked</th></tr></thead>
+        <tbody></tbody>
+        <tfoot></tfoot>
+      </table>
+    </div>
+    <p class="hint">Totals add only amounts published in US dollars per month or per year (yearly figures divided by 12). Other currencies and one-off goals are listed but left out of the totals.</p>
   </section>
 
   <section aria-labelledby="matrix-h">
@@ -88,6 +102,7 @@
   <p>Community-maintained and unofficial. Star Wars Galaxies is a trademark of its owners; no server here is affiliated with them. Facts come from each project's own pages and public repos; open an issue if something is wrong.</p>
 </footer>
 
-<script src="assets/app.js?v=18"></script>
+<script src="assets/money.js?v=19"></script>
+<script src="assets/app.js?v=19"></script>
 </body>
 </html>

@@ -100,6 +100,17 @@
           "note": "Original Pre-CU client files from a retail install required",
           "src": "https://lutris.net/games/install/908/view"
         }
+      },
+      "funding": {
+        "raised": {
+          "amount": 628,
+          "percent": 42,
+          "currency": "USD",
+          "period": "unspecified",
+          "note": "'Pay the Bills' bar: 32 contributors, ends 2027-01-02; goal amount not shown",
+          "src": "https://www.swgemu.com/forums/forum.php"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -198,6 +209,9 @@
           "note": "Lost & Found item recovery, indoor NPC pathing, weather shelters",
           "src": "https://swgnfs.com/updates"
         }
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -285,6 +299,31 @@
         "findings": [
           "The installer download host (patch.swgreckoning.com) did not resolve on 2026-12-15, so the client could not be downloaded."
         ]
+      },
+      "funding": {
+        "cost": {
+          "amount": 202,
+          "currency": "USD",
+          "period": "month",
+          "note": "OVH server $186, domain $6, forum software $10; $2,424/year",
+          "src": "https://swgreckoning.com/donate/"
+        },
+        "goal": {
+          "amount": 202,
+          "currency": "USD",
+          "period": "unspecified",
+          "note": "Donation Stats widget; equals stated monthly cost",
+          "src": "https://swgreckoning.com/donate/"
+        },
+        "raised": {
+          "amount": 70,
+          "percent": 35,
+          "currency": "USD",
+          "period": "unspecified",
+          "note": "2 donors; latest donation listed 2023-11-19, may be stale",
+          "src": "https://swgreckoning.com/donate/"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -367,6 +406,9 @@
           "Client: the original SOE 14.1 exe, unmodified; stock D3D9 renderers",
           "Full game is 3.1 GB; Electron launcher 1.1.0"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -499,6 +541,24 @@
           "A 64-bit preview client (built from swg-ninja by the repo's CI) is offered as an option",
           "Full game is 4.1 GB; launcher is a WiX Burn bundle with a self-contained .NET 8 app"
         ]
+      },
+      "funding": {
+        "goal": {
+          "amount": 149.86,
+          "currency": "GBP",
+          "period": "month",
+          "note": "Monthly goal; donations go to shared server hosting",
+          "src": "https://shadowofmandalore.com/donate.php"
+        },
+        "raised": {
+          "amount": 0,
+          "percent": 0,
+          "currency": "GBP",
+          "period": "month",
+          "note": "'£0.00 of £149.86 raised this month'",
+          "src": "https://shadowofmandalore.com/donate.php"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -635,6 +695,16 @@
           "A dinput8 shim for quality-of-life changes; DXVK bundled with the launcher",
           "Full game is 11 GB; Electron launcher 0.7.46"
         ]
+      },
+      "funding": {
+        "cost": {
+          "amount": 300,
+          "currency": "USD",
+          "period": "month",
+          "note": "Budget estimate for Live, Test Center, infrastructure; not a target",
+          "src": "https://swguprising.com/#support-us"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -780,7 +850,10 @@
           "Full game is 7.4 GB; Electron launcher 1.0.57 downloads it all"
         ]
       },
-      "eraNote": "Pre-CU; 64-bit test client is NGE code"
+      "eraNote": "Pre-CU; 64-bit test client is NGE code",
+      "funding": {
+        "asOf": "2026-12-15"
+      }
     },
     {
       "id": "bellum-gero",
@@ -913,6 +986,9 @@
           "DXVK (d3d9, dxgi) bundled, so it renders through Vulkan",
           "Full game is 3.4 GB; Electron launcher 1.0.7"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1014,6 +1090,9 @@
           "Client: the original SOE 14.1 exe, unmodified; stock D3D9 renderers",
           "Full game is 7 GB; Electron launcher 0.1.0"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1111,6 +1190,9 @@
           "The launcher can add DXVK, and offers an opt-in 64-bit Vulkan client",
           "Full game is 2.9 GB; .NET 8 launcher 0.3.2"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1187,7 +1269,10 @@
           "verdict": "corrected",
           "note": "Site says still in development."
         }
-      ]
+      ],
+      "funding": {
+        "asOf": "2026-12-15"
+      }
     },
     {
       "id": "awakening",
@@ -1291,6 +1376,30 @@
           "Client: the original SOE 14.1 exe with 2 bytes changed; stock D3D9 renderers",
           "Full game is 3.6 GB; Electron launcher 2.0.0"
         ]
+      },
+      "funding": {
+        "cost": {
+          "amount": 320.65,
+          "currency": "USD",
+          "period": "month",
+          "note": "October 2026 balance sheet: total expenses",
+          "src": "https://swgawakening.com/portal"
+        },
+        "goal": {
+          "amount": 320,
+          "currency": "USD",
+          "period": "month",
+          "note": "Monthly donation goal; met goal gives XP bonus",
+          "src": "https://swgawakening.com/donations-portal.php?donate_link=true"
+        },
+        "raised": {
+          "amount": 214.16,
+          "percent": 66.93,
+          "currency": "USD",
+          "period": "month",
+          "src": "https://swgawakening.com/donations-portal.php?donate_link=true"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1409,6 +1518,24 @@
           "Downloads the full game",
           "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
         ]
+      },
+      "funding": {
+        "goal": {
+          "amount": 520,
+          "currency": "GBP",
+          "period": "month",
+          "note": "Supply Drive hosting goal on /donate, period 2026-12",
+          "src": "https://www.swginfinity.com/api/donations/summary"
+        },
+        "raised": {
+          "amount": 70,
+          "percent": 13,
+          "currency": "GBP",
+          "period": "month",
+          "note": "5 donors; percent is 70/520, page fills it via JS",
+          "src": "https://www.swginfinity.com/api/donations/summary"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1474,6 +1601,9 @@
           "note": "Must own a legal SWG copy; Stardust launcher coming soon",
           "src": "http://www.stardust-swg.com/play"
         }
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1584,6 +1714,9 @@
         "findings": [
           "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1689,6 +1822,9 @@
           "Pre-CU archive set plus ~40 New Beginnings archives (~16 GB); native DX12 renderer with DLSS and XeSS",
           "Launcher: Inno Setup installer, launcher then downloads the client from its own manifest; shipped exe matches the official manifest hash"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1792,6 +1928,9 @@
           "note": "Own game client needed; project does not distribute it",
           "src": "https://swg-rebellion.com/"
         }
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1911,6 +2050,9 @@
           "Archives: retail set plus cuemu_patch1.tre",
           "No launcher in this install"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -1985,6 +2127,24 @@
           "note": "Donations for hosting, currently on hold",
           "src": "https://projectswg.com/"
         }
+      },
+      "funding": {
+        "goal": {
+          "amount": 300,
+          "currency": "USD",
+          "period": "year",
+          "note": "Yearly Donations Goal; donations currently on hold",
+          "src": "https://projectswg.com/"
+        },
+        "raised": {
+          "amount": 90,
+          "percent": 30,
+          "currency": "USD",
+          "period": "year",
+          "note": "2026 donations so far",
+          "src": "https://projectswg.com/"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2146,6 +2306,23 @@
           "Archives: 14.5 GB, all SwgRestoration_*.tre, no SOE archives",
           "Launcher: restoration-launcher 4.1.2 (Electron), downloads the full game"
         ]
+      },
+      "funding": {
+        "goal": {
+          "amount": 2500,
+          "currency": "USD",
+          "period": "month",
+          "note": "Monthly Operating Costs fund goal",
+          "src": "https://swgr.org/donate"
+        },
+        "raised": {
+          "percent": 37,
+          "currency": "USD",
+          "period": "month",
+          "note": "December 2026 progress; separate annual campaign $9,040 in 2026",
+          "src": "https://swgr.org/donate"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2266,6 +2443,31 @@
         "findings": [
           "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
         ]
+      },
+      "funding": {
+        "cost": {
+          "amount": 703.82,
+          "currency": "USD",
+          "period": "month",
+          "note": "Itemised server running costs list; sum equals campaign goal",
+          "src": "https://swgbeyond.com/donate/"
+        },
+        "goal": {
+          "amount": 703.82,
+          "currency": "USD",
+          "period": "month",
+          "note": "Campaign goal, resets Dec 19, 2026",
+          "src": "https://swgbeyond.com/donate/"
+        },
+        "raised": {
+          "amount": 800,
+          "percent": 114,
+          "currency": "USD",
+          "period": "month",
+          "note": "Earnings this month; goal shown as reached; $42,033 all-time",
+          "src": "https://swgbeyond.com/donate/"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2416,6 +2618,24 @@
           "Custom .evo archives; full game is about 3.6 GB",
           "Launcher: Tauri 0.7.2 with a Rust patcher; downloads the full game"
         ]
+      },
+      "funding": {
+        "goal": {
+          "amount": 200,
+          "currency": "USD",
+          "period": "month",
+          "note": "One-time PayPal tracker goal, via /api/donations",
+          "src": "https://swgevolve.com/donate/"
+        },
+        "raised": {
+          "amount": 0,
+          "percent": 0,
+          "currency": "USD",
+          "period": "month",
+          "note": "December 2026 PayPal tracker; Patreon income not shown",
+          "src": "https://swgevolve.com/api/donations"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2555,6 +2775,31 @@
           "140 custom archives",
           "Launcher: SWG Legends Launcher 2.91 (Java/JavaFX, bundled JRE), downloads the full game"
         ]
+      },
+      "funding": {
+        "cost": {
+          "amount": 1420,
+          "currency": "USD",
+          "period": "month",
+          "note": "Rounded typical month; game servers $1,100 of it",
+          "src": "https://swglegends.com/donate"
+        },
+        "goal": {
+          "amount": 1500,
+          "currency": "USD",
+          "period": "month",
+          "note": "Server funding bar",
+          "src": "https://swglegends.com/"
+        },
+        "raised": {
+          "amount": 1350,
+          "percent": 90,
+          "currency": "USD",
+          "period": "month",
+          "note": "31 donations, 17 days left; 2026 YTD raised $16,853",
+          "src": "https://swglegends.com/"
+        },
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2694,6 +2939,9 @@
           "Full game is 9.9 GB, synced from GitLab through a bundled Git client",
           "Launcher: Kotlin/Compose 4.4.0; needs Java 17, which it installs system-wide"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2743,6 +2991,9 @@
         "findings": [
           "The site refused access from our location (\"Country not allowed\"), so no launcher could be downloaded."
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2831,6 +3082,9 @@
           "Launcher: Tauri 1.3.22 with signed updates; downloads the full game",
           "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -2931,6 +3185,9 @@
           "The repo also offers an experimental 64-bit DirectX 12 client (SWG 2.0 line) as a beta",
           "Full game is 13 GB; .NET 8 launcher 2.1.2 downloads it all"
         ]
+      },
+      "funding": {
+        "asOf": "2026-12-15"
       }
     }
   ],
