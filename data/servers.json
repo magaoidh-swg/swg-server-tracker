@@ -2738,8 +2738,8 @@
       "backend": "nge-source",
       "era": "nge",
       "status": "live",
-      "clientShort": "Rebuilt NGE (32-bit); 64-bit in testing",
-      "client": "Rebuilt 32-bit NGE client (LegendsExt.dll) + Java launcher that downloads the full game; 64-bit in testing",
+      "clientShort": "Rebuilt NGE (64-bit)",
+      "client": "Rebuilt NGE client, 64-bit since 26 Oct 2026 (Legends no longer ships a 32-bit client), extended by LegendsExt.dll + Java launcher that downloads the full game",
       "source": "closed",
       "launched": "Feb 2016 (Omega)",
       "summary": "The largest NGE server (~550 online when checked). Bespin and Cloud City, a Star Viper questline, farming and ranching, Jedi themepark, city expertise.",
@@ -2767,7 +2767,7 @@
         "Ranching and farming systems (2022)",
         "Player City Update 2.0, GCW flashpoints and multi-faction battlefields",
         "Medic-run species change service; Space Bounty Hunting",
-        "Dec 2026 graphics overhaul; 64-bit client in progress"
+        "Dec 2026 graphics overhaul; 64-bit client released Oct 2026"
       ],
       "features": {
         "jtl": {
@@ -2841,9 +2841,9 @@
           "src": "https://swglegends.com/"
         },
         "client-64": {
-          "v": "planned",
-          "note": "64-bit client modernization in progress, Q4 2026",
-          "src": "https://swglegends.com/roadmap"
+          "v": "custom",
+          "note": "Released 26 Oct 2026: \"The client is now 64-bit native.\" No 32-bit client is shipped any more.",
+          "src": "https://swglegends.com/news/development-update-64bit-client"
         },
         "ui-scale": {
           "v": "custom",
@@ -2865,8 +2865,8 @@
         "date": "2026-12-15",
         "method": "Read-only inspection of the installed client files (exe headers, network version string, archives, configs). Nothing was run or extracted.",
         "findings": [
-          "Client: rebuilt retail NGE exe, 32-bit, build stamp 2025-12-11, extended by LegendsExt.dll",
-          "Renderer: rebuilt gl05-07 (D3D9)",
+          "Client: the copy we inspected was a rebuilt retail NGE exe, 32-bit, build stamp 2025-12-11, extended by LegendsExt.dll. That was an old install: Legends switched to a 64-bit client on 26 Oct 2026 and no longer ships the 32-bit one.",
+          "Renderer (old 32-bit install): rebuilt gl05-07 (D3D9); not re-checked on the 64-bit client",
           "140 custom archives",
           "Launcher: SWG Legends Launcher 2.91 (Java/JavaFX, bundled JRE), downloads the full game"
         ]
@@ -3388,7 +3388,7 @@
       "era": "nge",
       "arch": "64-bit, varies (DX12, Vulkan)",
       "source": "closed",
-      "summary": "Restoration (DX12 experimental), Evolve (Vulkan, Linux/macOS), Secura (DX12, 4K UI) and soon Legends and Beyond each maintain their own modernised client.",
+      "summary": "Restoration (DX12 experimental), Evolve (Vulkan, Linux/macOS), Secura (DX12, 4K UI) and Legends (64-bit since Oct 2026) each maintain their own modernised client. Beyond also ships its own rebuilt client, but it is still 32-bit (Direct3D 9).",
       "usedBy": [
         "restoration",
         "evolve",
