@@ -60,7 +60,7 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 | **Battlefields** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Space GCW** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
 | **Atmospheric flight** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |  | ⭐ |  |  | ⭐ | ⭐ |  | ⭐ |
-| **TCG items** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) | (✅) |
+| **TCG reward items** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | (❌) | (❌) | (❌) | (❌) | (❌) | (❌) | (❌) | (❌) |
 
 ## Additional content (made by the server)
 
@@ -96,8 +96,8 @@ Servers are grouped by backend: Core3, MMOServer, Holocore, SOE.
 
 | Feature | SWGEmu (Finalizer) | SWG New Foundations (SWGNFS) | SWG Reckoning | SWG Genesis | Shadow of Mandalore | SWG Uprising | Outer Rim | Bellum Gero | Empire in Flames | SWG: Rebirth | SWG Lost Era | SWG Awakening | SWG Infinity | Stardust 3 - An Empire United | SWG Sunfire | SWG New Beginnings (SWGNB) | CUEmu | SWG Rebellion (SWG:ANH revival) | ProjectSWG (Holocore) | SWG Restoration III | SWG Beyond | SWG Evolve | SWG Legends | SWG Secura (BMC Studios) | SWG Plus (formerly Havelon) | SWG Remastered | SWG Old Flurry |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **64-bit client** |  |  |  | ❌ | ⭐ | 🕒 | ⭐ | ❌ | ❌ | ⭐ |  | ❌ | ❌ |  |  | ⭐ | ❌ |  |  | ⭐ |  | ⭐ | 🕒 | ⭐ |  | ⭐ | 🕒 |
-| **Modern renderer** |  |  |  |  |  | ⭐ | ⭐ | ⭐ |  | ⭐ |  |  | ⭐ |  |  | ⭐ | ❌ |  |  | ⭐ |  | ⭐ |  | ⭐ |  |  | ⭐ |
-| **UI scaling** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ⭐ | 🕒 |  | ⭐ | ⭐ |  |  |  |
+| **64-bit client** |  |  |  | ❌ | ⭐ | 🕒 | ⭐ | ❌ | ❌ | ⭐ |  | ❌ | ❌ |  |  | ⭐ | ❌ |  |  | ⭐ | ❌ | ⭐ | 🕒 | ⭐ |  | ⭐ | 🕒 |
+| **Modern renderer** |  |  |  |  |  | ⭐ | ⭐ | ⭐ |  | ⭐ |  |  | ⭐ |  |  | ⭐ | ❌ |  |  | ⭐ | ❌ | ⭐ |  | ⭐ |  |  | ⭐ |
+| **UI scaling** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ⭐ | ⭐ |  | ⭐ | ⭐ |  |  |  |
 | **Mac / Linux** |  |  |  |  |  |  | ⭐ |  |  |  |  |  | ❌ |  |  |  |  |  |  | ❌ |  | ⭐ | ❌ |  |  | 🕒 |  |
-| **Needs own SWG install** | ✅ |  | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ |  | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ❌ |  | ❌ | ❌ | ❌ |  | ❌ | ❌ |
+| **Needs own SWG install** | ✅ |  | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ |  | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ❌ | ❌ | ❌ | ❌ | ❌ |  | ❌ | ❌ |

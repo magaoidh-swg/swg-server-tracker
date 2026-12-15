@@ -2394,8 +2394,8 @@
       "backend": "nge-source",
       "era": "nge",
       "status": "live",
-      "clientShort": "Own NGE client",
-      "client": "Beyond launcher; new client with UI scaling announced Jul 2026",
+      "clientShort": "Own NGE build (32-bit, D3D9)",
+      "client": "Own rebuilt NGE client (32-bit, Direct3D 9, built Dec 2026) with its own protocol version and UI scaling + Electron launcher that downloads the full game",
       "source": "closed",
       "launched": "2019",
       "summary": "Customised NGE: Hoth PvP battlefield, challenge modes, atmospheric flight, Jedi rework, Chiss, familiars, Vanguard profession.",
@@ -2496,16 +2496,34 @@
           "src": "https://swgbeyond.com/donate/"
         },
         "ui-scale": {
-          "v": "planned",
-          "note": "New client with UI scaling announced Jul 2026 for a server reset",
+          "v": "custom",
+          "note": "Live in the Dec 2026 client: beyondUiScale option and UI scale slider (checked 2026-12-15).",
           "src": "https://swgbeyond.com/threads/new-client-ui-scaling.1644/"
+        },
+        "client-64": {
+          "v": "no",
+          "note": "SwgClient_r.exe is 32-bit (checked 2026-12-15), although it installs to a folder named Win64."
+        },
+        "renderer": {
+          "v": "no",
+          "note": "Direct3D 9 only (checked 2026-12-15)."
+        },
+        "own-install": {
+          "v": "no",
+          "note": "The launcher downloads the full 6.2 GB game."
         }
       },
       "inspected": {
         "date": "2026-12-15",
-        "method": "Tried the official launcher without an account.",
+        "method": "Installed the official launcher with a Beyond account and read the downloaded files (PE headers, version resources, strings, file list). Nothing was decompiled or decrypted.",
         "findings": [
-          "Launcher only patches after login, so the game client could not be inspected without an account (2026-12-15)."
+          "SwgClient_r.exe is 32-bit (x86), linked 3 Dec 2026, version resource \"2.0b\".",
+          "Network version 20261030-17:25: Beyond's own protocol stamp, not the SOE NGE (20100225-17:43), CU or Pre-CU one.",
+          "Has the NGE interface: Expertise, Roadmap, Collections, Buff Builder, TCG and Incubator classes.",
+          "Direct3D 9 only (gl05–gl07 raster plugins); no D3D11/12, Vulkan or DXVK.",
+          "UI scaling is in: a beyondUiScale option and a UI scale slider, and the exe is DPI-aware.",
+          "Code section about twice the size of a stock client, and a Beyond-branded UI root (ui_beyond): a heavily modified build from the SWG source tree, not a stock SOE or plain SWG-Source binary.",
+          "6.2 GB install: 207 TRE archives, 4 TOC files, Beyond's own patch TREs."
         ]
       },
       "funding": {

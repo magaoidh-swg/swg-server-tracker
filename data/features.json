@@ -378,12 +378,12 @@
         },
         {
           "id": "tcg",
-          "name": "TCG items",
+          "name": "TCG reward items",
           "era": "nge",
           "introduced": "From Aug 2008",
-          "desc": "Rewards from the Star Wars Galaxies trading card game.",
+          "desc": "In-game items from SOE's Star Wars Galaxies Trading Card Game, redeemed from loot cards through SOE's account system. The card game and that system closed with SOE, so no server can redeem cards: the code is still in SWG-Source, but there is nothing to redeem against. A server that hands the items out another way (vendors, events, loot) counts as custom.",
           "base": {
-            "nge-source": "stock"
+            "nge-source": "no"
           }
         }
       ]

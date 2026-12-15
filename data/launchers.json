@@ -252,8 +252,15 @@
     },
     {
       "server": "beyond",
-      "status": "not-public",
-      "reason": "Has a launcher, but the download is behind a forum login."
+      "name": "SWG Beyond",
+      "version": "0.4.32",
+      "tech": "Electron 4.1.3 (React)",
+      "family": "Electron",
+      "selfContained": true,
+      "dependencies": [],
+      "systemComponents": [],
+      "image": "assets/launchers/beyond.webp",
+      "note": "Needs a Beyond account to download. A 583 KB web setup installs it per user without asking where (no admin rights); the game folder is chosen inside the launcher. Updates itself from GitHub releases (the 0.4.26 setup became 0.4.32 on first run). About 300 MB on disk with its updater cache. Downloads the full game (6.2 GB)."
     },
     {
       "server": "sunfire",

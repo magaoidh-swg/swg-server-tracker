@@ -104,7 +104,7 @@ verified.
 | Server | Era | Client | Summary | Status | Source | Links |
 |---|---|---|---|---|---|---|
 | **SWG Restoration III** | Hybrid | Own 64-bit NGE | NGE content with CU-style combat | Live | 🔴 Closed | [site](https://swgr.org/) · [about](https://swgr.org/about/) · [wiki](https://swgr.org/wiki/) · [discord](https://swgr.org/discord) · [github](https://github.com/RestoSWG) |
-| **SWG Beyond** | NGE | Own NGE client | Customised NGE: Hoth PvP, atmospheric flight, Vanguard | Live | 🔴 Closed | [site](https://swgbeyond.com/) · [wiki](https://wiki.swgbeyond.com/) · [discord](https://discord.gg/ycuQZqA) |
+| **SWG Beyond** | NGE | Own NGE build (32-bit, D3D9) | Customised NGE: Hoth PvP, atmospheric flight, Vanguard | Live | 🔴 Closed | [site](https://swgbeyond.com/) · [wiki](https://wiki.swgbeyond.com/) · [discord](https://discord.gg/ycuQZqA) |
 | **SWG Evolve** | Hybrid | Own 64-bit NGE (SWG 2.0) | NGE with CU-style combat, classless skills | Live | 🟡 Partial | [site](https://swgevolve.com/) · [wiki](https://swgevolve.com/wiki) · [github](https://github.com/SWGEvolve) · [discord](https://discord.gg/P2XmhjS7ZM) |
 | **SWG Legends** | NGE | Rebuilt NGE (32-bit); 64-bit in testing | Largest NGE server: Bespin, Cloud City, ranching | Live | 🔴 Closed | [site](https://swglegends.com/) · [wiki](https://swglegends.com/wiki) · [github](https://github.com/SWGLegends) · [discord](https://discord.gg/swg-legends) |
 | **SWG Secura (BMC Studios)** | Hybrid | Own 64-bit NGE | NGE content with the Pre-CU skill system | Live | 🔴 Closed | [site](https://swgsecura.bmcstudios.org/) · [wiki](https://swgsecura-wiki.bmcstudios.org/) · [discord](https://discord.com/invite/VmdjBWQTNE) |
