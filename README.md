@@ -72,16 +72,16 @@ verified.
 | **SWGEmu (Finalizer)** | Pre-CU | Official Pre-CU 14.1 client | Closing | 🟢 Public | [site](https://www.swgemu.com/) · [source](https://github.com/swgemu/Core3) · [news](https://massivelyop.com/2026/12/09/swgemu-finalizer-ends-development-for-financial-reasons-but-passes-the-pre-cu-torch-to-swg-new-foundations/) |
 | **SWG New Foundations (SWGNFS)** | Pre-CU | NFS's own upgraded Pre-CU 14.1 client (new assets and systems) | In development | 🔴 Closed | [site](https://www.swgnfs.com/) · [about](https://swgnfs.com/about) · [youtube](https://www.youtube.com/@SWGNFS) |
 | **SWG Reckoning** | Pre-CU | Original SOE install + Reckoning launcher | Live | 🟢 Public | [site](https://swgreckoning.com/) · [source](https://bitbucket.org/reck-dev-team/reckoning-core3) |
-| **SWG Genesis** | Pre-CU | An Empire Divided install + Genesis launcher | Dormant | 🟢 Public | [site](https://swggenesis.com/) · [source](https://github.com/SWGGenesis/ServerRepo) · [discord](https://discord.gg/X3FyPUaKmE) |
+| **SWG Genesis** | Pre-CU | Pre-CU client (32-bit) + Electron launcher | Dormant | 🟢 Public | [site](https://swggenesis.com/) · [source](https://github.com/SWGGenesis/ServerRepo) · [discord](https://discord.gg/X3FyPUaKmE) |
 | **Shadow of Mandalore** | Pre-CU | swg-ninja rebuilt Pre-CU client (64-bit), bundled with the SOM launcher | Live | 🟢 Public | [site](https://vlusbountyhunters.github.io/) · [site2](https://shadowofmandalore.com/) · [source](https://github.com/VluDagoth/SWG-Shadow-of-Mandalore) · [discord](https://discord.com/invite/QHnMDWVKwp) |
-| **SWG Uprising** | Pre-CU | Pre-CU client + 64-bit Uprising launcher | Live | 🔴 Closed | [site](https://swguprising.com/) · [discord](https://discord.gg/MP4BMmtmtV) |
-| **Outer Rim** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](https://outerrim.gg/portal/) · [discord](https://discord.gg/naQPHuKVa8) |
-| **Bellum Gero** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](http://bellumgero.net/) · [discord](https://discord.gg/jSsR2hQZGw) |
-| **Empire in Flames** | Pre-CU | Pre-CU client + launcher | Live | 🔴 Closed | [site](https://www.empireinflames.net/) |
-| **SWG: Rebirth** | Pre-CU | Pre-CU client; experimental 64-bit Vulkan client (D3D9 fallback) | Unknown | 🔴 Closed | [site](https://jkursg.com/swgslauncher/) |
+| **SWG Uprising** | Pre-CU | Pre-CU 14.1 client (32-bit, SWGEmu.exe) + Electron launcher; 64-bit launcher in preview | Live | 🔴 Closed | [site](https://swguprising.com/) · [discord](https://discord.gg/MP4BMmtmtV) |
+| **Outer Rim** | Pre-CU | Pre-CU client: 32-bit live; source-built 64-bit tester client with D3D12/Vulkan and DLSS + Electron launcher | Live | 🔴 Closed | [site](https://outerrim.gg/portal/) · [discord](https://discord.gg/naQPHuKVa8) |
+| **Bellum Gero** | Pre-CU | Pre-CU client (32-bit) with DXVK + Electron launcher | Live | 🔴 Closed | [site](http://bellumgero.net/) · [discord](https://discord.gg/jSsR2hQZGw) |
+| **Empire in Flames** | Pre-CU | Pre-CU client (32-bit) + Electron launcher | Live | 🔴 Closed | [site](https://www.empireinflames.net/) |
+| **SWG: Rebirth** | Pre-CU | Pre-CU client (32-bit, from SWGEmu) with optional DXVK + 64-bit launcher | Unknown | 🔴 Closed | [site](https://jkursg.com/swgslauncher/) |
 | **SWG Lost Era** | Pre-CU | Not stated | In development | 🔴 Closed | [site](https://www.swglostera.com/) · [discord](https://discord.gg/2F5tuKgKgE) |
-| **SWG Awakening** | Pre-CU | Pre-CU client + launcher | Live | 🟢 Public | [site](https://swgawakening.com/portal) · [discord](https://discord.gg/QxQSXwY) · [source](https://github.com/SWG-Awakening/Awakening-Core3) |
-| **SWG Infinity** | Pre-CU | Pre-CU 14.1 client + launcher | Live | 🔴 Closed | [site](https://www.swginfinity.com/) |
+| **SWG Awakening** | Pre-CU | Pre-CU client (32-bit) + Electron launcher | Live | 🟢 Public | [site](https://swgawakening.com/portal) · [discord](https://discord.gg/QxQSXwY) · [source](https://github.com/SWG-Awakening/Awakening-Core3) |
+| **SWG Infinity** | Pre-CU | Pre-CU client (32-bit) with DXVK + Tauri launcher with anti-cheat | Live | 🔴 Closed | [site](https://www.swginfinity.com/) |
 | **Stardust 3 - An Empire United** | Pre-CU | Not stated | In development | 🟢 Public | [site](https://stardust-swg.com/) · [source](https://github.com/levarrishawk/Stardust-3) · [discord](https://discord.gg/wCcBs2PWRA) |
 | **SWG Sunfire** | Pre-CU | Pre-CU client | Beta | 🔴 Closed | [site](https://swgsunfire.com/) |
 | **CUEmu** | CU: CU emulation built on top of Core3 | Original 32-bit SOE CU client (20051010-17:00) + cuemu patch archive | Beta | 🔴 Closed | [site](https://cuemu.com/) · [status](https://cuemu.com/status) · [gitlab](https://gitlab.com/CUEmu) · [discord](https://discord.com/invite/RJ6eEsW) · [listing](https://mmofolklorist.com/2022/07/the-complete-list-of-star-wars-galaxies-rogue-servers-2022/) |
@@ -110,12 +110,12 @@ verified.
 |---|---|---|---|---|---|
 | **SWG Restoration III** | Hybrid: NGE base, CU-style combat | Own 64-bit NGE client: D3D12 with DLSS/XeSS/FidelityFX (D3D9 fallbacks) + Electron launcher | Live | 🔴 Closed | [site](https://swgr.org/) · [about](https://swgr.org/about/) · [wiki](https://swgr.org/wiki/) · [discord](https://swgr.org/discord) · [github](https://github.com/RestoSWG) |
 | **SWG Beyond** | NGE | Beyond launcher; new client with UI scaling announced Jul 2026 | Live | 🔴 Closed | [site](https://swgbeyond.com/) · [wiki](https://wiki.swgbeyond.com/) · [discord](https://discord.gg/ycuQZqA) |
-| **SWG Evolve** | Hybrid: NGE base, CU-style combat, classless | Own 64-bit NGE client (SWG-Source line; Vulkan, Windows/Linux/macOS) + Evolve launcher | Live | 🟡 Partial | [site](https://swgevolve.com/) · [wiki](https://swgevolve.com/wiki) · [github](https://github.com/SWGEvolve) · [discord](https://discord.gg/P2XmhjS7ZM) |
+| **SWG Evolve** | Hybrid: NGE base, CU-style combat, classless | Own 64-bit NGE client (SWG 2.0 "2.0b" line) with a Vulkan renderer + Tauri/Rust launcher | Live | 🟡 Partial | [site](https://swgevolve.com/) · [wiki](https://swgevolve.com/wiki) · [github](https://github.com/SWGEvolve) · [discord](https://discord.gg/P2XmhjS7ZM) |
 | **SWG Legends** | NGE | Rebuilt 32-bit NGE client (LegendsExt.dll) + Java launcher that downloads the full game; 64-bit in testing | Live | 🔴 Closed | [site](https://swglegends.com/) · [wiki](https://swglegends.com/wiki) · [github](https://github.com/SWGLegends) · [discord](https://discord.gg/swg-legends) |
 | **SWG Secura (BMC Studios)** | Hybrid: NGE base, Pre-CU skill system | Own 64-bit DX12 client (DX9 fallback, 4K UI) + Secura launcher | Live | 🔴 Closed | [site](https://swgsecura.bmcstudios.org/) · [wiki](https://swgsecura-wiki.bmcstudios.org/) · [discord](https://discord.com/invite/VmdjBWQTNE) |
 | **SWG Plus (formerly Havelon)** | NGE | Not verified | Unknown | 🔴 Closed | [site](https://swgplus.eu/) · [discord](https://discord.gg/nD57Y3Kk4t) |
-| **SWG Remastered** | NGE | Remastered launcher (Windows 10/11 64-bit) | Live | 🔴 Closed | [site](https://swgremastered.com/) · [github](https://github.com/swgremastered) |
-| **SWG Old Flurry** | NGE | SWG 2.0 64-bit DX12 client (beta) | Beta | 🟡 Partial | [github](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit) · [launcher](https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher) · [assets](https://github.com/edgewoodnm/SWG-Old-Flurry-Assets) |
+| **SWG Remastered** | NGE | SwgClient_r.exe (64-bit, SWG-Source NGE) + Tauri launcher | Live | 🔴 Closed | [site](https://swgremastered.com/) · [github](https://github.com/swgremastered) |
+| **SWG Old Flurry** | NGE | SWG-Source 3.0 NGE client (64-bit build) + .NET launcher | Beta | 🟡 Partial | [github](https://github.com/edgewoodnm/SWG-Old-Flurry-64bit) · [launcher](https://github.com/edgewoodnm/SWG-Old-Flurry-Launcher) · [assets](https://github.com/edgewoodnm/SWG-Old-Flurry-Assets) |
 
 ### Clients
 
