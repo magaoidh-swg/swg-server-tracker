@@ -35,7 +35,7 @@ export function projection(servers) {
     const v = perMonthUSD(f.cost) ?? perMonthUSD(f.goal);
     if (v != null) { estMonth += v; estPublished++; } else estMonth += median;
   }
-  const year2026 = servers.map(s => (s.funding || {}).raisedTotal).filter(r => r && r.currency === 'USD' && /^2026/.test(r.scope));
+  const year2026 = servers.map(s => s.funding?.raisedTotal).filter(r => r && r.currency === 'USD' && /^2026/.test(r.scope));
   return {
     costYear: sum(costs) * 12, costServers: costs.length,
     goalYear: sum(goalsUSD) * 12, goalServers: goalsUSD.length,

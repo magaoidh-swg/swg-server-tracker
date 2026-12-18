@@ -1,0 +1,19 @@
+# Git hooks, installed by `bun install` (the "prepare" script runs `lefthook install`).
+# Skip once with LEFTHOOK=0 git commit ...; run by hand with `bunx lefthook run pre-commit`.
+pre-commit:
+  parallel: true
+  jobs:
+    - name: lint
+      glob: "*.{js,mjs,ts,tsx,astro,json,css}"
+      run: bunx biome lint --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
+    - name: typecheck
+      glob: "*.{ts,tsx,astro,js,mjs}"
+      run: bun run typecheck
+    - name: data
+      glob: "data/*.json"
+      run: bun run check:data
+
+pre-push:
+  jobs:
+    - name: build
+      run: bun run build
