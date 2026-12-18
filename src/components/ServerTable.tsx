@@ -28,7 +28,7 @@ export function useServerFilters(servers: Server[]) {
 export function FilterBar({ state, keys = KEYS, children }: { state: ReturnType<typeof useServerFilters>; keys?: readonly Key[]; children?: React.ReactNode }) {
   const { q, setQ, f, setF, active, reset } = state;
   return (
-    <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filters">
+    <fieldset className="flex min-w-0 flex-wrap items-center gap-2" aria-label="Filters">
       <Input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search servers" aria-label="Search servers" className="w-full sm:w-56" />
       {keys.map(k => (
         <Select key={k} value={f[k]} onValueChange={v => setF({ ...f, [k]: v })}>
@@ -41,7 +41,7 @@ export function FilterBar({ state, keys = KEYS, children }: { state: ReturnType<
       ))}
       {children}
       {active && <Button variant="ghost" size="sm" onClick={reset}>Clear</Button>}
-    </div>
+    </fieldset>
   );
 }
 
@@ -55,7 +55,7 @@ export default function ServerTable({ servers, base }: { servers: Server[]; base
       {/* Phones and small tablets: one card per server instead of a wide table. */}
       <ul className="grid gap-3 sm:grid-cols-2 md:hidden">
         {shown.map(s => {
-          const cost = (s.funding || {}).cost;
+          const cost = s.funding?.cost;
           return (
             <li key={s.id} className="rounded-lg border bg-card p-4">
               <div className="flex items-start justify-between gap-3">
@@ -96,7 +96,7 @@ export default function ServerTable({ servers, base }: { servers: Server[]; base
           <TableBody>
             {shown.map(s => {
               const d = s.domain;
-              const cost = (s.funding || {}).cost;
+              const cost = s.funding?.cost;
               return (
                 <TableRow key={s.id} className="align-top">
                   <TableCell className="whitespace-normal font-medium">

@@ -15,6 +15,7 @@ const { s } = Astro.props as { s: Server };
 const f: any = s.funding || {};
 const d = s.domain;
 const launcher = launchers.find(l => l.server === s.id && !l.status);
+const un = launcher?.uninstall;
 const shot = launcher && (launcher.shots?.[0]?.src || launcher.image);
 const facts: [string, any][] = [
   ['Backend', label.backend[s.backend]],
@@ -24,7 +25,8 @@ const facts: [string, any][] = [
   ['Domain', d?.name ? d.name + (d.registered ? ', registered ' + d.registered : '') + (d.expires ? ', paid up to ' + d.expires : '') : null],
   ['Running cost', f.cost ? fmtMoney(f.cost) : null],
   ['Donation goal', f.goal ? fmtMoney(f.goal) : null],
-  ['Launcher', launcher ? launcher.name + (launcher.version ? ' ' + launcher.version : '') + (launcher.family ? ' (' + launcher.family + ')' : '') : null]
+  ['Launcher', launcher ? launcher.name + (launcher.version ? ' ' + launcher.version : '') + (launcher.family ? ' (' + launcher.family + ')' : '') : null],
+  ['Uninstall', un ? (un.registered === true ? "Listed in Windows' Apps" : un.registered === false ? "Not listed in Windows' Apps" : 'Apps listing not confirmed') + (un.leaves?.length ? '; ' + un.leaves.length + (un.leaves.length === 1 ? ' item' : ' items') + ' left to delete by hand' : '') : null]
 ];
 // This server's column of the matrix, without the rows that don't apply to its era.
 const groups = features.groups.map(g => ({
@@ -119,7 +121,7 @@ const groups = features.groups.map(g => ({
         <CardContent className="px-4">
           <dl class="space-y-2.5 text-sm">
             {facts.filter(([, v]) => v).map(([k, v]) => (
-              <div class="grid grid-cols-[7rem_1fr] gap-2"><dt class="text-muted-foreground">{k}</dt><dd>{v}</dd></div>
+              <div class="grid grid-cols-[7rem_1fr] gap-2"><dt class="text-muted-foreground">{k}</dt><dd>{k === 'Uninstall' ? <a class="tlink" href={url('launchers/#uninstall-' + s.id)}>{v}</a> : v}</dd></div>
             ))}
           </dl>
           {s.links && Object.keys(s.links).length > 0 && (

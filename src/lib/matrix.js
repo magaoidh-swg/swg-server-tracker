@@ -1,7 +1,7 @@
-// Works out what one matrix cell shows. Shared by the site and scripts/build-readme.mjs.
+// Works out what one matrix cell shows. Used by the matrix page and the server pages.
 // Order: what the server itself states, then "not this era", then the default from its base code.
 export function resolveCell(server, feature, feat) {
-  const own = (server.features || {})[feature.id];
+  const own = server.features?.[feature.id];
   if (own) return own;
   const era = server.era, fe = feature.era;
   if (feature.onlyEra && era !== feature.onlyEra)
@@ -14,9 +14,9 @@ export function resolveCell(server, feature, feat) {
     if ((era === 'nge' || era === 'hybrid') && feature.ngeRemoved)
       return { v: 'na', note: 'Removed or replaced by the NGE, which this server builds on.', inferred: true };
   }
-  const b = feature.base && feature.base[server.backend];
+  const b = feature.base?.[server.backend];
   if (b) {
-    const bl = (feat.baselines || {})[server.backend] || {};
+    const bl = feat.baselines?.[server.backend] || {};
     return { v: b, note: bl.note, base: true, inferred: true };
   }
   return { v: 'unknown' };

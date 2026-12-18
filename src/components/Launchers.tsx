@@ -181,3 +181,54 @@ export default function LauncherGallery({ launchers, names, base }: { launchers:
     </>
   );
 }
+
+// What removing a launcher on Windows does and leaves behind. Static: rendered without a client directive.
+export function UninstallCards({ launchers, names }: { launchers: L[]; names: Record<string, string> }) {
+  const rows = launchers.filter(l => l.uninstall).sort((a, b) => (names[a.server] || a.server).localeCompare(names[b.server] || b.server));
+  const mark = (v: boolean | null | undefined, yes: string, no: string, unknown: string) => (
+    <li className="flex items-center gap-2">
+      {v === true ? <span className="mk mk-yes" aria-hidden="true">✓</span> : v === false ? <span className="mk mk-nope" aria-hidden="true">✕</span> : <span className="text-muted-foreground" aria-hidden="true">–</span>}
+      <span>{v === true ? yes : v === false ? no : unknown}</span>
+    </li>
+  );
+  return (
+    <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+      {rows.map(l => {
+        const u = l.uninstall;
+        const installer = l.facts?.installer;
+        return (
+          <Card key={l.server} id={'uninstall-' + l.server} className="gap-3 p-4 text-sm">
+            <div>
+              <div className="font-medium">{names[l.server] || l.server}</div>
+              {installer && <div className="text-muted-foreground">{installer}</div>}
+            </div>
+            <ul className="space-y-1">
+              {mark(u.registered, "Listed in Windows' Apps", "Not listed in Windows' Apps", 'Apps listing not confirmed')}
+              {mark(u.uninstaller, 'Has an uninstaller', 'No uninstaller', 'Uninstaller not checked')}
+            </ul>
+            {u.silent && (
+              <div className="min-w-0">
+                <div className="text-xs text-muted-foreground">Silent uninstall</div>
+                <code className="block overflow-x-auto rounded bg-muted px-2 py-1 font-mono text-xs whitespace-nowrap">{u.silent}</code>
+              </div>
+            )}
+            {u.removes?.length > 0 && (
+              <div>
+                <div className="text-xs text-muted-foreground">Removes</div>
+                <ul className="list-disc pl-5">{u.removes.map((x: string) => <li key={x}>{x}</li>)}</ul>
+              </div>
+            )}
+            {u.leaves?.length > 0 && (
+              <div>
+                <div className="text-xs text-muted-foreground">Left for you to delete</div>
+                <ul className="list-disc pl-5 break-words">{u.leaves.map((x: string) => <li key={x}>{x}</li>)}</ul>
+              </div>
+            )}
+            {u.note && <p className="leading-relaxed text-muted-foreground">{u.note}</p>}
+            <p className="mt-auto text-xs text-muted-foreground">Tested {u.checked}{u.src && <> · <a className="tlink" href={u.src}>details</a></>}</p>
+          </Card>
+        );
+      })}
+    </div>
+  );
+}

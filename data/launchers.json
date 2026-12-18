@@ -1,5 +1,5 @@
 {
-  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, family (technology family for counting), selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note. Servers without a captured launcher have status (no-launcher | not-public | unreachable | pending) and reason instead of screenshots. facts: the checked side-by-side values (runtime, runtimeReleased year, runtimeSupported, arch, native, signed, autoUpdate, installer, platforms, diskMB), from inspecting the installed launcher read-only.",
+  "note": "One entry per server launcher. Fields: server (id from servers.json), name, version, tech, family (technology family for counting), selfContained (true when it runs without installing anything first), dependencies (what you must install yourself, e.g. 'Java 17'), systemComponents (things Windows normally already has, e.g. 'WebView2'), image (assets/launchers/<id>.png, before login) or shots [{src, caption}] for several screenshots; account names are blacked out, note. Servers without a captured launcher have status (no-launcher | not-public | unreachable | pending) and reason instead of screenshots. facts: the checked side-by-side values (runtime, runtimeReleased year, runtimeSupported, arch, native, signed, autoUpdate, installer, platforms, diskMB), from inspecting the installed launcher read-only. uninstall: what removing it on Windows 11 does and leaves behind (registered = listed in Windows' Apps with an uninstall entry; silent = the command that uninstalls without prompts; removes, leaves, note, checked, src).",
   "launchers": [
     {
       "server": "swgemu",
@@ -182,6 +182,23 @@
         "diskMB": 14,
         "checked": "2026-12-15",
         "support": "Tauri 2 is maintained; no end date published"
+      },
+      "uninstall": {
+        "registered": false,
+        "uninstaller": true,
+        "silent": "Uninstall.exe /S",
+        "removes": [
+          "The launcher and patcher programs"
+        ],
+        "leaves": [
+          "The game files (game\\ folder, .evo archives, SwgEvolve_*.exe clients, settings)",
+          "%LOCALAPPDATA%\\com.swgevolve.launcher (data)",
+          "Start Menu group \"SWG Evolve\"",
+          "Desktop shortcut \"SWG Evolve\""
+        ],
+        "note": "Ships Uninstall.exe and an \"Uninstall SWG Evolve\" Start Menu shortcut, but records no uninstall entry, so it never appears in Windows' Apps list.",
+        "checked": "2026-12-17",
+        "src": "https://github.com/magaoidh-swg/swg-server-tracker/issues/11"
       }
     },
     {
@@ -386,6 +403,19 @@
         "diskMB": 141,
         "checked": "2026-12-15",
         "support": "Ended 2018 (Electron 1.6)"
+      },
+      "uninstall": {
+        "registered": null,
+        "uninstaller": true,
+        "silent": null,
+        "removes": [],
+        "leaves": [
+          "The client folder",
+          "%APPDATA%\\eif-launcher (settings and cache)"
+        ],
+        "note": "An electron-builder (NSIS) install, whose uninstaller relies on the uninstall entry Windows records at install time. Our copy had no entry (the folder had been moved), and then \"Uninstall EiF Launcher.exe\" shows a banner, exits with code 0 and removes nothing. Delete the two folders by hand; no shortcuts or registry entries are left.",
+        "checked": "2026-12-17",
+        "src": "https://github.com/magaoidh-swg/swg-server-tracker/issues/7"
       }
     },
     {
@@ -422,6 +452,19 @@
         "diskMB": 63,
         "checked": "2026-12-15",
         "support": "Until Sep 2029 (Java 17 LTS, extended support)"
+      },
+      "uninstall": {
+        "registered": false,
+        "uninstaller": false,
+        "silent": null,
+        "removes": [],
+        "leaves": [
+          "The client folder",
+          "%LOCALAPPDATA%\\SWGSecuraLauncher (data and cache)"
+        ],
+        "note": "Portable: no installer, uninstall entry or shortcuts, so uninstalling means deleting the two folders. The Java 17 runtime it installs on first run is a separate install and not counted here.",
+        "checked": "2026-12-17",
+        "src": "https://github.com/magaoidh-swg/swg-server-tracker/issues/9"
       }
     },
     {
@@ -527,6 +570,22 @@
         "diskMB": 196,
         "checked": "2026-12-15",
         "support": "Ended 10 Nov 2026 (.NET 8)"
+      },
+      "uninstall": {
+        "registered": true,
+        "uninstaller": true,
+        "silent": "%LOCALAPPDATA%\\Package Cache\\{GUID}\\SWG_SOM_launcher_*.exe /uninstall /quiet",
+        "removes": [
+          "Its uninstall entries (bundle and MSI)",
+          "Start Menu shortcut",
+          "The launcher programs"
+        ],
+        "leaves": [
+          "The client folder, including the downloaded game\\ folder"
+        ],
+        "note": "Listed in Windows' Apps as \"SWG SOM launcher\". Nothing left in AppData.",
+        "checked": "2026-12-17",
+        "src": "https://github.com/magaoidh-swg/swg-server-tracker/issues/8"
       }
     },
     {
@@ -631,6 +690,24 @@
         "diskMB": 124,
         "checked": "2026-12-15",
         "support": "Ended 10 Nov 2026 (.NET 8)"
+      },
+      "uninstall": {
+        "registered": true,
+        "uninstaller": true,
+        "silent": "unins000.exe /VERYSILENT /NORESTART",
+        "removes": [
+          "Its uninstall entry",
+          "Start Menu group",
+          "Desktop shortcut",
+          "The launcher programs"
+        ],
+        "leaves": [
+          "The Game\\ folder next to Launcher\\ (downloaded game files)",
+          "%LOCALAPPDATA%\\SWG New Beginnings (data and cache)"
+        ],
+        "note": "Listed in Windows' Apps as \"SWG New Beginnings Launcher version 2.8.23\" (per-user Inno Setup install).",
+        "checked": "2026-12-17",
+        "src": "https://github.com/magaoidh-swg/swg-server-tracker/issues/10"
       }
     },
     {
