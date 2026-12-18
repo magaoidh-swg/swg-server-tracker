@@ -1,11 +1,12 @@
 ---
 import Base from '@/layouts/Base.astro';
-import LauncherGallery, { LauncherTable } from '@/components/Launchers';
+import LauncherGallery, { LauncherTable, UninstallCards } from '@/components/Launchers';
 import { launchers, serverName, servers, url } from '@/lib/site';
 
 const captured = launchers.filter(l => !l.status);
 const missing = launchers.filter(l => l.status);
 const techs = new Set(captured.map(l => l.family || l.tech).filter(Boolean)).size;
+const uninstalled = captured.filter(l => l.uninstall);
 const needy = captured.filter(l => (l.dependencies || []).length).length;
 const defs = [
   ['Runtime support', 'In support: the makers of the runtime the launcher ships or needs (Electron, .NET, Java, Qt, Tauri) still release security fixes for that version. Out of support: they no longer do. An out-of-support runtime keeps every vulnerability found in it after that date, so this is the main measure of risk here. It follows each maker\'s published policy, e.g. Electron supports only its latest three major versions and .NET 8 ended on 10 November 2026.'],
@@ -33,6 +34,12 @@ const defs = [
         {defs.map(([t, d]) => <><dt class="font-medium">{t}</dt><dd class="text-muted-foreground">{d}</dd></>)}
       </dl>
     </details>
+  </section>
+
+  <section id="uninstall" class="mt-12 space-y-3" aria-labelledby="un-h">
+    <h2 id="un-h" class="text-xl font-semibold tracking-tight">Uninstalling</h2>
+    <p class="max-w-3xl text-sm text-muted-foreground">What removing each launcher on Windows 11 actually does. Being listed in Windows' Apps (Settings, Apps, Installed apps) means Windows knows how to uninstall it. Most launchers download the game into a folder their uninstaller doesn't track, so that folder stays behind. {uninstalled.length} of {captured.length} launchers tested so far.</p>
+    <UninstallCards launchers={launchers} names={serverName} />
   </section>
 
   <section class="mt-12 space-y-4" aria-labelledby="shots-h">

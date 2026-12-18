@@ -6,7 +6,7 @@ description: The data files behind the SWG Server Tracker - servers.json, featur
 # Tracker data
 
 All content lives in `data/`. Pages never hard-code facts; change the JSON and rebuild.
-After any change run `bun run readme`, then `bun run readme:check` and `bun run build`.
+After any change run `bun run check` (lint, typecheck, `check:data`, build).
 Keep the files' formatting: two-space JSON, existing line endings, key order as in neighbours.
 
 ## data/servers.json
@@ -15,8 +15,7 @@ Keep the files' formatting: two-space JSON, existing line endings, key order as 
 
 - `updated`: the date the data was last checked (shown in the footer and on the home page).
 - `legend`: definitions shown on the About page, keyed by `backend`, `era`, `status`, `source`.
-  Adding a new value to one of those needs a matching label in `src/lib/site.ts` (`label`) and
-  in `scripts/build-readme.mjs`.
+  Adding a new value to one of those needs a matching label in `src/lib/site.ts` (`label`).
 - A server:
   - `id` (kebab-case, also the URL `/servers/<id>/`), `name`, `tagline` (the short Summary
     column), `summary` (a paragraph).
@@ -74,6 +73,10 @@ image | shots[{src, caption}], note, facts }`.
 line, start with "Until <date>" or "Ended <date>" so the badge can show the date),
 `runtimeSupportNote` (the remark shown in the badge tooltip), `arch`, `native`, `nativeNote`,
 `signed`, `signer`, `autoUpdate`, `autoUpdateHow`, `platforms[]` (`windows`, `macos`, `linux`).
+`uninstall` (optional, shown under Uninstalling on the Launchers page and on the server page):
+`{ registered: true|false|null (listed in Windows' Apps with an uninstall entry), uninstaller:
+true|false|null, silent (command, or null), removes[], leaves[] (what you must delete by hand),
+note, checked, src }`. From a test on Windows; `src` links to the write-up of that test.
 
 A server with no card yet: `{ server, status: no-launcher|not-public|unreachable|pending, reason }`.
 
@@ -85,4 +88,4 @@ login, account and character names blurred) and are referenced as `assets/launch
 1. Add the server to `servers.json` with every required field and sources in `claims`/`links`.
 2. Add a launcher entry (captured or with a `status` and `reason`).
 3. Set its own matrix values only where it states something; let baselines cover the rest.
-4. `bun run readme`, `bun run build`, then check `/`, `/servers/<id>/` and `/matrix/`.
+4. `bun run check`, then check `/`, `/servers/<id>/`, `/matrix/` and `/launchers/`.
