@@ -4,6 +4,11 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { data, label, issueUrl } from '@/lib/site';
 
 const keys = ['backend', 'era', 'status', 'source'];
+const archs = [
+  ['Core3', 'https://github.com/swgemu/Core3', 'SWGEmu', 'Pre-CU (Publish 14.1)', 'C++ (engine3) and Lua', 'AGPL-3.0'],
+  ['MMOServer', 'https://github.com/swganh/mmoserver', 'SWG:ANH', 'Pre-CU (Publish 14.1)', 'C++ and Lua', 'GPL-3.0'],
+  ['Holocore', 'https://github.com/ProjectSWGCore/Holocore', 'ProjectSWG', 'CU (Publish 23/24)', 'Kotlin and Java', 'AGPL-3.0']
+];
 ---
 <Base title="About">
   <div class="max-w-3xl space-y-3">
@@ -11,6 +16,36 @@ const keys = ['backend', 'era', 'status', 'source'];
     <p class="leading-relaxed text-muted-foreground">A community-maintained, unofficial comparison of Star Wars Galaxies private servers. Facts come from each project's own pages, public repositories and, where we could, the installed launcher and client files. Each claim we checked is marked on the server's page as confirmed, corrected or unverified.</p>
     <p class="leading-relaxed text-muted-foreground">Spotted something wrong, or a server we've missed? <a class="tlink" href={issueUrl()}>Open an issue</a> with links or screenshots as evidence.</p>
   </div>
+
+  <section class="mt-10 max-w-3xl space-y-3" aria-labelledby="why-h">
+    <h2 id="why-h" class="text-xl font-semibold tracking-tight">Why this exists</h2>
+    <p class="leading-relaxed text-muted-foreground">There are too many servers to keep track of. New ones launch, old ones go quiet, and several teams now ship their own 64-bit clients. Most server pages describe themselves in marketing terms, while players and developers usually want plainer answers: is it Pre-CU, CU, NGE or a mix; is it built on SWGEmu Core3 or on the NGE source; which client does it need; is its source public; and is it live, in development or gone?</p>
+    <p class="leading-relaxed text-muted-foreground">For a wider take on why the scene keeps fragmenting, read <a class="tlink" href="https://www.reddit.com/r/swg/comments/1yhqrlo/an_open_letter_to_the_swg_community/">An open letter to the SWG community</a> on r/swg. The <a class="tlink" href="https://www.reddit.com/r/swg/wiki/index/">r/swg wiki</a> keeps another list of servers.</p>
+  </section>
+
+  <section class="mt-10 max-w-3xl space-y-3" aria-labelledby="arch-h">
+    <h2 id="arch-h" class="text-xl font-semibold tracking-tight">Server architectures</h2>
+    <p class="leading-relaxed text-muted-foreground">Three teams wrote clean-room emulators, rebuilding the server without SOE's code. A fourth family, <a class="tlink" href="https://github.com/SWG-Source">SWG-Source</a>, is built from SOE's leaked NGE server code, and most NGE servers come from it. The network protocol splits them in two: a client works with either the Pre-CU and CU emulators or the NGE-source servers, not both.</p>
+    <div class="overflow-x-auto rounded-lg border bg-card">
+      <table class="w-full min-w-[32rem] text-sm">
+        <thead class="bg-muted/50 text-left"><tr>{['Architecture', 'Team', 'Era', 'Language', 'Licence'].map(h => <th class="px-3 py-2 font-medium">{h}</th>)}</tr></thead>
+        <tbody>
+          {archs.map(([name, href, team, era, lang, lic]) => (
+            <tr class="border-t"><td class="px-3 py-2"><a class="tlink" href={href}>{name}</a></td><td class="px-3 py-2">{team}</td><td class="px-3 py-2">{era}</td><td class="px-3 py-2">{lang}</td><td class="px-3 py-2">{lic}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="mt-10 max-w-3xl space-y-3" aria-labelledby="how-h">
+    <h2 id="how-h" class="text-xl font-semibold tracking-tight">How we check</h2>
+    <ul class="list-disc space-y-1.5 pl-5 text-sm leading-relaxed">
+      <li><strong>Public sources first.</strong> Every fact links to where it comes from: the server's own site, wiki, patch notes or repository, or press coverage. Claims we couldn't confirm are marked unverified, and a page saying nothing about a feature is never read as "no".</li>
+      <li><strong>Client and launcher inspections.</strong> Where we could, we installed the launcher from the server's official site and read the files read-only: 32- or 64-bit, the network version string (which tells Pre-CU, CU and NGE clients apart), archive layout, renderer, launcher technology, and what uninstalling leaves behind. Nothing was decrypted or extracted, and no credentials are published. Findings are on each server's page.</li>
+      <li><strong>Neutral wording.</strong> We describe what a project is and does, not how good it is. No rumours, leaks, private addresses or account details.</li>
+    </ul>
+  </section>
 
   <section class="mt-10" aria-labelledby="legend-h">
     <h2 id="legend-h" class="mb-4 text-xl font-semibold tracking-tight">What the labels mean</h2>

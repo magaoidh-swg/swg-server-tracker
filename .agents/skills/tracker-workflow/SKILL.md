@@ -61,8 +61,7 @@ http://localhost:4321/swg-server-tracker/. Check:
 ## 5. Definition of done
 
 - [ ] Every new or changed fact has a source link and a checked date.
-- [ ] `bun run readme` was run, and `bun run readme:check` passes.
-- [ ] `bun run build` passes.
+- [ ] `bun run check` passes (the git hooks run most of it).
 - [ ] Checked in the browser as in section 4.
 - [ ] Nothing from section 3 is in the diff (also look at screenshots).
 - [ ] Committed on a branch, with a pull request describing what changed and the evidence.
