@@ -31,9 +31,11 @@ before speed. Setup and commands are in `AGENTS.md`.
 - If you installed a launcher or client to check something, record that it was a read-only
   inspection, whether you logged in, and what version you looked at. A stale install is not the
   current state: check the server's announcements for anything newer before writing it down.
-- Logging in to a launcher with the owner's own account is fine when that is the only way to
-  download the game or see the launcher as players see it. What the launcher and client show
-  (version, files, renderer, interface) can then be published, with account details blurred.
+- Prefer public evidence. If inspection requires login, use a dedicated test account.
+  Agents may create one where permitted. Record access privately and give the owner
+  access securely. Ask for and receive explicit, scoped permission before using or
+  changing the owner's account or characters. If access is unavailable, mark the
+  fact unknown. Publish only redacted observations.
 
 ## 3. Never publish
 
@@ -45,7 +47,7 @@ before speed. Setup and commands are in `AGENTS.md`.
   the server's team instead. Runtime support status is fine to publish: it comes from the
   runtime maker's public policy.
 - Rumours, leaks, or claims about people.
-- Never create accounts on anyone's behalf, and never log in with anyone else's account.
+- Keep private links, account records and unredacted captures out of commits, issues and PRs.
 
 ## 4. Check it in the browser
 

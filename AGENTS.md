@@ -69,11 +69,7 @@ Pages are static HTML. Only the parts that need interaction are hydrated, with
 `client:load` or `client:visible`. Keep new static content in `.astro` files or in React
 components rendered without a `client:` directive.
 
-## Deploying
-
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds with Bun and publishes
-`dist/` to GitHub Pages. The repository's Pages source must be set to **GitHub Actions**.
-Never commit `dist/`.
+Keep generated `dist/` out of Git. Pushes to `main` publish automatically.
 
 ## shadcn MCP server
 
