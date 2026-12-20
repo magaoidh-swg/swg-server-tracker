@@ -70,6 +70,8 @@ Pages are static HTML. Only the parts that need interaction are hydrated, with
 components rendered without a `client:` directive.
 
 Keep generated `dist/` out of Git. Pushes to `main` publish automatically.
+On a fresh fork, go to **Settings > Pages** and set **Source** to **GitHub Actions**
+so `.github/workflows/deploy.yml` can publish the site.
 
 ## shadcn MCP server
 
